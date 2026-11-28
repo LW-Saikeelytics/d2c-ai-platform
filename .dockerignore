@@ -1,0 +1,27 @@
+.git/
+.venv/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+
+**/.env
+**/.env.*
+**/*.log
+**/*.pbix
+
+d2c-api/runtime/
+d2c-synthetic-data/data/generated/
+
+# Data platform: exclude local runtime and generated files
+d2c-data-platform/.venv/
+d2c-data-platform/.vscode/
+d2c-data-platform/data/
+d2c-data-platform/logs/
+d2c-data-platform/reports/
+
+# ML project: exclude local environments and experiment outputs
+d2c-ml-intelligence/.venv/
+d2c-ml-intelligence/experiments/
+
+docs/

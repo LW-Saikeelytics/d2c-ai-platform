@@ -1,0 +1,113 @@
+
+name: m14-d2c-platform
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: d2c-api/Dockerfile
+
+    image: m14-d2c-api:integrated
+    environment:
+      M14_ENV: "${M14_ENV:-development}"
+      M14_ENABLE_SIMULATION_START: "${M14_ENABLE_SIMULATION_START:-0}"
+
+    ports:
+      - "127.0.0.1:8003:8000"
+
+    volumes:
+      - m14-api-runs:/app/d2c-api/runtime/runs
+
+    restart: unless-stopped
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  ml:
+    profiles:
+      - batch
+
+    image: m14-d2c-ml:local
+
+    build:
+      context: .
+      dockerfile: d2c-ml-intelligence/Dockerfile
+
+    volumes:
+      - type: bind
+        source: ./d2c-synthetic-data/data/generated/simulation_run_20261004_120957
+        target: /app/d2c-synthetic-data/data/generated/simulation_run_20261004_120957
+        read_only: true
+
+      - type: bind
+        source: ./d2c-synthetic-data/config/product_master.json
+        target: /app/d2c-synthetic-data/config/product_master.json
+        read_only: true
+
+      - type: volume
+        source: m14-ml-experiments
+        target: /app/d2c-ml-intelligence/experiments
+
+  data:
+    profiles:
+      - batch
+
+    image: m14-d2c-data:preflight
+
+    build:
+      context: .
+      dockerfile: d2c-data-platform/Dockerfile
+
+    volumes:
+      # Frozen simulation dataset - read only
+      - type: bind
+        source: ./d2c-synthetic-data/data/generated/simulation_run_20261004_120957
+        target: /app/d2c-synthetic-data/data/generated/simulation_run_20261004_120957
+        read_only: true
+
+      # Product master - read only
+      - type: bind
+        source: ./d2c-synthetic-data/config/product_master.json
+        target: /app/d2c-synthetic-data/config/product_master.json
+        read_only: true
+
+      # Persistent ETL outputs
+      - type: volume
+        source: m14-data-output
+        target: /app/d2c-data-platform/data
+
+      # Persistent pipeline logs
+      - type: volume
+        source: m14-data-logs
+        target: /app/d2c-data-platform/logs
+
+      # Persistent audit reports
+      - type: volume
+        source: m14-data-reports
+        target: /app/d2c-data-platform/reports
+
+
+volumes:
+  m14-api-runs:
+    external: true
+    name: m14-api-runs
+  m14-ml-experiments:
+    external: true
+    name: m14-ml-experiments
+  m14-data-output:
+    external: true
+    name: m14-data-output
+  m14-data-logs:
+    external: true
+    name: m14-data-logs
+  m14-data-reports:
+    external: true
+    name: m14-data-reports
