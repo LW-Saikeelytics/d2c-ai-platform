@@ -63,3 +63,30 @@ jobs:
         working-directory: d2c-data-platform
         run: |
           python -m src.pipelines.wrapper_failure_test
+
+  docker-builds:
+    name: Docker Build (${{ matrix.service }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - service: api
+            dockerfile: d2c-api/Dockerfile
+          - service: data
+            dockerfile: d2c-data-platform/Dockerfile
+          - service: ml
+            dockerfile: d2c-ml-intelligence/Dockerfile
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Build Docker image
+        run: |
+          docker build \
+            --file "${{ matrix.dockerfile }}" \
+            --tag "m14-${{ matrix.service }}:ci" \
+            .
