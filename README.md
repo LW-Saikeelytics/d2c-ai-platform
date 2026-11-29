@@ -226,6 +226,7 @@ These are recorded validation outcomes, not a guarantee that every fresh environ
 ## Additional documentation
 
 - [Power BI dashboard showcase](docs/demo/dashboard/README.md)
+- [Sample API calls](docs/demo/api/README.md)
 
 - [Demo dataset](docs/demo/dataset/README.md)
 
