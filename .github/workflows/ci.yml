@@ -1,0 +1,65 @@
+
+name: M14 Python CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+
+  api-tests:
+    name: API Environment Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install API dependencies
+        run: |
+          python -m pip install -r d2c-api/requirements.txt
+
+      - name: Run API environment tests
+        working-directory: d2c-api
+        env:
+          M14_ENV: testing
+          M14_ENABLE_SIMULATION_START: "0"
+        run: |
+          python -m src.config.environment_settings_test
+
+  data-pipeline-tests:
+    name: Data Pipeline Failure Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install data dependencies
+        run: |
+          python -m pip install -r d2c-data-platform/requirements.txt
+
+      - name: Run data pipeline failure tests
+        working-directory: d2c-data-platform
+        run: |
+          python -m src.pipelines.wrapper_failure_test
