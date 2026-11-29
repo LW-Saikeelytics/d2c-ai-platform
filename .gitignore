@@ -11,3 +11,5 @@ d2c-data-platform/logs/
 d2c-api/.venv/
 
 d2c-api/runtime/
+/d2c-ml-intelligence/experiments/experiment_log.csv
+/d2c-ml-intelligence/experiments/experiment_log.jsonl
