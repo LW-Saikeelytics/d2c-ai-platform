@@ -225,6 +225,8 @@ These are recorded validation outcomes, not a guarantee that every fresh environ
 
 ## Additional documentation
 
+- [Power BI dashboard showcase](docs/demo/dashboard/README.md)
+
 - [Demo dataset](docs/demo/dataset/README.md)
 
 - [Architecture diagrams](docs/architecture_diagram.md)
