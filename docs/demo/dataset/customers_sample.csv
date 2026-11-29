@@ -1,0 +1,48 @@
+acquisition_channel,behavior_profile,city_id,customer_id,discount_sensitivity,last_order_day,lifetime_orders,lifetime_spend,preferred_categories,premium_product_tendency,price_tendency,purchase_propensity,region,registration_day,repeat_purchase_tendency,segment,status
+CH-WEB,engaged,CITY-RPR,CUST-000014,low,12,2,35998.0,"[""Mattresses"", ""Sofas""]",high,high,0.135,Central,-334,medium,SEG-003,inactive
+CH-WEB,cautious,CITY-BBS,CUST-000050,medium,3,1,2499.0,"[""Sofas"", ""Pillows"", ""Sleep Accessories""]",medium,medium,0.225,East,-37,high,SEG-004,inactive
+CH-MKT,balanced,CITY-LKO,CUST-000108,medium,82,5,11794.0,"[""Sleep Accessories""]",medium,medium,0.225,North,-250,high,SEG-004,active
+CH-APP,engaged,CITY-PAT,CUST-000524,medium,70,3,76996.0,"[""Mattresses""]",medium,medium,0.225,East,-213,high,SEG-004,active
+CH-APP,engaged,CITY-LKO,CUST-001286,medium,84,8,219992.0,"[""Recliners""]",medium,medium,0.225,North,-90,high,SEG-004,active
+CH-WEB,balanced,CITY-IDR,CUST-001451,medium,76,4,89996.0,"[""Pillows"", ""Beds"", ""Mattresses""]",medium,medium,0.225,Central,-319,high,SEG-004,active
+CH-MKT,engaged,CITY-BLR,CUST-001588,medium,80,6,106993.0,"[""Mattresses""]",medium,medium,0.225,South,-95,high,SEG-004,active
+CH-WEB,balanced,CITY-HYD,CUST-001708,low,47,1,25999.0,"[""Mattresses""]",high,high,0.135,South,-184,medium,SEG-003,active
+CH-STORE,engaged,CITY-AHM,CUST-001848,medium,71,3,110997.0,"[""Recliners"", ""Beds""]",medium,medium,0.225,West,-175,high,SEG-004,active
+CH-WEB,engaged,CITY-CHD,CUST-001915,medium,86,3,9996.0,"[""Recliners"", ""Sleep Accessories""]",medium,medium,0.225,North,-263,high,SEG-004,active
+CH-STORE,engaged,CITY-MUM,CUST-002291,medium,83,6,139993.0,"[""Mattresses""]",medium,medium,0.225,West,-236,high,SEG-004,active
+CH-MKT,engaged,CITY-PUN,CUST-002333,medium,78,3,40997.0,"[""Bedding"", ""Mattresses""]",medium,medium,0.225,West,-164,high,SEG-004,active
+CH-MKT,balanced,CITY-JAI,CUST-002353,high,32,1,3999.0,"[""Bedding""]",low,low,0.135,North,0,medium,SEG-001,inactive
+CH-WEB,engaged,CITY-NAG,CUST-002864,medium,58,4,160996.0,"[""Sleep Accessories"", ""Beds"", ""Recliners""]",medium,medium,0.225,West,-64,high,SEG-004,active
+CH-MKT,engaged,CITY-KOL,CUST-003007,medium,81,4,14493.0,"[""Pillows""]",medium,medium,0.225,East,-74,high,SEG-004,active
+CH-MKT,engaged,CITY-COK,CUST-003200,medium,75,6,124492.0,"[""Bedding"", ""Sofas"", ""Sleep Accessories""]",medium,medium,0.225,South,-11,high,SEG-004,active
+CH-APP,engaged,CITY-SUR,CUST-003339,medium,58,3,12995.0,"[""Pillows""]",medium,medium,0.225,West,-168,high,SEG-004,active
+CH-WEB,balanced,CITY-COK,CUST-003700,medium,80,3,37997.0,"[""Beds"", ""Pillows""]",medium,medium,0.225,South,-163,high,SEG-004,active
+CH-WEB,engaged,CITY-IDR,CUST-003960,medium,52,2,55498.0,"[""Beds"", ""Bedding"", ""Sleep Accessories""]",medium,medium,0.225,Central,-71,high,SEG-004,active
+CH-WEB,engaged,CITY-LKO,CUST-004106,medium,74,4,10995.0,"[""Recliners"", ""Pillows""]",medium,medium,0.225,North,-192,high,SEG-004,active
+CH-MKT,engaged,CITY-AHM,CUST-004226,low,73,1,1999.0,"[""Pillows""]",high,high,0.135,West,-256,medium,SEG-003,active
+CH-WEB,engaged,CITY-BHO,CUST-005121,medium,76,4,31995.0,"[""Mattresses"", ""Sleep Accessories""]",medium,medium,0.225,Central,-223,high,SEG-004,active
+CH-WEB,engaged,CITY-AHM,CUST-005151,medium,79,5,81994.0,"[""Pillows"", ""Recliners""]",medium,medium,0.225,West,-14,high,SEG-004,active
+CH-WEB,balanced,CITY-LKO,CUST-005179,high,71,2,1998.0,"[""Mattresses"", ""Pillows"", ""Sleep Accessories""]",low,low,0.135,North,-40,medium,SEG-001,active
+CH-WEB,engaged,CITY-JAI,CUST-005457,medium,82,4,107795.0,"[""Sofas"", ""Sleep Accessories""]",medium,medium,0.225,North,-198,high,SEG-004,active
+CH-WEB,balanced,CITY-BBS,CUST-005672,medium,24,2,40498.0,"[""Sleep Accessories"", ""Beds""]",medium,medium,0.225,East,-1,high,SEG-004,inactive
+CH-MKT,engaged,CITY-AHM,CUST-005860,medium,81,6,261994.0,"[""Beds""]",medium,medium,0.225,West,-336,high,SEG-004,active
+CH-MKT,engaged,CITY-CHN,CUST-006213,medium,89,3,49997.0,"[""Beds"", ""Pillows"", ""Bedding""]",medium,medium,0.225,South,-171,high,SEG-004,active
+CH-APP,engaged,CITY-NOI,CUST-006250,medium,79,3,93997.0,"[""Mattresses"", ""Beds""]",medium,medium,0.225,North,-260,high,SEG-004,active
+CH-MKT,balanced,CITY-IDR,CUST-006260,medium,86,5,122995.0,"[""Mattresses"", ""Beds"", ""Recliners""]",medium,medium,0.225,Central,-141,high,SEG-004,active
+CH-WEB,engaged,CITY-JAI,CUST-006295,medium,79,3,72497.0,"[""Sleep Accessories"", ""Recliners""]",medium,medium,0.225,North,-56,high,SEG-004,active
+CH-WEB,engaged,CITY-JAI,CUST-006437,medium,85,4,45996.0,"[""Sofas"", ""Pillows""]",medium,medium,0.225,North,-1,high,SEG-004,active
+CH-MKT,balanced,CITY-CHD,CUST-006711,medium,81,4,69996.0,"[""Mattresses""]",medium,medium,0.225,North,-31,high,SEG-004,active
+CH-APP,balanced,CITY-MUM,CUST-007290,medium,68,4,7996.0,"[""Pillows"", ""Mattresses""]",medium,medium,0.225,West,-71,high,SEG-004,active
+CH-APP,balanced,CITY-NOI,CUST-007672,medium,87,4,128996.0,"[""Recliners"", ""Bedding"", ""Beds""]",medium,medium,0.225,North,-50,high,SEG-004,active
+CH-WEB,engaged,CITY-BBS,CUST-008362,medium,81,7,17592.0,"[""Bedding"", ""Sleep Accessories""]",medium,medium,0.225,East,-97,high,SEG-004,active
+CH-MKT,balanced,CITY-LKO,CUST-008449,medium,78,5,82995.0,"[""Mattresses""]",medium,medium,0.225,North,-199,high,SEG-004,active
+CH-WEB,balanced,CITY-AHM,CUST-008638,medium,37,2,24998.0,"[""Mattresses""]",medium,medium,0.225,West,-129,high,SEG-004,inactive
+CH-APP,balanced,CITY-BBS,CUST-009101,medium,51,2,2998.0,"[""Pillows"", ""Sleep Accessories""]",medium,medium,0.225,East,-38,high,SEG-004,active
+CH-APP,engaged,CITY-LKO,CUST-009175,medium,84,6,117494.0,"[""Pillows"", ""Sofas""]",medium,medium,0.225,North,-27,high,SEG-004,active
+CH-WEB,engaged,CITY-COK,CUST-009204,medium,86,3,69496.0,"[""Mattresses"", ""Sleep Accessories""]",medium,medium,0.225,South,-34,high,SEG-004,active
+CH-APP,cautious,CITY-KOL,CUST-009488,medium,74,2,54998.0,"[""Recliners"", ""Sofas"", ""Beds""]",medium,medium,0.225,East,-15,high,SEG-004,active
+CH-MKT,engaged,CITY-GGN,CUST-009590,medium,90,4,23994.0,"[""Pillows"", ""Bedding""]",medium,medium,0.225,North,-286,high,SEG-004,active
+CH-STORE,balanced,CITY-CHD,CUST-009749,medium,85,3,110997.0,"[""Sofas"", ""Mattresses""]",medium,medium,0.225,North,0,high,SEG-004,active
+CH-WEB,engaged,CITY-SUR,CUST-009822,medium,84,4,13495.0,"[""Sleep Accessories"", ""Pillows"", ""Bedding""]",medium,medium,0.225,West,-134,high,SEG-004,active
+CH-STORE,engaged,CITY-KOL,CUST-009836,medium,81,1,2499.0,"[""Pillows""]",medium,medium,0.225,East,-357,high,SEG-004,active
+CH-MKT,engaged,CITY-RPR,CUST-009947,medium,35,1,19999.0,"[""Bedding"", ""Mattresses""]",medium,medium,0.135,Central,-13,medium,SEG-002,inactive

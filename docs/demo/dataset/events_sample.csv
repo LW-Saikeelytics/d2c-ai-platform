@@ -1,0 +1,2641 @@
+category,customer_id,event_id,event_type,order_id,product_id,simulation_day
+Mattresses,CUST-000014,EVT-00000005,product_view,,PRD-MAT-005,1
+Mattresses,CUST-000014,EVT-00000006,add_to_cart,,PRD-MAT-005,1
+Mattresses,CUST-000014,EVT-00000007,purchase_intent,,PRD-MAT-005,1
+Mattresses,CUST-000014,EVT-00000008,purchase,ORD-00000001,PRD-MAT-007,1
+Pillows,CUST-001451,EVT-00000130,product_view,,PRD-PIL-001,1
+Pillows,CUST-001451,EVT-00000131,add_to_cart,,PRD-PIL-001,1
+Pillows,CUST-001451,EVT-00000132,cart_abandonment,,PRD-PIL-001,1
+Recliners,CUST-004106,EVT-00000352,product_view,,PRD-REC-002,1
+Recliners,CUST-004106,EVT-00000353,add_to_cart,,PRD-REC-002,1
+Recliners,CUST-004106,EVT-00000354,purchase_intent,,PRD-REC-002,1
+Sleep Accessories,CUST-005672,EVT-00000487,product_view,,PRD-ACC-004,1
+Pillows,CUST-006437,EVT-00000556,product_view,,PRD-PIL-001,1
+Mattresses,CUST-008638,EVT-00000755,product_view,,PRD-MAT-001,1
+Pillows,CUST-009101,EVT-00000799,product_view,,PRD-PIL-001,1
+Mattresses,CUST-009204,EVT-00000806,product_view,,PRD-MAT-001,1
+Mattresses,CUST-009204,EVT-00000807,add_to_cart,,PRD-MAT-001,1
+Mattresses,CUST-009204,EVT-00000808,purchase_intent,,PRD-MAT-001,1
+Mattresses,CUST-000014,EVT-00000867,product_view,,PRD-MAT-005,2
+Sleep Accessories,CUST-000108,EVT-00000875,product_view,,PRD-ACC-003,2
+Recliners,CUST-001286,EVT-00000999,product_view,,PRD-REC-001,2
+Recliners,CUST-001848,EVT-00001040,product_view,,PRD-REC-002,2
+Recliners,CUST-001848,EVT-00001041,add_to_cart,,PRD-REC-002,2
+Recliners,CUST-001848,EVT-00001042,purchase_intent,,PRD-REC-002,2
+Pillows,CUST-003007,EVT-00001159,product_view,,PRD-PIL-001,2
+Recliners,CUST-004106,EVT-00001262,product_view,,PRD-REC-001,2
+Recliners,CUST-005151,EVT-00001344,product_view,,PRD-REC-002,2
+Recliners,CUST-005151,EVT-00001345,add_to_cart,,PRD-REC-002,2
+Recliners,CUST-005151,EVT-00001346,purchase_intent,,PRD-REC-002,2
+Sofas,CUST-006437,EVT-00001448,product_view,,PRD-SOF-003,2
+Sofas,CUST-006437,EVT-00001449,add_to_cart,,PRD-SOF-003,2
+Sofas,CUST-006437,EVT-00001450,purchase_intent,,PRD-SOF-003,2
+Pillows,CUST-007290,EVT-00001528,product_view,,PRD-PIL-004,2
+Pillows,CUST-007290,EVT-00001529,add_to_cart,,PRD-PIL-004,2
+Pillows,CUST-007290,EVT-00001530,purchase_intent,,PRD-PIL-004,2
+Sleep Accessories,CUST-008362,EVT-00001641,product_view,,PRD-ACC-001,2
+Sleep Accessories,CUST-008362,EVT-00001642,add_to_cart,,PRD-ACC-001,2
+Sleep Accessories,CUST-008362,EVT-00001643,purchase_intent,,PRD-ACC-001,2
+Pillows,CUST-009101,EVT-00001694,product_view,,PRD-PIL-001,2
+Mattresses,CUST-009204,EVT-00001701,product_view,,PRD-MAT-001,2
+Sofas,CUST-009488,EVT-00001718,product_view,,PRD-SOF-003,2
+Sleep Accessories,CUST-000050,EVT-00001762,product_view,,PRD-ACC-002,3
+Sleep Accessories,CUST-000050,EVT-00001763,add_to_cart,,PRD-ACC-002,3
+Sleep Accessories,CUST-000050,EVT-00001764,purchase_intent,,PRD-ACC-002,3
+Sleep Accessories,CUST-000050,EVT-00001765,purchase,ORD-00000061,PRD-ACC-001,3
+Sleep Accessories,CUST-005672,EVT-00002269,product_view,,PRD-ACC-001,3
+Sleep Accessories,CUST-009101,EVT-00002634,product_view,,PRD-ACC-003,3
+Sofas,CUST-009175,EVT-00002640,product_view,,PRD-SOF-003,3
+Sofas,CUST-009488,EVT-00002660,product_view,,PRD-SOF-003,3
+Mattresses,CUST-009749,EVT-00002686,product_view,,PRD-MAT-001,3
+Pillows,CUST-009822,EVT-00002694,product_view,,PRD-PIL-003,3
+Sofas,CUST-000014,EVT-00002707,product_view,,PRD-SOF-003,4
+Sofas,CUST-000014,EVT-00002708,add_to_cart,,PRD-SOF-003,4
+Sofas,CUST-000014,EVT-00002709,cart_abandonment,,PRD-SOF-003,4
+Mattresses,CUST-001708,EVT-00002868,product_view,,PRD-MAT-005,4
+Mattresses,CUST-001708,EVT-00002869,add_to_cart,,PRD-MAT-005,4
+Mattresses,CUST-001708,EVT-00002870,cart_abandonment,,PRD-MAT-005,4
+Sleep Accessories,CUST-001915,EVT-00002896,product_view,,PRD-ACC-001,4
+Sleep Accessories,CUST-001915,EVT-00002897,add_to_cart,,PRD-ACC-001,4
+Sleep Accessories,CUST-001915,EVT-00002898,purchase_intent,,PRD-ACC-001,4
+Mattresses,CUST-002291,EVT-00002948,product_view,,PRD-MAT-005,4
+Bedding,CUST-002353,EVT-00002950,product_view,,PRD-BED-005,4
+Bedding,CUST-002353,EVT-00002951,add_to_cart,,PRD-BED-005,4
+Bedding,CUST-002353,EVT-00002952,cart_abandonment,,PRD-BED-005,4
+Bedding,CUST-003200,EVT-00003029,product_view,,PRD-BED-007,4
+Bedding,CUST-003200,EVT-00003030,add_to_cart,,PRD-BED-007,4
+Bedding,CUST-003200,EVT-00003031,purchase_intent,,PRD-BED-007,4
+Pillows,CUST-004106,EVT-00003126,product_view,,PRD-PIL-001,4
+Sleep Accessories,CUST-005179,EVT-00003242,product_view,,PRD-ACC-002,4
+Sleep Accessories,CUST-005179,EVT-00003243,add_to_cart,,PRD-ACC-002,4
+Sleep Accessories,CUST-005179,EVT-00003244,purchase_intent,,PRD-ACC-002,4
+Pillows,CUST-006437,EVT-00003380,product_view,,PRD-PIL-002,4
+Beds,CUST-007672,EVT-00003541,product_view,,PRD-BED-001,4
+Sleep Accessories,CUST-009101,EVT-00003698,product_view,,PRD-ACC-004,4
+Sleep Accessories,CUST-009101,EVT-00003699,add_to_cart,,PRD-ACC-004,4
+Sleep Accessories,CUST-009101,EVT-00003700,purchase_intent,,PRD-ACC-004,4
+Sofas,CUST-009749,EVT-00003757,product_view,,PRD-SOF-002,4
+Sofas,CUST-009749,EVT-00003758,add_to_cart,,PRD-SOF-002,4
+Sofas,CUST-009749,EVT-00003759,purchase_intent,,PRD-SOF-002,4
+Sofas,CUST-000050,EVT-00003790,product_view,,PRD-SOF-003,5
+Sofas,CUST-000050,EVT-00003791,add_to_cart,,PRD-SOF-003,5
+Sofas,CUST-000050,EVT-00003792,cart_abandonment,,PRD-SOF-003,5
+Sleep Accessories,CUST-000108,EVT-00003799,product_view,,PRD-ACC-003,5
+Sleep Accessories,CUST-000108,EVT-00003800,add_to_cart,,PRD-ACC-003,5
+Sleep Accessories,CUST-000108,EVT-00003801,purchase_intent,,PRD-ACC-003,5
+Sleep Accessories,CUST-000108,EVT-00003802,purchase,ORD-00000121,PRD-ACC-001,5
+Sleep Accessories,CUST-005672,EVT-00004410,product_view,,PRD-ACC-004,5
+Mattresses,CUST-006711,EVT-00004527,product_view,,PRD-MAT-001,5
+Mattresses,CUST-006711,EVT-00004528,add_to_cart,,PRD-MAT-001,5
+Mattresses,CUST-006711,EVT-00004529,purchase_intent,,PRD-MAT-001,5
+Bedding,CUST-008362,EVT-00004725,product_view,,PRD-BED-007,5
+Mattresses,CUST-008449,EVT-00004739,product_view,,PRD-MAT-001,5
+Mattresses,CUST-008449,EVT-00004740,add_to_cart,,PRD-MAT-001,5
+Mattresses,CUST-008449,EVT-00004741,purchase_intent,,PRD-MAT-001,5
+Mattresses,CUST-009204,EVT-00004835,product_view,,PRD-MAT-001,5
+Mattresses,CUST-009204,EVT-00004836,add_to_cart,,PRD-MAT-001,5
+Mattresses,CUST-009204,EVT-00004837,cart_abandonment,,PRD-MAT-001,5
+Recliners,CUST-009488,EVT-00004857,product_view,,PRD-REC-001,5
+Sleep Accessories,CUST-000050,EVT-00004914,product_view,,PRD-ACC-001,6
+Sleep Accessories,CUST-000050,EVT-00004915,add_to_cart,,PRD-ACC-001,6
+Sleep Accessories,CUST-000050,EVT-00004916,cart_abandonment,,PRD-ACC-001,6
+Sleep Accessories,CUST-000108,EVT-00004924,product_view,,PRD-ACC-001,6
+Sleep Accessories,CUST-000108,EVT-00004925,add_to_cart,,PRD-ACC-001,6
+Sleep Accessories,CUST-000108,EVT-00004926,purchase_intent,,PRD-ACC-001,6
+Pillows,CUST-003007,EVT-00005301,product_view,,PRD-PIL-001,6
+Pillows,CUST-003007,EVT-00005302,add_to_cart,,PRD-PIL-001,6
+Pillows,CUST-003007,EVT-00005303,cart_abandonment,,PRD-PIL-001,6
+Sleep Accessories,CUST-003200,EVT-00005317,product_view,,PRD-ACC-001,6
+Sleep Accessories,CUST-003200,EVT-00005318,add_to_cart,,PRD-ACC-001,6
+Sleep Accessories,CUST-003200,EVT-00005319,cart_abandonment,,PRD-ACC-001,6
+Bedding,CUST-003960,EVT-00005418,product_view,,PRD-BED-006,6
+Bedding,CUST-003960,EVT-00005419,add_to_cart,,PRD-BED-006,6
+Bedding,CUST-003960,EVT-00005420,cart_abandonment,,PRD-BED-006,6
+Recliners,CUST-005151,EVT-00005571,product_view,,PRD-REC-001,6
+Sofas,CUST-005457,EVT-00005613,product_view,,PRD-SOF-001,6
+Beds,CUST-005672,EVT-00005653,product_view,,PRD-BED-001,6
+Beds,CUST-005672,EVT-00005654,add_to_cart,,PRD-BED-001,6
+Beds,CUST-005672,EVT-00005655,purchase_intent,,PRD-BED-001,6
+Recliners,CUST-006260,EVT-00005707,product_view,,PRD-REC-001,6
+Pillows,CUST-006437,EVT-00005726,product_view,,PRD-PIL-004,6
+Recliners,CUST-007672,EVT-00005898,product_view,,PRD-REC-001,6
+Pillows,CUST-009101,EVT-00006106,product_view,,PRD-PIL-001,6
+Pillows,CUST-009101,EVT-00006107,add_to_cart,,PRD-PIL-001,6
+Pillows,CUST-009101,EVT-00006108,purchase_intent,,PRD-PIL-001,6
+Pillows,CUST-009101,EVT-00006109,purchase,ORD-00000181,PRD-PIL-001,6
+Sleep Accessories,CUST-009204,EVT-00006133,product_view,,PRD-ACC-004,6
+Recliners,CUST-009488,EVT-00006177,product_view,,PRD-REC-002,6
+Sleep Accessories,CUST-000108,EVT-00006256,product_view,,PRD-ACC-001,7
+Sleep Accessories,CUST-000108,EVT-00006257,add_to_cart,,PRD-ACC-001,7
+Sleep Accessories,CUST-000108,EVT-00006258,cart_abandonment,,PRD-ACC-001,7
+Recliners,CUST-001915,EVT-00006496,product_view,,PRD-REC-001,7
+Mattresses,CUST-002291,EVT-00006545,product_view,,PRD-MAT-003,7
+Sleep Accessories,CUST-002864,EVT-00006612,product_view,,PRD-ACC-003,7
+Pillows,CUST-003007,EVT-00006632,product_view,,PRD-PIL-001,7
+Sleep Accessories,CUST-003960,EVT-00006755,product_view,,PRD-ACC-003,7
+Mattresses,CUST-005121,EVT-00006884,product_view,,PRD-MAT-004,7
+Recliners,CUST-005151,EVT-00006892,product_view,,PRD-REC-001,7
+Recliners,CUST-006295,EVT-00007003,product_view,,PRD-REC-001,7
+Recliners,CUST-006295,EVT-00007004,add_to_cart,,PRD-REC-001,7
+Recliners,CUST-006295,EVT-00007005,cart_abandonment,,PRD-REC-001,7
+Sofas,CUST-006437,EVT-00007023,product_view,,PRD-SOF-003,7
+Mattresses,CUST-006711,EVT-00007053,product_view,,PRD-MAT-004,7
+Mattresses,CUST-007290,EVT-00007117,product_view,,PRD-MAT-002,7
+Mattresses,CUST-007290,EVT-00007118,add_to_cart,,PRD-MAT-002,7
+Mattresses,CUST-007290,EVT-00007119,cart_abandonment,,PRD-MAT-002,7
+Beds,CUST-007672,EVT-00007161,product_view,,PRD-BED-002,7
+Mattresses,CUST-008449,EVT-00007271,product_view,,PRD-MAT-003,7
+Sleep Accessories,CUST-009101,EVT-00007335,product_view,,PRD-ACC-001,7
+Pillows,CUST-009175,EVT-00007341,product_view,,PRD-PIL-001,7
+Pillows,CUST-009175,EVT-00007342,add_to_cart,,PRD-PIL-001,7
+Pillows,CUST-009175,EVT-00007343,cart_abandonment,,PRD-PIL-001,7
+Sofas,CUST-009749,EVT-00007399,product_view,,PRD-SOF-001,7
+Sleep Accessories,CUST-000050,EVT-00007426,product_view,,PRD-ACC-001,8
+Sleep Accessories,CUST-000050,EVT-00007427,add_to_cart,,PRD-ACC-001,8
+Sleep Accessories,CUST-000050,EVT-00007428,cart_abandonment,,PRD-ACC-001,8
+Pillows,CUST-003007,EVT-00007746,product_view,,PRD-PIL-004,8
+Sleep Accessories,CUST-003200,EVT-00007768,product_view,,PRD-ACC-001,8
+Beds,CUST-003960,EVT-00007812,product_view,,PRD-BED-001,8
+Sleep Accessories,CUST-005179,EVT-00007958,product_view,,PRD-ACC-003,8
+Sleep Accessories,CUST-005179,EVT-00007959,add_to_cart,,PRD-ACC-003,8
+Sleep Accessories,CUST-005179,EVT-00007960,cart_abandonment,,PRD-ACC-003,8
+Mattresses,CUST-007290,EVT-00008126,product_view,,PRD-MAT-003,8
+Mattresses,CUST-007290,EVT-00008127,add_to_cart,,PRD-MAT-003,8
+Mattresses,CUST-007290,EVT-00008128,cart_abandonment,,PRD-MAT-003,8
+Sleep Accessories,CUST-008362,EVT-00008235,product_view,,PRD-ACC-001,8
+Mattresses,CUST-009204,EVT-00008310,product_view,,PRD-MAT-005,8
+Mattresses,CUST-009204,EVT-00008311,add_to_cart,,PRD-MAT-005,8
+Mattresses,CUST-009204,EVT-00008312,purchase_intent,,PRD-MAT-005,8
+Mattresses,CUST-009204,EVT-00008313,purchase,ORD-00000240,PRD-MAT-007,8
+Mattresses,CUST-009947,EVT-00008383,product_view,,PRD-MAT-001,8
+Mattresses,CUST-009947,EVT-00008384,add_to_cart,,PRD-MAT-001,8
+Mattresses,CUST-009947,EVT-00008385,cart_abandonment,,PRD-MAT-001,8
+Sofas,CUST-000050,EVT-00008405,product_view,,PRD-SOF-002,9
+Bedding,CUST-002353,EVT-00008643,product_view,,PRD-BED-005,9
+Bedding,CUST-002353,EVT-00008644,add_to_cart,,PRD-BED-005,9
+Bedding,CUST-002353,EVT-00008645,cart_abandonment,,PRD-BED-005,9
+Pillows,CUST-003007,EVT-00008697,product_view,,PRD-PIL-001,9
+Beds,CUST-005672,EVT-00008969,product_view,,PRD-BED-001,9
+Beds,CUST-005672,EVT-00008970,add_to_cart,,PRD-BED-001,9
+Beds,CUST-005672,EVT-00008971,purchase_intent,,PRD-BED-001,9
+Beds,CUST-005860,EVT-00008996,product_view,,PRD-BED-001,9
+Beds,CUST-005860,EVT-00008997,add_to_cart,,PRD-BED-001,9
+Beds,CUST-005860,EVT-00008998,purchase_intent,,PRD-BED-001,9
+Sofas,CUST-006437,EVT-00009057,product_view,,PRD-SOF-001,9
+Sofas,CUST-006437,EVT-00009058,add_to_cart,,PRD-SOF-001,9
+Sofas,CUST-006437,EVT-00009059,cart_abandonment,,PRD-SOF-001,9
+Mattresses,CUST-006711,EVT-00009082,product_view,,PRD-MAT-003,9
+Mattresses,CUST-006711,EVT-00009083,add_to_cart,,PRD-MAT-003,9
+Mattresses,CUST-006711,EVT-00009084,cart_abandonment,,PRD-MAT-003,9
+Mattresses,CUST-007290,EVT-00009118,product_view,,PRD-MAT-001,9
+Bedding,CUST-008362,EVT-00009221,product_view,,PRD-BED-006,9
+Mattresses,CUST-009749,EVT-00009352,product_view,,PRD-MAT-006,9
+Mattresses,CUST-009749,EVT-00009353,add_to_cart,,PRD-MAT-006,9
+Mattresses,CUST-009749,EVT-00009354,purchase_intent,,PRD-MAT-006,9
+Mattresses,CUST-000014,EVT-00009371,product_view,,PRD-MAT-001,10
+Sleep Accessories,CUST-000050,EVT-00009375,product_view,,PRD-ACC-004,10
+Sleep Accessories,CUST-000108,EVT-00009379,product_view,,PRD-ACC-001,10
+Sleep Accessories,CUST-000108,EVT-00009380,add_to_cart,,PRD-ACC-001,10
+Sleep Accessories,CUST-000108,EVT-00009381,cart_abandonment,,PRD-ACC-001,10
+Sofas,CUST-003200,EVT-00009690,product_view,,PRD-SOF-001,10
+Pillows,CUST-004106,EVT-00009795,product_view,,PRD-PIL-002,10
+Recliners,CUST-005151,EVT-00009887,product_view,,PRD-REC-001,10
+Recliners,CUST-005151,EVT-00009888,add_to_cart,,PRD-REC-001,10
+Recliners,CUST-005151,EVT-00009889,cart_abandonment,,PRD-REC-001,10
+Mattresses,CUST-005179,EVT-00009891,product_view,,PRD-MAT-003,10
+Mattresses,CUST-005179,EVT-00009892,add_to_cart,,PRD-MAT-003,10
+Mattresses,CUST-005179,EVT-00009893,cart_abandonment,,PRD-MAT-003,10
+Sleep Accessories,CUST-005672,EVT-00009924,product_view,,PRD-ACC-001,10
+Recliners,CUST-006295,EVT-00010011,product_view,,PRD-REC-001,10
+Mattresses,CUST-008449,EVT-00010232,product_view,,PRD-MAT-004,10
+Sleep Accessories,CUST-009204,EVT-00010326,product_view,,PRD-ACC-001,10
+Sleep Accessories,CUST-009204,EVT-00010327,add_to_cart,,PRD-ACC-001,10
+Sleep Accessories,CUST-009204,EVT-00010328,cart_abandonment,,PRD-ACC-001,10
+Recliners,CUST-009488,EVT-00010360,product_view,,PRD-REC-002,10
+Recliners,CUST-009488,EVT-00010361,add_to_cart,,PRD-REC-002,10
+Recliners,CUST-009488,EVT-00010362,cart_abandonment,,PRD-REC-002,10
+Pillows,CUST-009836,EVT-00010410,product_view,,PRD-PIL-002,10
+Recliners,CUST-001286,EVT-00010577,product_view,,PRD-REC-001,11
+Recliners,CUST-001286,EVT-00010578,add_to_cart,,PRD-REC-001,11
+Recliners,CUST-001286,EVT-00010579,purchase_intent,,PRD-REC-001,11
+Sleep Accessories,CUST-001915,EVT-00010648,product_view,,PRD-ACC-001,11
+Sleep Accessories,CUST-001915,EVT-00010649,add_to_cart,,PRD-ACC-001,11
+Sleep Accessories,CUST-001915,EVT-00010650,purchase_intent,,PRD-ACC-001,11
+Sleep Accessories,CUST-001915,EVT-00010651,purchase,ORD-00000300,PRD-ACC-001,11
+Pillows,CUST-004106,EVT-00010870,product_view,,PRD-PIL-002,11
+Pillows,CUST-004106,EVT-00010871,add_to_cart,,PRD-PIL-002,11
+Pillows,CUST-004106,EVT-00010872,purchase_intent,,PRD-PIL-002,11
+Beds,CUST-005672,EVT-00011046,product_view,,PRD-BED-004,11
+Beds,CUST-006260,EVT-00011093,product_view,,PRD-BED-001,11
+Sleep Accessories,CUST-006295,EVT-00011094,product_view,,PRD-ACC-003,11
+Sleep Accessories,CUST-006295,EVT-00011095,add_to_cart,,PRD-ACC-003,11
+Sleep Accessories,CUST-006295,EVT-00011096,purchase_intent,,PRD-ACC-003,11
+Sofas,CUST-006437,EVT-00011112,product_view,,PRD-SOF-001,11
+Sofas,CUST-006437,EVT-00011113,add_to_cart,,PRD-SOF-001,11
+Sofas,CUST-006437,EVT-00011114,purchase_intent,,PRD-SOF-001,11
+Mattresses,CUST-006711,EVT-00011150,product_view,,PRD-MAT-001,11
+Pillows,CUST-007290,EVT-00011211,product_view,,PRD-PIL-003,11
+Mattresses,CUST-008449,EVT-00011317,product_view,,PRD-MAT-003,11
+Mattresses,CUST-008449,EVT-00011318,add_to_cart,,PRD-MAT-003,11
+Mattresses,CUST-008449,EVT-00011319,cart_abandonment,,PRD-MAT-003,11
+Pillows,CUST-009175,EVT-00011391,product_view,,PRD-PIL-001,11
+Pillows,CUST-009175,EVT-00011392,add_to_cart,,PRD-PIL-001,11
+Pillows,CUST-009175,EVT-00011393,cart_abandonment,,PRD-PIL-001,11
+Sofas,CUST-000014,EVT-00011495,product_view,,PRD-SOF-002,12
+Sofas,CUST-000014,EVT-00011496,add_to_cart,,PRD-SOF-002,12
+Sofas,CUST-000014,EVT-00011497,purchase_intent,,PRD-SOF-002,12
+Sleep Accessories,CUST-000050,EVT-00011502,product_view,,PRD-ACC-004,12
+Bedding,CUST-002353,EVT-00011816,product_view,,PRD-BED-005,12
+Bedding,CUST-002353,EVT-00011817,add_to_cart,,PRD-BED-005,12
+Bedding,CUST-002353,EVT-00011818,cart_abandonment,,PRD-BED-005,12
+Recliners,CUST-005151,EVT-00012106,product_view,,PRD-REC-001,12
+Recliners,CUST-005151,EVT-00012107,add_to_cart,,PRD-REC-001,12
+Recliners,CUST-005151,EVT-00012108,cart_abandonment,,PRD-REC-001,12
+Sleep Accessories,CUST-005672,EVT-00012153,product_view,,PRD-ACC-002,12
+Sleep Accessories,CUST-005672,EVT-00012154,add_to_cart,,PRD-ACC-002,12
+Sleep Accessories,CUST-005672,EVT-00012155,cart_abandonment,,PRD-ACC-002,12
+Beds,CUST-005860,EVT-00012172,product_view,,PRD-BED-003,12
+Bedding,CUST-008362,EVT-00012468,product_view,,PRD-BED-005,12
+Bedding,CUST-008362,EVT-00012469,add_to_cart,,PRD-BED-005,12
+Bedding,CUST-008362,EVT-00012470,purchase_intent,,PRD-BED-005,12
+Mattresses,CUST-008449,EVT-00012478,product_view,,PRD-MAT-006,12
+Mattresses,CUST-008638,EVT-00012488,product_view,,PRD-MAT-001,12
+Sleep Accessories,CUST-009101,EVT-00012530,product_view,,PRD-ACC-001,12
+Pillows,CUST-009590,EVT-00012582,product_view,,PRD-PIL-001,12
+Mattresses,CUST-001708,EVT-00012876,product_view,,PRD-MAT-007,13
+Recliners,CUST-001915,EVT-00012923,product_view,,PRD-REC-001,13
+Mattresses,CUST-002291,EVT-00012951,product_view,,PRD-MAT-001,13
+Mattresses,CUST-002291,EVT-00012952,add_to_cart,,PRD-MAT-001,13
+Mattresses,CUST-002291,EVT-00012953,cart_abandonment,,PRD-MAT-001,13
+Pillows,CUST-003007,EVT-00013036,product_view,,PRD-PIL-002,13
+Sleep Accessories,CUST-003200,EVT-00013058,product_view,,PRD-ACC-001,13
+Beds,CUST-003960,EVT-00013132,product_view,,PRD-BED-001,13
+Beds,CUST-003960,EVT-00013133,add_to_cart,,PRD-BED-001,13
+Beds,CUST-003960,EVT-00013134,cart_abandonment,,PRD-BED-001,13
+Recliners,CUST-004106,EVT-00013150,product_view,,PRD-REC-001,13
+Recliners,CUST-004106,EVT-00013151,add_to_cart,,PRD-REC-001,13
+Recliners,CUST-004106,EVT-00013152,purchase_intent,,PRD-REC-001,13
+Pillows,CUST-004106,EVT-00013153,purchase,ORD-00000359,PRD-PIL-003,13
+Pillows,CUST-004226,EVT-00013171,product_view,,PRD-PIL-003,13
+Pillows,CUST-004226,EVT-00013172,add_to_cart,,PRD-PIL-003,13
+Pillows,CUST-004226,EVT-00013173,cart_abandonment,,PRD-PIL-003,13
+Mattresses,CUST-005179,EVT-00013315,product_view,,PRD-MAT-001,13
+Mattresses,CUST-005179,EVT-00013316,add_to_cart,,PRD-MAT-001,13
+Mattresses,CUST-005179,EVT-00013317,purchase_intent,,PRD-MAT-001,13
+Sleep Accessories,CUST-005672,EVT-00013381,product_view,,PRD-ACC-001,13
+Pillows,CUST-006437,EVT-00013475,product_view,,PRD-PIL-001,13
+Mattresses,CUST-006711,EVT-00013508,product_view,,PRD-MAT-006,13
+Mattresses,CUST-006711,EVT-00013509,add_to_cart,,PRD-MAT-006,13
+Mattresses,CUST-006711,EVT-00013510,cart_abandonment,,PRD-MAT-006,13
+Pillows,CUST-007290,EVT-00013594,product_view,,PRD-PIL-003,13
+Bedding,CUST-007672,EVT-00013629,product_view,,PRD-BED-005,13
+Mattresses,CUST-008449,EVT-00013743,product_view,,PRD-MAT-006,13
+Pillows,CUST-009101,EVT-00013812,product_view,,PRD-PIL-001,13
+Pillows,CUST-009175,EVT-00013819,product_view,,PRD-PIL-002,13
+Sleep Accessories,CUST-009204,EVT-00013827,product_view,,PRD-ACC-001,13
+Sleep Accessories,CUST-009204,EVT-00013828,add_to_cart,,PRD-ACC-001,13
+Sleep Accessories,CUST-009204,EVT-00013829,cart_abandonment,,PRD-ACC-001,13
+Mattresses,CUST-009947,EVT-00013915,product_view,,PRD-MAT-001,13
+Mattresses,CUST-009947,EVT-00013916,add_to_cart,,PRD-MAT-001,13
+Mattresses,CUST-009947,EVT-00013917,cart_abandonment,,PRD-MAT-001,13
+Sleep Accessories,CUST-000108,EVT-00013943,product_view,,PRD-ACC-003,14
+Pillows,CUST-004106,EVT-00014490,product_view,,PRD-PIL-001,14
+Pillows,CUST-005151,EVT-00014638,product_view,,PRD-PIL-001,14
+Beds,CUST-005860,EVT-00014706,product_view,,PRD-BED-004,14
+Beds,CUST-005860,EVT-00014707,add_to_cart,,PRD-BED-004,14
+Beds,CUST-005860,EVT-00014708,cart_abandonment,,PRD-BED-004,14
+Pillows,CUST-006213,EVT-00014754,product_view,,PRD-PIL-001,14
+Pillows,CUST-006213,EVT-00014755,add_to_cart,,PRD-PIL-001,14
+Pillows,CUST-006213,EVT-00014756,cart_abandonment,,PRD-PIL-001,14
+Sleep Accessories,CUST-006295,EVT-00014766,product_view,,PRD-ACC-001,14
+Mattresses,CUST-006711,EVT-00014828,product_view,,PRD-MAT-006,14
+Sleep Accessories,CUST-008362,EVT-00015044,product_view,,PRD-ACC-001,14
+Mattresses,CUST-008449,EVT-00015050,product_view,,PRD-MAT-003,14
+Pillows,CUST-009175,EVT-00015155,product_view,,PRD-PIL-002,14
+Recliners,CUST-009488,EVT-00015174,product_view,,PRD-REC-002,14
+Mattresses,CUST-000014,EVT-00015211,product_view,,PRD-MAT-004,15
+Recliners,CUST-001286,EVT-00015316,product_view,,PRD-REC-001,15
+Recliners,CUST-001286,EVT-00015317,add_to_cart,,PRD-REC-001,15
+Recliners,CUST-001286,EVT-00015318,cart_abandonment,,PRD-REC-001,15
+Mattresses,CUST-001708,EVT-00015350,product_view,,PRD-MAT-005,15
+Pillows,CUST-003007,EVT-00015510,product_view,,PRD-PIL-001,15
+Sleep Accessories,CUST-003200,EVT-00015533,product_view,,PRD-ACC-002,15
+Sleep Accessories,CUST-003200,EVT-00015534,add_to_cart,,PRD-ACC-002,15
+Sleep Accessories,CUST-003200,EVT-00015535,cart_abandonment,,PRD-ACC-002,15
+Sleep Accessories,CUST-005121,EVT-00015720,product_view,,PRD-ACC-001,15
+Sleep Accessories,CUST-005121,EVT-00015721,add_to_cart,,PRD-ACC-001,15
+Sleep Accessories,CUST-005121,EVT-00015722,purchase_intent,,PRD-ACC-001,15
+Recliners,CUST-005151,EVT-00015723,product_view,,PRD-REC-001,15
+Recliners,CUST-005151,EVT-00015724,add_to_cart,,PRD-REC-001,15
+Recliners,CUST-005151,EVT-00015725,purchase_intent,,PRD-REC-001,15
+Pillows,CUST-005151,EVT-00015726,purchase,ORD-00000419,PRD-PIL-003,15
+Sofas,CUST-005457,EVT-00015750,product_view,,PRD-SOF-001,15
+Pillows,CUST-009175,EVT-00016108,product_view,,PRD-PIL-001,15
+Pillows,CUST-009175,EVT-00016109,add_to_cart,,PRD-PIL-001,15
+Pillows,CUST-009175,EVT-00016110,purchase_intent,,PRD-PIL-001,15
+Recliners,CUST-009488,EVT-00016140,product_view,,PRD-REC-001,15
+Recliners,CUST-009488,EVT-00016141,add_to_cart,,PRD-REC-001,15
+Recliners,CUST-009488,EVT-00016142,cart_abandonment,,PRD-REC-001,15
+Pillows,CUST-009590,EVT-00016149,product_view,,PRD-PIL-001,15
+Pillows,CUST-009590,EVT-00016150,add_to_cart,,PRD-PIL-001,15
+Pillows,CUST-009590,EVT-00016151,purchase_intent,,PRD-PIL-001,15
+Sleep Accessories,CUST-000050,EVT-00016209,product_view,,PRD-ACC-001,16
+Sleep Accessories,CUST-000050,EVT-00016210,add_to_cart,,PRD-ACC-001,16
+Sleep Accessories,CUST-000050,EVT-00016211,cart_abandonment,,PRD-ACC-001,16
+Sleep Accessories,CUST-000108,EVT-00016219,product_view,,PRD-ACC-004,16
+Sleep Accessories,CUST-000108,EVT-00016220,add_to_cart,,PRD-ACC-004,16
+Sleep Accessories,CUST-000108,EVT-00016221,purchase_intent,,PRD-ACC-004,16
+Mattresses,CUST-001708,EVT-00016382,product_view,,PRD-MAT-004,16
+Mattresses,CUST-001708,EVT-00016383,add_to_cart,,PRD-MAT-004,16
+Mattresses,CUST-001708,EVT-00016384,cart_abandonment,,PRD-MAT-004,16
+Sleep Accessories,CUST-001915,EVT-00016399,product_view,,PRD-ACC-001,16
+Sleep Accessories,CUST-001915,EVT-00016400,add_to_cart,,PRD-ACC-001,16
+Sleep Accessories,CUST-001915,EVT-00016401,cart_abandonment,,PRD-ACC-001,16
+Sofas,CUST-003200,EVT-00016503,product_view,,PRD-SOF-003,16
+Pillows,CUST-003700,EVT-00016543,product_view,,PRD-PIL-001,16
+Pillows,CUST-003700,EVT-00016544,add_to_cart,,PRD-PIL-001,16
+Pillows,CUST-003700,EVT-00016545,cart_abandonment,,PRD-PIL-001,16
+Pillows,CUST-005151,EVT-00016705,product_view,,PRD-PIL-002,16
+Pillows,CUST-005151,EVT-00016706,add_to_cart,,PRD-PIL-002,16
+Pillows,CUST-005151,EVT-00016707,cart_abandonment,,PRD-PIL-002,16
+Mattresses,CUST-005179,EVT-00016711,product_view,,PRD-MAT-006,16
+Sleep Accessories,CUST-005672,EVT-00016760,product_view,,PRD-ACC-004,16
+Mattresses,CUST-006711,EVT-00016858,product_view,,PRD-MAT-007,16
+Bedding,CUST-008362,EVT-00017023,product_view,,PRD-BED-008,16
+Bedding,CUST-008362,EVT-00017024,add_to_cart,,PRD-BED-008,16
+Bedding,CUST-008362,EVT-00017025,purchase_intent,,PRD-BED-008,16
+Mattresses,CUST-008449,EVT-00017031,product_view,,PRD-MAT-001,16
+Mattresses,CUST-008449,EVT-00017032,add_to_cart,,PRD-MAT-001,16
+Mattresses,CUST-008449,EVT-00017033,purchase_intent,,PRD-MAT-001,16
+Sleep Accessories,CUST-009101,EVT-00017105,product_view,,PRD-ACC-001,16
+Mattresses,CUST-009204,EVT-00017114,product_view,,PRD-MAT-004,16
+Beds,CUST-009488,EVT-00017133,product_view,,PRD-BED-001,16
+Beds,CUST-009488,EVT-00017134,add_to_cart,,PRD-BED-001,16
+Beds,CUST-009488,EVT-00017135,cart_abandonment,,PRD-BED-001,16
+Bedding,CUST-009947,EVT-00017173,product_view,,PRD-BED-007,16
+Sleep Accessories,CUST-000108,EVT-00017196,product_view,,PRD-ACC-001,17
+Pillows,CUST-001451,EVT-00017350,product_view,,PRD-PIL-001,17
+Pillows,CUST-001451,EVT-00017351,add_to_cart,,PRD-PIL-001,17
+Pillows,CUST-001451,EVT-00017352,purchase_intent,,PRD-PIL-001,17
+Beds,CUST-001451,EVT-00017353,purchase,ORD-00000478,PRD-BED-003,17
+Mattresses,CUST-001588,EVT-00017373,product_view,,PRD-MAT-003,17
+Mattresses,CUST-001588,EVT-00017374,add_to_cart,,PRD-MAT-003,17
+Mattresses,CUST-001588,EVT-00017375,purchase_intent,,PRD-MAT-003,17
+Recliners,CUST-001915,EVT-00017409,product_view,,PRD-REC-001,17
+Bedding,CUST-002353,EVT-00017441,product_view,,PRD-BED-005,17
+Sleep Accessories,CUST-002864,EVT-00017484,product_view,,PRD-ACC-001,17
+Sleep Accessories,CUST-003200,EVT-00017519,product_view,,PRD-ACC-001,17
+Sleep Accessories,CUST-003200,EVT-00017520,add_to_cart,,PRD-ACC-001,17
+Sleep Accessories,CUST-003200,EVT-00017521,purchase_intent,,PRD-ACC-001,17
+Sleep Accessories,CUST-005179,EVT-00017730,product_view,,PRD-ACC-003,17
+Beds,CUST-006250,EVT-00017835,product_view,,PRD-BED-001,17
+Beds,CUST-006250,EVT-00017836,add_to_cart,,PRD-BED-001,17
+Beds,CUST-006250,EVT-00017837,purchase_intent,,PRD-BED-001,17
+Pillows,CUST-006437,EVT-00017857,product_view,,PRD-PIL-001,17
+Pillows,CUST-006437,EVT-00017858,add_to_cart,,PRD-PIL-001,17
+Pillows,CUST-006437,EVT-00017859,purchase_intent,,PRD-PIL-001,17
+Bedding,CUST-007672,EVT-00017993,product_view,,PRD-BED-007,17
+Bedding,CUST-007672,EVT-00017994,add_to_cart,,PRD-BED-007,17
+Bedding,CUST-007672,EVT-00017995,purchase_intent,,PRD-BED-007,17
+Mattresses,CUST-009204,EVT-00018207,product_view,,PRD-MAT-001,17
+Mattresses,CUST-009204,EVT-00018208,add_to_cart,,PRD-MAT-001,17
+Mattresses,CUST-009204,EVT-00018209,cart_abandonment,,PRD-MAT-001,17
+Beds,CUST-009488,EVT-00018247,product_view,,PRD-BED-003,17
+Beds,CUST-009488,EVT-00018248,add_to_cart,,PRD-BED-003,17
+Beds,CUST-009488,EVT-00018249,cart_abandonment,,PRD-BED-003,17
+Pillows,CUST-009590,EVT-00018261,product_view,,PRD-PIL-003,17
+Bedding,CUST-009947,EVT-00018290,product_view,,PRD-BED-007,17
+Pillows,CUST-000050,EVT-00018299,product_view,,PRD-PIL-001,18
+Sleep Accessories,CUST-000108,EVT-00018304,product_view,,PRD-ACC-001,18
+Sleep Accessories,CUST-000108,EVT-00018305,add_to_cart,,PRD-ACC-001,18
+Sleep Accessories,CUST-000108,EVT-00018306,purchase_intent,,PRD-ACC-001,18
+Recliners,CUST-001286,EVT-00018433,product_view,,PRD-REC-001,18
+Mattresses,CUST-001588,EVT-00018463,product_view,,PRD-MAT-003,18
+Sofas,CUST-003200,EVT-00018634,product_view,,PRD-SOF-003,18
+Sofas,CUST-003200,EVT-00018635,add_to_cart,,PRD-SOF-003,18
+Sofas,CUST-003200,EVT-00018636,cart_abandonment,,PRD-SOF-003,18
+Pillows,CUST-003339,EVT-00018650,product_view,,PRD-PIL-004,18
+Recliners,CUST-004106,EVT-00018738,product_view,,PRD-REC-001,18
+Sleep Accessories,CUST-005672,EVT-00018918,product_view,,PRD-ACC-001,18
+Mattresses,CUST-008449,EVT-00019185,product_view,,PRD-MAT-001,18
+Mattresses,CUST-008449,EVT-00019186,add_to_cart,,PRD-MAT-001,18
+Mattresses,CUST-008449,EVT-00019187,purchase_intent,,PRD-MAT-001,18
+Mattresses,CUST-008449,EVT-00019188,purchase,ORD-00000537,PRD-MAT-006,18
+Sleep Accessories,CUST-009101,EVT-00019248,product_view,,PRD-ACC-001,18
+Sofas,CUST-009175,EVT-00019254,product_view,,PRD-SOF-004,18
+Mattresses,CUST-009204,EVT-00019256,product_view,,PRD-MAT-005,18
+Mattresses,CUST-009204,EVT-00019257,add_to_cart,,PRD-MAT-005,18
+Mattresses,CUST-009204,EVT-00019258,cart_abandonment,,PRD-MAT-005,18
+Pillows,CUST-009590,EVT-00019296,product_view,,PRD-PIL-001,18
+Bedding,CUST-009947,EVT-00019338,product_view,,PRD-BED-007,18
+Recliners,CUST-001286,EVT-00019491,product_view,,PRD-REC-001,19
+Recliners,CUST-001286,EVT-00019492,add_to_cart,,PRD-REC-001,19
+Recliners,CUST-001286,EVT-00019493,purchase_intent,,PRD-REC-001,19
+Mattresses,CUST-001588,EVT-00019532,product_view,,PRD-MAT-001,19
+Beds,CUST-002864,EVT-00019676,product_view,,PRD-BED-003,19
+Beds,CUST-002864,EVT-00019677,add_to_cart,,PRD-BED-003,19
+Beds,CUST-002864,EVT-00019678,purchase_intent,,PRD-BED-003,19
+Beds,CUST-005860,EVT-00020005,product_view,,PRD-BED-002,19
+Beds,CUST-005860,EVT-00020006,add_to_cart,,PRD-BED-002,19
+Beds,CUST-005860,EVT-00020007,cart_abandonment,,PRD-BED-002,19
+Mattresses,CUST-006250,EVT-00020030,product_view,,PRD-MAT-003,19
+Pillows,CUST-006437,EVT-00020055,product_view,,PRD-PIL-002,19
+Recliners,CUST-007672,EVT-00020221,product_view,,PRD-REC-001,19
+Recliners,CUST-007672,EVT-00020222,add_to_cart,,PRD-REC-001,19
+Recliners,CUST-007672,EVT-00020223,cart_abandonment,,PRD-REC-001,19
+Mattresses,CUST-008449,EVT-00020309,product_view,,PRD-MAT-001,19
+Mattresses,CUST-008449,EVT-00020310,add_to_cart,,PRD-MAT-001,19
+Mattresses,CUST-008449,EVT-00020311,cart_abandonment,,PRD-MAT-001,19
+Pillows,CUST-009175,EVT-00020410,product_view,,PRD-PIL-001,19
+Pillows,CUST-009175,EVT-00020411,add_to_cart,,PRD-PIL-001,19
+Pillows,CUST-009175,EVT-00020412,cart_abandonment,,PRD-PIL-001,19
+Sleep Accessories,CUST-000108,EVT-00020515,product_view,,PRD-ACC-001,20
+Sleep Accessories,CUST-000108,EVT-00020516,add_to_cart,,PRD-ACC-001,20
+Sleep Accessories,CUST-000108,EVT-00020517,cart_abandonment,,PRD-ACC-001,20
+Recliners,CUST-001286,EVT-00020679,product_view,,PRD-REC-001,20
+Mattresses,CUST-001588,EVT-00020716,product_view,,PRD-MAT-006,20
+Mattresses,CUST-001588,EVT-00020717,add_to_cart,,PRD-MAT-006,20
+Mattresses,CUST-001588,EVT-00020718,cart_abandonment,,PRD-MAT-006,20
+Sleep Accessories,CUST-001915,EVT-00020772,product_view,,PRD-ACC-001,20
+Sleep Accessories,CUST-002864,EVT-00020860,product_view,,PRD-ACC-004,20
+Sleep Accessories,CUST-002864,EVT-00020861,add_to_cart,,PRD-ACC-004,20
+Sleep Accessories,CUST-002864,EVT-00020862,cart_abandonment,,PRD-ACC-004,20
+Pillows,CUST-003007,EVT-00020878,product_view,,PRD-PIL-002,20
+Pillows,CUST-004106,EVT-00021027,product_view,,PRD-PIL-002,20
+Pillows,CUST-005151,EVT-00021144,product_view,,PRD-PIL-002,20
+Beds,CUST-005672,EVT-00021204,product_view,,PRD-BED-003,20
+Beds,CUST-005672,EVT-00021205,add_to_cart,,PRD-BED-003,20
+Beds,CUST-005672,EVT-00021206,purchase_intent,,PRD-BED-003,20
+Beds,CUST-005860,EVT-00021231,product_view,,PRD-BED-001,20
+Mattresses,CUST-006260,EVT-00021291,product_view,,PRD-MAT-003,20
+Mattresses,CUST-006260,EVT-00021292,add_to_cart,,PRD-MAT-003,20
+Mattresses,CUST-006260,EVT-00021293,purchase_intent,,PRD-MAT-003,20
+Sofas,CUST-006437,EVT-00021311,product_view,,PRD-SOF-003,20
+Mattresses,CUST-006711,EVT-00021350,product_view,,PRD-MAT-004,20
+Mattresses,CUST-006711,EVT-00021351,add_to_cart,,PRD-MAT-004,20
+Mattresses,CUST-006711,EVT-00021352,cart_abandonment,,PRD-MAT-004,20
+Beds,CUST-007672,EVT-00021466,product_view,,PRD-BED-001,20
+Mattresses,CUST-008638,EVT-00021599,product_view,,PRD-MAT-001,20
+Mattresses,CUST-008638,EVT-00021600,add_to_cart,,PRD-MAT-001,20
+Mattresses,CUST-008638,EVT-00021601,purchase_intent,,PRD-MAT-001,20
+Mattresses,CUST-008638,EVT-00021602,purchase,ORD-00000597,PRD-MAT-001,20
+Pillows,CUST-009175,EVT-00021641,product_view,,PRD-PIL-004,20
+Pillows,CUST-009175,EVT-00021642,add_to_cart,,PRD-PIL-004,20
+Pillows,CUST-009175,EVT-00021643,cart_abandonment,,PRD-PIL-004,20
+Mattresses,CUST-009204,EVT-00021646,product_view,,PRD-MAT-002,20
+Sofas,CUST-009749,EVT-00021718,product_view,,PRD-SOF-001,20
+Sofas,CUST-009749,EVT-00021719,add_to_cart,,PRD-SOF-001,20
+Sofas,CUST-009749,EVT-00021720,cart_abandonment,,PRD-SOF-001,20
+Bedding,CUST-009947,EVT-00021736,product_view,,PRD-BED-006,20
+Bedding,CUST-009947,EVT-00021737,add_to_cart,,PRD-BED-006,20
+Bedding,CUST-009947,EVT-00021738,cart_abandonment,,PRD-BED-006,20
+Mattresses,CUST-001588,EVT-00021979,product_view,,PRD-MAT-005,21
+Mattresses,CUST-001588,EVT-00021980,add_to_cart,,PRD-MAT-005,21
+Mattresses,CUST-001588,EVT-00021981,cart_abandonment,,PRD-MAT-005,21
+Bedding,CUST-002353,EVT-00022063,product_view,,PRD-BED-005,21
+Bedding,CUST-002353,EVT-00022064,add_to_cart,,PRD-BED-005,21
+Bedding,CUST-002353,EVT-00022065,cart_abandonment,,PRD-BED-005,21
+Bedding,CUST-003200,EVT-00022151,product_view,,PRD-BED-007,21
+Beds,CUST-003700,EVT-00022208,product_view,,PRD-BED-001,21
+Sleep Accessories,CUST-005457,EVT-00022420,product_view,,PRD-ACC-004,21
+Sleep Accessories,CUST-005457,EVT-00022421,add_to_cart,,PRD-ACC-004,21
+Sleep Accessories,CUST-005457,EVT-00022422,purchase_intent,,PRD-ACC-004,21
+Beds,CUST-005860,EVT-00022455,product_view,,PRD-BED-001,21
+Mattresses,CUST-006260,EVT-00022501,product_view,,PRD-MAT-001,21
+Sofas,CUST-006437,EVT-00022519,product_view,,PRD-SOF-004,21
+Mattresses,CUST-006711,EVT-00022554,product_view,,PRD-MAT-001,21
+Pillows,CUST-007290,EVT-00022615,product_view,,PRD-PIL-003,21
+Pillows,CUST-007290,EVT-00022616,add_to_cart,,PRD-PIL-003,21
+Pillows,CUST-007290,EVT-00022617,purchase_intent,,PRD-PIL-003,21
+Sleep Accessories,CUST-008362,EVT-00022722,product_view,,PRD-ACC-001,21
+Sleep Accessories,CUST-009101,EVT-00022826,product_view,,PRD-ACC-004,21
+Sleep Accessories,CUST-009101,EVT-00022827,add_to_cart,,PRD-ACC-004,21
+Sleep Accessories,CUST-009101,EVT-00022828,cart_abandonment,,PRD-ACC-004,21
+Mattresses,CUST-009204,EVT-00022841,product_view,,PRD-MAT-006,21
+Sofas,CUST-009488,EVT-00022864,product_view,,PRD-SOF-003,21
+Bedding,CUST-009590,EVT-00022871,product_view,,PRD-BED-007,21
+Bedding,CUST-009590,EVT-00022872,add_to_cart,,PRD-BED-007,21
+Bedding,CUST-009590,EVT-00022873,cart_abandonment,,PRD-BED-007,21
+Mattresses,CUST-009749,EVT-00022898,product_view,,PRD-MAT-003,21
+Mattresses,CUST-009749,EVT-00022899,add_to_cart,,PRD-MAT-003,21
+Mattresses,CUST-009749,EVT-00022900,purchase_intent,,PRD-MAT-003,21
+Bedding,CUST-009822,EVT-00022909,product_view,,PRD-BED-007,21
+Bedding,CUST-009822,EVT-00022910,add_to_cart,,PRD-BED-007,21
+Bedding,CUST-009822,EVT-00022911,cart_abandonment,,PRD-BED-007,21
+Pillows,CUST-003700,EVT-00023264,product_view,,PRD-PIL-002,22
+Pillows,CUST-003700,EVT-00023265,add_to_cart,,PRD-PIL-002,22
+Pillows,CUST-003700,EVT-00023266,purchase_intent,,PRD-PIL-002,22
+Pillows,CUST-003700,EVT-00023267,purchase,ORD-00000656,PRD-PIL-001,22
+Pillows,CUST-005179,EVT-00023441,product_view,,PRD-PIL-001,22
+Pillows,CUST-005179,EVT-00023442,add_to_cart,,PRD-PIL-001,22
+Pillows,CUST-005179,EVT-00023443,purchase_intent,,PRD-PIL-001,22
+Sleep Accessories,CUST-005672,EVT-00023484,product_view,,PRD-ACC-001,22
+Sleep Accessories,CUST-005672,EVT-00023485,add_to_cart,,PRD-ACC-001,22
+Sleep Accessories,CUST-005672,EVT-00023486,cart_abandonment,,PRD-ACC-001,22
+Sofas,CUST-006437,EVT-00023569,product_view,,PRD-SOF-001,22
+Sofas,CUST-006437,EVT-00023570,add_to_cart,,PRD-SOF-001,22
+Sofas,CUST-006437,EVT-00023571,cart_abandonment,,PRD-SOF-001,22
+Bedding,CUST-007672,EVT-00023655,product_view,,PRD-BED-006,22
+Bedding,CUST-007672,EVT-00023656,add_to_cart,,PRD-BED-006,22
+Bedding,CUST-007672,EVT-00023657,cart_abandonment,,PRD-BED-006,22
+Pillows,CUST-009101,EVT-00023782,product_view,,PRD-PIL-004,22
+Sofas,CUST-009749,EVT-00023839,product_view,,PRD-SOF-002,22
+Sleep Accessories,CUST-009822,EVT-00023846,product_view,,PRD-ACC-001,22
+Pillows,CUST-000050,EVT-00023868,product_view,,PRD-PIL-004,23
+Recliners,CUST-001286,EVT-00024010,product_view,,PRD-REC-001,23
+Mattresses,CUST-001588,EVT-00024055,product_view,,PRD-MAT-001,23
+Mattresses,CUST-001588,EVT-00024056,add_to_cart,,PRD-MAT-001,23
+Mattresses,CUST-001588,EVT-00024057,cart_abandonment,,PRD-MAT-001,23
+Bedding,CUST-003200,EVT-00024249,product_view,,PRD-BED-008,23
+Bedding,CUST-003200,EVT-00024250,add_to_cart,,PRD-BED-008,23
+Bedding,CUST-003200,EVT-00024251,cart_abandonment,,PRD-BED-008,23
+Pillows,CUST-004106,EVT-00024337,product_view,,PRD-PIL-001,23
+Recliners,CUST-005151,EVT-00024438,product_view,,PRD-REC-001,23
+Beds,CUST-006250,EVT-00024539,product_view,,PRD-BED-003,23
+Beds,CUST-006250,EVT-00024540,add_to_cart,,PRD-BED-003,23
+Beds,CUST-006250,EVT-00024541,cart_abandonment,,PRD-BED-003,23
+Sleep Accessories,CUST-006295,EVT-00024546,product_view,,PRD-ACC-003,23
+Sofas,CUST-006437,EVT-00024557,product_view,,PRD-SOF-002,23
+Mattresses,CUST-006711,EVT-00024593,product_view,,PRD-MAT-001,23
+Mattresses,CUST-006711,EVT-00024594,add_to_cart,,PRD-MAT-001,23
+Mattresses,CUST-006711,EVT-00024595,purchase_intent,,PRD-MAT-001,23
+Pillows,CUST-007290,EVT-00024643,product_view,,PRD-PIL-002,23
+Pillows,CUST-007290,EVT-00024644,add_to_cart,,PRD-PIL-002,23
+Pillows,CUST-007290,EVT-00024645,cart_abandonment,,PRD-PIL-002,23
+Sleep Accessories,CUST-009101,EVT-00024812,product_view,,PRD-ACC-004,23
+Sleep Accessories,CUST-009101,EVT-00024813,add_to_cart,,PRD-ACC-004,23
+Sleep Accessories,CUST-009101,EVT-00024814,purchase_intent,,PRD-ACC-004,23
+Pillows,CUST-009175,EVT-00024823,product_view,,PRD-PIL-003,23
+Pillows,CUST-009175,EVT-00024824,add_to_cart,,PRD-PIL-003,23
+Pillows,CUST-009175,EVT-00024825,cart_abandonment,,PRD-PIL-003,23
+Mattresses,CUST-009204,EVT-00024827,product_view,,PRD-MAT-001,23
+Mattresses,CUST-009947,EVT-00024890,product_view,,PRD-MAT-003,23
+Sofas,CUST-000050,EVT-00024894,product_view,,PRD-SOF-004,24
+Pillows,CUST-003007,EVT-00025189,product_view,,PRD-PIL-001,24
+Pillows,CUST-003007,EVT-00025190,add_to_cart,,PRD-PIL-001,24
+Pillows,CUST-003007,EVT-00025191,purchase_intent,,PRD-PIL-001,24
+Bedding,CUST-003200,EVT-00025213,product_view,,PRD-BED-006,24
+Bedding,CUST-003200,EVT-00025214,add_to_cart,,PRD-BED-006,24
+Bedding,CUST-003200,EVT-00025215,cart_abandonment,,PRD-BED-006,24
+Pillows,CUST-005179,EVT-00025432,product_view,,PRD-PIL-001,24
+Pillows,CUST-005179,EVT-00025433,add_to_cart,,PRD-PIL-001,24
+Pillows,CUST-005179,EVT-00025434,cart_abandonment,,PRD-PIL-001,24
+Sleep Accessories,CUST-005672,EVT-00025496,product_view,,PRD-ACC-001,24
+Sleep Accessories,CUST-005672,EVT-00025497,add_to_cart,,PRD-ACC-001,24
+Sleep Accessories,CUST-005672,EVT-00025498,purchase_intent,,PRD-ACC-001,24
+Sleep Accessories,CUST-005672,EVT-00025499,purchase,ORD-00000716,PRD-ACC-001,24
+Pillows,CUST-006437,EVT-00025589,product_view,,PRD-PIL-001,24
+Pillows,CUST-006437,EVT-00025590,add_to_cart,,PRD-PIL-001,24
+Pillows,CUST-006437,EVT-00025591,cart_abandonment,,PRD-PIL-001,24
+Mattresses,CUST-008449,EVT-00025795,product_view,,PRD-MAT-006,24
+Bedding,CUST-009590,EVT-00025882,product_view,,PRD-BED-007,24
+Bedding,CUST-009947,EVT-00025919,product_view,,PRD-BED-005,24
+Bedding,CUST-009947,EVT-00025920,add_to_cart,,PRD-BED-005,24
+Bedding,CUST-009947,EVT-00025921,cart_abandonment,,PRD-BED-005,24
+Sleep Accessories,CUST-000108,EVT-00025943,product_view,,PRD-ACC-001,25
+Sleep Accessories,CUST-000108,EVT-00025944,add_to_cart,,PRD-ACC-001,25
+Sleep Accessories,CUST-000108,EVT-00025945,cart_abandonment,,PRD-ACC-001,25
+Recliners,CUST-001915,EVT-00026115,product_view,,PRD-REC-002,25
+Recliners,CUST-001915,EVT-00026116,add_to_cart,,PRD-REC-002,25
+Recliners,CUST-001915,EVT-00026117,cart_abandonment,,PRD-REC-002,25
+Recliners,CUST-002864,EVT-00026183,product_view,,PRD-REC-002,25
+Sofas,CUST-003200,EVT-00026214,product_view,,PRD-SOF-001,25
+Sofas,CUST-003200,EVT-00026215,add_to_cart,,PRD-SOF-001,25
+Sofas,CUST-003200,EVT-00026216,purchase_intent,,PRD-SOF-001,25
+Beds,CUST-005860,EVT-00026459,product_view,,PRD-BED-002,25
+Beds,CUST-006213,EVT-00026490,product_view,,PRD-BED-001,25
+Sofas,CUST-006437,EVT-00026518,product_view,,PRD-SOF-004,25
+Sofas,CUST-006437,EVT-00026519,add_to_cart,,PRD-SOF-004,25
+Sofas,CUST-006437,EVT-00026520,cart_abandonment,,PRD-SOF-004,25
+Recliners,CUST-007672,EVT-00026658,product_view,,PRD-REC-002,25
+Sofas,CUST-009175,EVT-00026813,product_view,,PRD-SOF-003,25
+Pillows,CUST-009590,EVT-00026859,product_view,,PRD-PIL-002,25
+Bedding,CUST-009947,EVT-00026894,product_view,,PRD-BED-007,25
+Bedding,CUST-009947,EVT-00026895,add_to_cart,,PRD-BED-007,25
+Bedding,CUST-009947,EVT-00026896,cart_abandonment,,PRD-BED-007,25
+Recliners,CUST-001286,EVT-00027055,product_view,,PRD-REC-001,26
+Mattresses,CUST-001451,EVT-00027077,product_view,,PRD-MAT-003,26
+Mattresses,CUST-001451,EVT-00027078,add_to_cart,,PRD-MAT-003,26
+Mattresses,CUST-001451,EVT-00027079,cart_abandonment,,PRD-MAT-003,26
+Mattresses,CUST-001588,EVT-00027093,product_view,,PRD-MAT-001,26
+Sleep Accessories,CUST-003200,EVT-00027295,product_view,,PRD-ACC-003,26
+Beds,CUST-003700,EVT-00027348,product_view,,PRD-BED-002,26
+Beds,CUST-003700,EVT-00027349,add_to_cart,,PRD-BED-002,26
+Beds,CUST-003700,EVT-00027350,cart_abandonment,,PRD-BED-002,26
+Pillows,CUST-004106,EVT-00027400,product_view,,PRD-PIL-001,26
+Recliners,CUST-005151,EVT-00027488,product_view,,PRD-REC-002,26
+Beds,CUST-005672,EVT-00027553,product_view,,PRD-BED-004,26
+Beds,CUST-005672,EVT-00027554,add_to_cart,,PRD-BED-004,26
+Beds,CUST-005672,EVT-00027555,cart_abandonment,,PRD-BED-004,26
+Recliners,CUST-006260,EVT-00027605,product_view,,PRD-REC-001,26
+Recliners,CUST-006295,EVT-00027612,product_view,,PRD-REC-001,26
+Recliners,CUST-006295,EVT-00027613,add_to_cart,,PRD-REC-001,26
+Recliners,CUST-006295,EVT-00027614,purchase_intent,,PRD-REC-001,26
+Sleep Accessories,CUST-006295,EVT-00027615,purchase,ORD-00000775,PRD-ACC-001,26
+Sofas,CUST-006437,EVT-00027634,product_view,,PRD-SOF-003,26
+Mattresses,CUST-008638,EVT-00027869,product_view,,PRD-MAT-001,26
+Mattresses,CUST-008638,EVT-00027870,add_to_cart,,PRD-MAT-001,26
+Mattresses,CUST-008638,EVT-00027871,cart_abandonment,,PRD-MAT-001,26
+Pillows,CUST-009101,EVT-00027924,product_view,,PRD-PIL-001,26
+Bedding,CUST-009590,EVT-00027979,product_view,,PRD-BED-007,26
+Sofas,CUST-009749,EVT-00028012,product_view,,PRD-SOF-003,26
+Sofas,CUST-009749,EVT-00028013,add_to_cart,,PRD-SOF-003,26
+Sofas,CUST-009749,EVT-00028014,cart_abandonment,,PRD-SOF-003,26
+Pillows,CUST-009836,EVT-00028035,product_view,,PRD-PIL-002,26
+Sofas,CUST-000014,EVT-00028059,product_view,,PRD-SOF-004,27
+Sofas,CUST-000014,EVT-00028060,add_to_cart,,PRD-SOF-004,27
+Sofas,CUST-000014,EVT-00028061,cart_abandonment,,PRD-SOF-004,27
+Sleep Accessories,CUST-000108,EVT-00028071,product_view,,PRD-ACC-002,27
+Sleep Accessories,CUST-000108,EVT-00028072,add_to_cart,,PRD-ACC-002,27
+Sleep Accessories,CUST-000108,EVT-00028073,purchase_intent,,PRD-ACC-002,27
+Mattresses,CUST-000524,EVT-00028139,product_view,,PRD-MAT-001,27
+Mattresses,CUST-001451,EVT-00028263,product_view,,PRD-MAT-003,27
+Mattresses,CUST-001588,EVT-00028290,product_view,,PRD-MAT-005,27
+Bedding,CUST-002353,EVT-00028372,product_view,,PRD-BED-007,27
+Bedding,CUST-002353,EVT-00028373,add_to_cart,,PRD-BED-007,27
+Bedding,CUST-002353,EVT-00028374,purchase_intent,,PRD-BED-007,27
+Recliners,CUST-002864,EVT-00028446,product_view,,PRD-REC-001,27
+Recliners,CUST-002864,EVT-00028447,add_to_cart,,PRD-REC-001,27
+Recliners,CUST-002864,EVT-00028448,cart_abandonment,,PRD-REC-001,27
+Bedding,CUST-003200,EVT-00028495,product_view,,PRD-BED-005,27
+Pillows,CUST-003339,EVT-00028528,product_view,,PRD-PIL-001,27
+Pillows,CUST-004106,EVT-00028611,product_view,,PRD-PIL-002,27
+Pillows,CUST-004106,EVT-00028612,add_to_cart,,PRD-PIL-002,27
+Pillows,CUST-004106,EVT-00028613,cart_abandonment,,PRD-PIL-002,27
+Recliners,CUST-005151,EVT-00028732,product_view,,PRD-REC-001,27
+Recliners,CUST-005151,EVT-00028733,add_to_cart,,PRD-REC-001,27
+Recliners,CUST-005151,EVT-00028734,cart_abandonment,,PRD-REC-001,27
+Beds,CUST-005672,EVT-00028794,product_view,,PRD-BED-003,27
+Beds,CUST-005672,EVT-00028795,add_to_cart,,PRD-BED-003,27
+Beds,CUST-005672,EVT-00028796,cart_abandonment,,PRD-BED-003,27
+Beds,CUST-005860,EVT-00028820,product_view,,PRD-BED-002,27
+Beds,CUST-006260,EVT-00028881,product_view,,PRD-BED-001,27
+Recliners,CUST-006295,EVT-00028886,product_view,,PRD-REC-001,27
+Recliners,CUST-006295,EVT-00028887,add_to_cart,,PRD-REC-001,27
+Recliners,CUST-006295,EVT-00028888,cart_abandonment,,PRD-REC-001,27
+Mattresses,CUST-007290,EVT-00028978,product_view,,PRD-MAT-004,27
+Mattresses,CUST-007290,EVT-00028979,add_to_cart,,PRD-MAT-004,27
+Mattresses,CUST-007290,EVT-00028980,cart_abandonment,,PRD-MAT-004,27
+Bedding,CUST-007672,EVT-00029023,product_view,,PRD-BED-006,27
+Sleep Accessories,CUST-008362,EVT-00029124,product_view,,PRD-ACC-001,27
+Sleep Accessories,CUST-008362,EVT-00029125,add_to_cart,,PRD-ACC-001,27
+Sleep Accessories,CUST-008362,EVT-00029126,cart_abandonment,,PRD-ACC-001,27
+Pillows,CUST-009175,EVT-00029221,product_view,,PRD-PIL-004,27
+Sleep Accessories,CUST-009204,EVT-00029226,product_view,,PRD-ACC-001,27
+Bedding,CUST-009590,EVT-00029269,product_view,,PRD-BED-007,27
+Bedding,CUST-009590,EVT-00029270,add_to_cart,,PRD-BED-007,27
+Bedding,CUST-009590,EVT-00029271,cart_abandonment,,PRD-BED-007,27
+Bedding,CUST-009822,EVT-00029305,product_view,,PRD-BED-007,27
+Recliners,CUST-001848,EVT-00029559,product_view,,PRD-REC-001,28
+Recliners,CUST-001848,EVT-00029560,add_to_cart,,PRD-REC-001,28
+Recliners,CUST-001848,EVT-00029561,cart_abandonment,,PRD-REC-001,28
+Sleep Accessories,CUST-002864,EVT-00029658,product_view,,PRD-ACC-003,28
+Sleep Accessories,CUST-002864,EVT-00029659,add_to_cart,,PRD-ACC-003,28
+Sleep Accessories,CUST-002864,EVT-00029660,cart_abandonment,,PRD-ACC-003,28
+Sofas,CUST-003200,EVT-00029716,product_view,,PRD-SOF-001,28
+Pillows,CUST-003700,EVT-00029768,product_view,,PRD-PIL-002,28
+Bedding,CUST-003960,EVT-00029804,product_view,,PRD-BED-006,28
+Bedding,CUST-003960,EVT-00029805,add_to_cart,,PRD-BED-006,28
+Bedding,CUST-003960,EVT-00029806,purchase_intent,,PRD-BED-006,28
+Sleep Accessories,CUST-003960,EVT-00029807,purchase,ORD-00000835,PRD-ACC-001,28
+Recliners,CUST-005151,EVT-00029938,product_view,,PRD-REC-001,28
+Mattresses,CUST-005179,EVT-00029939,product_view,,PRD-MAT-006,28
+Beds,CUST-005860,EVT-00030011,product_view,,PRD-BED-001,28
+Beds,CUST-006260,EVT-00030054,product_view,,PRD-BED-001,28
+Sleep Accessories,CUST-006295,EVT-00030056,product_view,,PRD-ACC-001,28
+Sleep Accessories,CUST-006295,EVT-00030057,add_to_cart,,PRD-ACC-001,28
+Sleep Accessories,CUST-006295,EVT-00030058,cart_abandonment,,PRD-ACC-001,28
+Mattresses,CUST-008449,EVT-00030364,product_view,,PRD-MAT-001,28
+Mattresses,CUST-008449,EVT-00030365,add_to_cart,,PRD-MAT-001,28
+Mattresses,CUST-008449,EVT-00030366,cart_abandonment,,PRD-MAT-001,28
+Sleep Accessories,CUST-009204,EVT-00030473,product_view,,PRD-ACC-001,28
+Sleep Accessories,CUST-009204,EVT-00030474,add_to_cart,,PRD-ACC-001,28
+Sleep Accessories,CUST-009204,EVT-00030475,cart_abandonment,,PRD-ACC-001,28
+Pillows,CUST-009590,EVT-00030510,product_view,,PRD-PIL-001,28
+Sofas,CUST-009749,EVT-00030527,product_view,,PRD-SOF-001,28
+Pillows,CUST-009836,EVT-00030541,product_view,,PRD-PIL-002,28
+Pillows,CUST-009836,EVT-00030542,add_to_cart,,PRD-PIL-002,28
+Pillows,CUST-009836,EVT-00030543,cart_abandonment,,PRD-PIL-002,28
+Recliners,CUST-001286,EVT-00030705,product_view,,PRD-REC-001,29
+Recliners,CUST-001286,EVT-00030706,add_to_cart,,PRD-REC-001,29
+Recliners,CUST-001286,EVT-00030707,purchase_intent,,PRD-REC-001,29
+Mattresses,CUST-001451,EVT-00030727,product_view,,PRD-MAT-005,29
+Mattresses,CUST-001451,EVT-00030728,add_to_cart,,PRD-MAT-005,29
+Mattresses,CUST-001451,EVT-00030729,cart_abandonment,,PRD-MAT-005,29
+Sleep Accessories,CUST-001915,EVT-00030767,product_view,,PRD-ACC-003,29
+Sleep Accessories,CUST-002864,EVT-00030871,product_view,,PRD-ACC-001,29
+Sleep Accessories,CUST-002864,EVT-00030872,add_to_cart,,PRD-ACC-001,29
+Sleep Accessories,CUST-002864,EVT-00030873,purchase_intent,,PRD-ACC-001,29
+Bedding,CUST-003960,EVT-00030984,product_view,,PRD-BED-006,29
+Pillows,CUST-005151,EVT-00031099,product_view,,PRD-PIL-003,29
+Beds,CUST-005860,EVT-00031167,product_view,,PRD-BED-004,29
+Recliners,CUST-006260,EVT-00031204,product_view,,PRD-REC-001,29
+Recliners,CUST-006260,EVT-00031205,add_to_cart,,PRD-REC-001,29
+Recliners,CUST-006260,EVT-00031206,purchase_intent,,PRD-REC-001,29
+Sofas,CUST-009749,EVT-00031537,product_view,,PRD-SOF-001,29
+Sofas,CUST-000014,EVT-00031570,product_view,,PRD-SOF-002,30
+Sleep Accessories,CUST-000108,EVT-00031586,product_view,,PRD-ACC-002,30
+Sleep Accessories,CUST-000108,EVT-00031587,add_to_cart,,PRD-ACC-002,30
+Sleep Accessories,CUST-000108,EVT-00031588,cart_abandonment,,PRD-ACC-002,30
+Mattresses,CUST-001588,EVT-00031729,product_view,,PRD-MAT-001,30
+Mattresses,CUST-001588,EVT-00031730,add_to_cart,,PRD-MAT-001,30
+Mattresses,CUST-001588,EVT-00031731,purchase_intent,,PRD-MAT-001,30
+Mattresses,CUST-001588,EVT-00031732,purchase,ORD-00000894,PRD-MAT-006,30
+Sleep Accessories,CUST-002864,EVT-00031849,product_view,,PRD-ACC-001,30
+Sofas,CUST-003200,EVT-00031880,product_view,,PRD-SOF-003,30
+Sofas,CUST-003200,EVT-00031881,add_to_cart,,PRD-SOF-003,30
+Sofas,CUST-003200,EVT-00031882,cart_abandonment,,PRD-SOF-003,30
+Pillows,CUST-003700,EVT-00031935,product_view,,PRD-PIL-001,30
+Pillows,CUST-003700,EVT-00031936,add_to_cart,,PRD-PIL-001,30
+Pillows,CUST-003700,EVT-00031937,purchase_intent,,PRD-PIL-001,30
+Sleep Accessories,CUST-003960,EVT-00031968,product_view,,PRD-ACC-001,30
+Sleep Accessories,CUST-003960,EVT-00031969,add_to_cart,,PRD-ACC-001,30
+Sleep Accessories,CUST-003960,EVT-00031970,cart_abandonment,,PRD-ACC-001,30
+Pillows,CUST-005151,EVT-00032085,product_view,,PRD-PIL-001,30
+Mattresses,CUST-006711,EVT-00032268,product_view,,PRD-MAT-001,30
+Bedding,CUST-008362,EVT-00032426,product_view,,PRD-BED-006,30
+Mattresses,CUST-008449,EVT-00032442,product_view,,PRD-MAT-005,30
+Sleep Accessories,CUST-009101,EVT-00032511,product_view,,PRD-ACC-004,30
+Pillows,CUST-009175,EVT-00032519,product_view,,PRD-PIL-001,30
+Mattresses,CUST-009749,EVT-00032581,product_view,,PRD-MAT-001,30
+Recliners,CUST-001286,EVT-00032750,product_view,,PRD-REC-001,31
+Recliners,CUST-001286,EVT-00032751,add_to_cart,,PRD-REC-001,31
+Recliners,CUST-001286,EVT-00032752,cart_abandonment,,PRD-REC-001,31
+Mattresses,CUST-001588,EVT-00032791,product_view,,PRD-MAT-004,31
+Mattresses,CUST-001588,EVT-00032792,add_to_cart,,PRD-MAT-004,31
+Mattresses,CUST-001588,EVT-00032793,cart_abandonment,,PRD-MAT-004,31
+Sleep Accessories,CUST-001915,EVT-00032823,product_view,,PRD-ACC-001,31
+Pillows,CUST-003007,EVT-00032932,product_view,,PRD-PIL-001,31
+Pillows,CUST-003007,EVT-00032933,add_to_cart,,PRD-PIL-001,31
+Pillows,CUST-003007,EVT-00032934,purchase_intent,,PRD-PIL-001,31
+Pillows,CUST-003700,EVT-00033037,product_view,,PRD-PIL-001,31
+Pillows,CUST-003700,EVT-00033038,add_to_cart,,PRD-PIL-001,31
+Pillows,CUST-003700,EVT-00033039,cart_abandonment,,PRD-PIL-001,31
+Pillows,CUST-004106,EVT-00033077,product_view,,PRD-PIL-001,31
+Sleep Accessories,CUST-005457,EVT-00033215,product_view,,PRD-ACC-002,31
+Sleep Accessories,CUST-005672,EVT-00033224,product_view,,PRD-ACC-001,31
+Sleep Accessories,CUST-005672,EVT-00033225,add_to_cart,,PRD-ACC-001,31
+Sleep Accessories,CUST-005672,EVT-00033226,cart_abandonment,,PRD-ACC-001,31
+Pillows,CUST-006437,EVT-00033302,product_view,,PRD-PIL-001,31
+Pillows,CUST-006437,EVT-00033303,add_to_cart,,PRD-PIL-001,31
+Pillows,CUST-006437,EVT-00033304,cart_abandonment,,PRD-PIL-001,31
+Recliners,CUST-007672,EVT-00033420,product_view,,PRD-REC-001,31
+Bedding,CUST-008362,EVT-00033493,product_view,,PRD-BED-007,31
+Mattresses,CUST-008449,EVT-00033496,product_view,,PRD-MAT-004,31
+Mattresses,CUST-008449,EVT-00033497,add_to_cart,,PRD-MAT-004,31
+Mattresses,CUST-008449,EVT-00033498,cart_abandonment,,PRD-MAT-004,31
+Mattresses,CUST-008638,EVT-00033520,product_view,,PRD-MAT-002,31
+Mattresses,CUST-008638,EVT-00033521,add_to_cart,,PRD-MAT-002,31
+Mattresses,CUST-008638,EVT-00033522,cart_abandonment,,PRD-MAT-002,31
+Pillows,CUST-009175,EVT-00033578,product_view,,PRD-PIL-001,31
+Pillows,CUST-009175,EVT-00033579,add_to_cart,,PRD-PIL-001,31
+Pillows,CUST-009175,EVT-00033580,purchase_intent,,PRD-PIL-001,31
+Mattresses,CUST-009204,EVT-00033583,product_view,,PRD-MAT-001,31
+Pillows,CUST-009590,EVT-00033613,product_view,,PRD-PIL-002,31
+Pillows,CUST-009590,EVT-00033614,add_to_cart,,PRD-PIL-002,31
+Pillows,CUST-009590,EVT-00033615,cart_abandonment,,PRD-PIL-002,31
+Recliners,CUST-001286,EVT-00033795,product_view,,PRD-REC-002,32
+Pillows,CUST-001451,EVT-00033825,product_view,,PRD-PIL-001,32
+Pillows,CUST-001451,EVT-00033826,add_to_cart,,PRD-PIL-001,32
+Pillows,CUST-001451,EVT-00033827,cart_abandonment,,PRD-PIL-001,32
+Bedding,CUST-002353,EVT-00033931,product_view,,PRD-BED-007,32
+Bedding,CUST-002353,EVT-00033932,add_to_cart,,PRD-BED-007,32
+Bedding,CUST-002353,EVT-00033933,purchase_intent,,PRD-BED-007,32
+Bedding,CUST-002353,EVT-00033934,purchase,ORD-00000953,PRD-BED-006,32
+Recliners,CUST-002864,EVT-00033989,product_view,,PRD-REC-001,32
+Pillows,CUST-003007,EVT-00033998,product_view,,PRD-PIL-001,32
+Pillows,CUST-003007,EVT-00033999,add_to_cart,,PRD-PIL-001,32
+Pillows,CUST-003007,EVT-00034000,cart_abandonment,,PRD-PIL-001,32
+Sleep Accessories,CUST-003200,EVT-00034022,product_view,,PRD-ACC-001,32
+Sleep Accessories,CUST-003200,EVT-00034023,add_to_cart,,PRD-ACC-001,32
+Sleep Accessories,CUST-003200,EVT-00034024,cart_abandonment,,PRD-ACC-001,32
+Pillows,CUST-003339,EVT-00034039,product_view,,PRD-PIL-001,32
+Pillows,CUST-003339,EVT-00034040,add_to_cart,,PRD-PIL-001,32
+Pillows,CUST-003339,EVT-00034041,purchase_intent,,PRD-PIL-001,32
+Beds,CUST-003960,EVT-00034129,product_view,,PRD-BED-001,32
+Beds,CUST-003960,EVT-00034130,add_to_cart,,PRD-BED-001,32
+Beds,CUST-003960,EVT-00034131,cart_abandonment,,PRD-BED-001,32
+Recliners,CUST-005151,EVT-00034234,product_view,,PRD-REC-001,32
+Sleep Accessories,CUST-005457,EVT-00034280,product_view,,PRD-ACC-001,32
+Beds,CUST-006250,EVT-00034351,product_view,,PRD-BED-001,32
+Beds,CUST-006260,EVT-00034352,product_view,,PRD-BED-001,32
+Recliners,CUST-006295,EVT-00034356,product_view,,PRD-REC-001,32
+Sofas,CUST-006437,EVT-00034374,product_view,,PRD-SOF-001,32
+Sleep Accessories,CUST-008362,EVT-00034614,product_view,,PRD-ACC-002,32
+Mattresses,CUST-008449,EVT-00034622,product_view,,PRD-MAT-003,32
+Mattresses,CUST-008638,EVT-00034641,product_view,,PRD-MAT-001,32
+Mattresses,CUST-008638,EVT-00034642,add_to_cart,,PRD-MAT-001,32
+Mattresses,CUST-008638,EVT-00034643,cart_abandonment,,PRD-MAT-001,32
+Sleep Accessories,CUST-009101,EVT-00034678,product_view,,PRD-ACC-001,32
+Mattresses,CUST-000014,EVT-00034754,product_view,,PRD-MAT-001,33
+Recliners,CUST-001286,EVT-00034902,product_view,,PRD-REC-001,33
+Beds,CUST-002864,EVT-00035098,product_view,,PRD-BED-002,33
+Pillows,CUST-003700,EVT-00035187,product_view,,PRD-PIL-001,33
+Recliners,CUST-005151,EVT-00035325,product_view,,PRD-REC-001,33
+Beds,CUST-006250,EVT-00035439,product_view,,PRD-BED-001,33
+Beds,CUST-006250,EVT-00035440,add_to_cart,,PRD-BED-001,33
+Beds,CUST-006250,EVT-00035441,cart_abandonment,,PRD-BED-001,33
+Beds,CUST-006260,EVT-00035445,product_view,,PRD-BED-004,33
+Mattresses,CUST-007290,EVT-00035576,product_view,,PRD-MAT-001,33
+Mattresses,CUST-008638,EVT-00035686,product_view,,PRD-MAT-005,33
+Pillows,CUST-009101,EVT-00035735,product_view,,PRD-PIL-001,33
+Mattresses,CUST-009204,EVT-00035748,product_view,,PRD-MAT-003,33
+Mattresses,CUST-009204,EVT-00035749,add_to_cart,,PRD-MAT-003,33
+Mattresses,CUST-009204,EVT-00035750,cart_abandonment,,PRD-MAT-003,33
+Pillows,CUST-009590,EVT-00035788,product_view,,PRD-PIL-002,33
+Pillows,CUST-009836,EVT-00035822,product_view,,PRD-PIL-001,33
+Pillows,CUST-009836,EVT-00035823,add_to_cart,,PRD-PIL-001,33
+Pillows,CUST-009836,EVT-00035824,cart_abandonment,,PRD-PIL-001,33
+Sleep Accessories,CUST-000108,EVT-00035853,product_view,,PRD-ACC-003,34
+Recliners,CUST-001286,EVT-00036014,product_view,,PRD-REC-001,34
+Pillows,CUST-001451,EVT-00036041,product_view,,PRD-PIL-002,34
+Mattresses,CUST-002291,EVT-00036133,product_view,,PRD-MAT-003,34
+Mattresses,CUST-002291,EVT-00036134,add_to_cart,,PRD-MAT-003,34
+Mattresses,CUST-002291,EVT-00036135,purchase_intent,,PRD-MAT-003,34
+Recliners,CUST-002864,EVT-00036195,product_view,,PRD-REC-002,34
+Bedding,CUST-003200,EVT-00036223,product_view,,PRD-BED-006,34
+Bedding,CUST-003200,EVT-00036224,add_to_cart,,PRD-BED-006,34
+Bedding,CUST-003200,EVT-00036225,purchase_intent,,PRD-BED-006,34
+Sofas,CUST-003200,EVT-00036226,purchase,ORD-00001013,PRD-SOF-001,34
+Pillows,CUST-004106,EVT-00036351,product_view,,PRD-PIL-001,34
+Pillows,CUST-005151,EVT-00036479,product_view,,PRD-PIL-002,34
+Pillows,CUST-005151,EVT-00036480,add_to_cart,,PRD-PIL-002,34
+Pillows,CUST-005151,EVT-00036481,purchase_intent,,PRD-PIL-002,34
+Beds,CUST-005860,EVT-00036561,product_view,,PRD-BED-001,34
+Recliners,CUST-006295,EVT-00036619,product_view,,PRD-REC-001,34
+Sofas,CUST-006437,EVT-00036624,product_view,,PRD-SOF-001,34
+Sofas,CUST-006437,EVT-00036625,add_to_cart,,PRD-SOF-001,34
+Sofas,CUST-006437,EVT-00036626,cart_abandonment,,PRD-SOF-001,34
+Mattresses,CUST-007290,EVT-00036726,product_view,,PRD-MAT-001,34
+Bedding,CUST-008362,EVT-00036857,product_view,,PRD-BED-006,34
+Mattresses,CUST-008449,EVT-00036872,product_view,,PRD-MAT-001,34
+Pillows,CUST-009101,EVT-00036962,product_view,,PRD-PIL-001,34
+Pillows,CUST-009101,EVT-00036963,add_to_cart,,PRD-PIL-001,34
+Pillows,CUST-009101,EVT-00036964,cart_abandonment,,PRD-PIL-001,34
+Sleep Accessories,CUST-009204,EVT-00036984,product_view,,PRD-ACC-001,34
+Beds,CUST-009488,EVT-00037017,product_view,,PRD-BED-001,34
+Pillows,CUST-000050,EVT-00037097,product_view,,PRD-PIL-001,35
+Pillows,CUST-000050,EVT-00037098,add_to_cart,,PRD-PIL-001,35
+Pillows,CUST-000050,EVT-00037099,purchase_intent,,PRD-PIL-001,35
+Sleep Accessories,CUST-000108,EVT-00037107,product_view,,PRD-ACC-001,35
+Recliners,CUST-001286,EVT-00037263,product_view,,PRD-REC-001,35
+Recliners,CUST-001286,EVT-00037264,add_to_cart,,PRD-REC-001,35
+Recliners,CUST-001286,EVT-00037265,purchase_intent,,PRD-REC-001,35
+Mattresses,CUST-002291,EVT-00037398,product_view,,PRD-MAT-003,35
+Mattresses,CUST-002291,EVT-00037399,add_to_cart,,PRD-MAT-003,35
+Mattresses,CUST-002291,EVT-00037400,cart_abandonment,,PRD-MAT-003,35
+Beds,CUST-002864,EVT-00037470,product_view,,PRD-BED-001,35
+Pillows,CUST-003339,EVT-00037511,product_view,,PRD-PIL-001,35
+Pillows,CUST-003339,EVT-00037512,add_to_cart,,PRD-PIL-001,35
+Pillows,CUST-003339,EVT-00037513,cart_abandonment,,PRD-PIL-001,35
+Pillows,CUST-004106,EVT-00037624,product_view,,PRD-PIL-002,35
+Sleep Accessories,CUST-005672,EVT-00037819,product_view,,PRD-ACC-002,35
+Sleep Accessories,CUST-005672,EVT-00037820,add_to_cart,,PRD-ACC-002,35
+Sleep Accessories,CUST-005672,EVT-00037821,cart_abandonment,,PRD-ACC-002,35
+Beds,CUST-005860,EVT-00037832,product_view,,PRD-BED-002,35
+Beds,CUST-005860,EVT-00037833,add_to_cart,,PRD-BED-002,35
+Beds,CUST-005860,EVT-00037834,purchase_intent,,PRD-BED-002,35
+Pillows,CUST-006437,EVT-00037910,product_view,,PRD-PIL-002,35
+Pillows,CUST-006437,EVT-00037911,add_to_cart,,PRD-PIL-002,35
+Pillows,CUST-006437,EVT-00037912,cart_abandonment,,PRD-PIL-002,35
+Mattresses,CUST-006711,EVT-00037945,product_view,,PRD-MAT-007,35
+Mattresses,CUST-008638,EVT-00038162,product_view,,PRD-MAT-001,35
+Recliners,CUST-009488,EVT-00038271,product_view,,PRD-REC-002,35
+Sofas,CUST-009749,EVT-00038284,product_view,,PRD-SOF-001,35
+Bedding,CUST-009947,EVT-00038312,product_view,,PRD-BED-005,35
+Bedding,CUST-009947,EVT-00038313,add_to_cart,,PRD-BED-005,35
+Bedding,CUST-009947,EVT-00038314,purchase_intent,,PRD-BED-005,35
+Mattresses,CUST-009947,EVT-00038315,purchase,ORD-00001072,PRD-MAT-003,35
+Recliners,CUST-001286,EVT-00038445,product_view,,PRD-REC-001,36
+Mattresses,CUST-001451,EVT-00038470,product_view,,PRD-MAT-003,36
+Mattresses,CUST-001451,EVT-00038471,add_to_cart,,PRD-MAT-003,36
+Mattresses,CUST-001451,EVT-00038472,cart_abandonment,,PRD-MAT-003,36
+Recliners,CUST-001915,EVT-00038513,product_view,,PRD-REC-002,36
+Recliners,CUST-002864,EVT-00038626,product_view,,PRD-REC-001,36
+Pillows,CUST-003339,EVT-00038683,product_view,,PRD-PIL-001,36
+Recliners,CUST-004106,EVT-00038773,product_view,,PRD-REC-002,36
+Sofas,CUST-005457,EVT-00038927,product_view,,PRD-SOF-001,36
+Beds,CUST-005860,EVT-00038978,product_view,,PRD-BED-003,36
+Beds,CUST-006260,EVT-00039021,product_view,,PRD-BED-001,36
+Beds,CUST-006260,EVT-00039022,add_to_cart,,PRD-BED-001,36
+Beds,CUST-006260,EVT-00039023,cart_abandonment,,PRD-BED-001,36
+Mattresses,CUST-006711,EVT-00039071,product_view,,PRD-MAT-001,36
+Mattresses,CUST-006711,EVT-00039072,add_to_cart,,PRD-MAT-001,36
+Mattresses,CUST-006711,EVT-00039073,purchase_intent,,PRD-MAT-001,36
+Bedding,CUST-007672,EVT-00039141,product_view,,PRD-BED-007,36
+Bedding,CUST-007672,EVT-00039142,add_to_cart,,PRD-BED-007,36
+Bedding,CUST-007672,EVT-00039143,purchase_intent,,PRD-BED-007,36
+Mattresses,CUST-008449,EVT-00039238,product_view,,PRD-MAT-005,36
+Pillows,CUST-009175,EVT-00039317,product_view,,PRD-PIL-001,36
+Pillows,CUST-009590,EVT-00039365,product_view,,PRD-PIL-001,36
+Mattresses,CUST-009749,EVT-00039373,product_view,,PRD-MAT-001,36
+Sofas,CUST-000050,EVT-00039394,product_view,,PRD-SOF-001,37
+Sleep Accessories,CUST-000108,EVT-00039399,product_view,,PRD-ACC-002,37
+Sleep Accessories,CUST-000108,EVT-00039400,add_to_cart,,PRD-ACC-002,37
+Sleep Accessories,CUST-000108,EVT-00039401,cart_abandonment,,PRD-ACC-002,37
+Mattresses,CUST-001588,EVT-00039534,product_view,,PRD-MAT-007,37
+Mattresses,CUST-001588,EVT-00039535,add_to_cart,,PRD-MAT-007,37
+Mattresses,CUST-001588,EVT-00039536,cart_abandonment,,PRD-MAT-007,37
+Beds,CUST-001848,EVT-00039554,product_view,,PRD-BED-002,37
+Beds,CUST-001848,EVT-00039555,add_to_cart,,PRD-BED-002,37
+Beds,CUST-001848,EVT-00039556,purchase_intent,,PRD-BED-002,37
+Sleep Accessories,CUST-002864,EVT-00039644,product_view,,PRD-ACC-003,37
+Pillows,CUST-003339,EVT-00039684,product_view,,PRD-PIL-001,37
+Pillows,CUST-003339,EVT-00039685,add_to_cart,,PRD-PIL-001,37
+Pillows,CUST-003339,EVT-00039686,cart_abandonment,,PRD-PIL-001,37
+Beds,CUST-003700,EVT-00039727,product_view,,PRD-BED-001,37
+Sofas,CUST-006437,EVT-00040003,product_view,,PRD-SOF-001,37
+Mattresses,CUST-007290,EVT-00040072,product_view,,PRD-MAT-001,37
+Mattresses,CUST-007290,EVT-00040073,add_to_cart,,PRD-MAT-001,37
+Mattresses,CUST-007290,EVT-00040074,cart_abandonment,,PRD-MAT-001,37
+Mattresses,CUST-008449,EVT-00040189,product_view,,PRD-MAT-001,37
+Mattresses,CUST-008449,EVT-00040190,add_to_cart,,PRD-MAT-001,37
+Mattresses,CUST-008449,EVT-00040191,cart_abandonment,,PRD-MAT-001,37
+Mattresses,CUST-008638,EVT-00040203,product_view,,PRD-MAT-001,37
+Mattresses,CUST-008638,EVT-00040204,add_to_cart,,PRD-MAT-001,37
+Mattresses,CUST-008638,EVT-00040205,purchase_intent,,PRD-MAT-001,37
+Mattresses,CUST-008638,EVT-00040206,purchase,ORD-00001132,PRD-MAT-006,37
+Pillows,CUST-009590,EVT-00040293,product_view,,PRD-PIL-004,37
+Pillows,CUST-009590,EVT-00040294,add_to_cart,,PRD-PIL-004,37
+Pillows,CUST-009590,EVT-00040295,cart_abandonment,,PRD-PIL-004,37
+Mattresses,CUST-000014,EVT-00040345,product_view,,PRD-MAT-001,38
+Sleep Accessories,CUST-000050,EVT-00040350,product_view,,PRD-ACC-001,38
+Recliners,CUST-001286,EVT-00040475,product_view,,PRD-REC-001,38
+Recliners,CUST-001286,EVT-00040476,add_to_cart,,PRD-REC-001,38
+Recliners,CUST-001286,EVT-00040477,cart_abandonment,,PRD-REC-001,38
+Mattresses,CUST-001451,EVT-00040491,product_view,,PRD-MAT-006,38
+Mattresses,CUST-001451,EVT-00040492,add_to_cart,,PRD-MAT-006,38
+Mattresses,CUST-001451,EVT-00040493,purchase_intent,,PRD-MAT-006,38
+Mattresses,CUST-001588,EVT-00040516,product_view,,PRD-MAT-007,38
+Recliners,CUST-001848,EVT-00040549,product_view,,PRD-REC-001,38
+Recliners,CUST-001848,EVT-00040550,add_to_cart,,PRD-REC-001,38
+Recliners,CUST-001848,EVT-00040551,cart_abandonment,,PRD-REC-001,38
+Bedding,CUST-002333,EVT-00040618,product_view,,PRD-BED-005,38
+Bedding,CUST-002333,EVT-00040619,add_to_cart,,PRD-BED-005,38
+Bedding,CUST-002333,EVT-00040620,purchase_intent,,PRD-BED-005,38
+Pillows,CUST-003007,EVT-00040706,product_view,,PRD-PIL-002,38
+Pillows,CUST-003700,EVT-00040760,product_view,,PRD-PIL-004,38
+Sleep Accessories,CUST-005672,EVT-00040954,product_view,,PRD-ACC-003,38
+Sleep Accessories,CUST-005672,EVT-00040955,add_to_cart,,PRD-ACC-003,38
+Sleep Accessories,CUST-005672,EVT-00040956,cart_abandonment,,PRD-ACC-003,38
+Mattresses,CUST-006250,EVT-00041035,product_view,,PRD-MAT-001,38
+Mattresses,CUST-006250,EVT-00041036,add_to_cart,,PRD-MAT-001,38
+Mattresses,CUST-006250,EVT-00041037,purchase_intent,,PRD-MAT-001,38
+Sleep Accessories,CUST-006295,EVT-00041039,product_view,,PRD-ACC-002,38
+Sleep Accessories,CUST-006295,EVT-00041040,add_to_cart,,PRD-ACC-002,38
+Sleep Accessories,CUST-006295,EVT-00041041,cart_abandonment,,PRD-ACC-002,38
+Bedding,CUST-008362,EVT-00041262,product_view,,PRD-BED-006,38
+Sleep Accessories,CUST-009101,EVT-00041340,product_view,,PRD-ACC-001,38
+Mattresses,CUST-009204,EVT-00041347,product_view,,PRD-MAT-003,38
+Pillows,CUST-009590,EVT-00041382,product_view,,PRD-PIL-001,38
+Pillows,CUST-009590,EVT-00041383,add_to_cart,,PRD-PIL-001,38
+Pillows,CUST-009590,EVT-00041384,cart_abandonment,,PRD-PIL-001,38
+Sleep Accessories,CUST-000108,EVT-00041447,product_view,,PRD-ACC-003,39
+Sleep Accessories,CUST-000108,EVT-00041448,add_to_cart,,PRD-ACC-003,39
+Sleep Accessories,CUST-000108,EVT-00041449,cart_abandonment,,PRD-ACC-003,39
+Recliners,CUST-001915,EVT-00041657,product_view,,PRD-REC-001,39
+Recliners,CUST-001915,EVT-00041658,add_to_cart,,PRD-REC-001,39
+Recliners,CUST-001915,EVT-00041659,purchase_intent,,PRD-REC-001,39
+Pillows,CUST-003339,EVT-00041791,product_view,,PRD-PIL-001,39
+Pillows,CUST-003700,EVT-00041818,product_view,,PRD-PIL-001,39
+Recliners,CUST-004106,EVT-00041855,product_view,,PRD-REC-001,39
+Mattresses,CUST-005121,EVT-00041942,product_view,,PRD-MAT-001,39
+Mattresses,CUST-005121,EVT-00041943,add_to_cart,,PRD-MAT-001,39
+Mattresses,CUST-005121,EVT-00041944,cart_abandonment,,PRD-MAT-001,39
+Beds,CUST-005860,EVT-00042012,product_view,,PRD-BED-003,39
+Beds,CUST-005860,EVT-00042013,add_to_cart,,PRD-BED-003,39
+Beds,CUST-005860,EVT-00042014,purchase_intent,,PRD-BED-003,39
+Beds,CUST-005860,EVT-00042015,purchase,ORD-00001191,PRD-BED-001,39
+Mattresses,CUST-006250,EVT-00042051,product_view,,PRD-MAT-002,39
+Pillows,CUST-006437,EVT-00042061,product_view,,PRD-PIL-002,39
+Pillows,CUST-006437,EVT-00042062,add_to_cart,,PRD-PIL-002,39
+Pillows,CUST-006437,EVT-00042063,cart_abandonment,,PRD-PIL-002,39
+Beds,CUST-007672,EVT-00042186,product_view,,PRD-BED-001,39
+Sofas,CUST-009175,EVT-00042342,product_view,,PRD-SOF-004,39
+Sofas,CUST-009175,EVT-00042343,add_to_cart,,PRD-SOF-004,39
+Sofas,CUST-009175,EVT-00042344,cart_abandonment,,PRD-SOF-004,39
+Recliners,CUST-009488,EVT-00042370,product_view,,PRD-REC-001,39
+Recliners,CUST-009488,EVT-00042371,add_to_cart,,PRD-REC-001,39
+Recliners,CUST-009488,EVT-00042372,purchase_intent,,PRD-REC-001,39
+Bedding,CUST-009947,EVT-00042411,product_view,,PRD-BED-006,39
+Bedding,CUST-009947,EVT-00042412,add_to_cart,,PRD-BED-006,39
+Bedding,CUST-009947,EVT-00042413,cart_abandonment,,PRD-BED-006,39
+Sleep Accessories,CUST-000050,EVT-00042434,product_view,,PRD-ACC-002,40
+Beds,CUST-001451,EVT-00042600,product_view,,PRD-BED-004,40
+Mattresses,CUST-001588,EVT-00042621,product_view,,PRD-MAT-003,40
+Beds,CUST-001848,EVT-00042674,product_view,,PRD-BED-001,40
+Sleep Accessories,CUST-001915,EVT-00042675,product_view,,PRD-ACC-001,40
+Beds,CUST-002864,EVT-00042767,product_view,,PRD-BED-004,40
+Pillows,CUST-003339,EVT-00042808,product_view,,PRD-PIL-001,40
+Pillows,CUST-004106,EVT-00042917,product_view,,PRD-PIL-003,40
+Pillows,CUST-004106,EVT-00042918,add_to_cart,,PRD-PIL-003,40
+Pillows,CUST-004106,EVT-00042919,cart_abandonment,,PRD-PIL-003,40
+Pillows,CUST-005151,EVT-00043014,product_view,,PRD-PIL-001,40
+Pillows,CUST-005151,EVT-00043015,add_to_cart,,PRD-PIL-001,40
+Pillows,CUST-005151,EVT-00043016,cart_abandonment,,PRD-PIL-001,40
+Beds,CUST-005672,EVT-00043080,product_view,,PRD-BED-001,40
+Recliners,CUST-006295,EVT-00043143,product_view,,PRD-REC-001,40
+Pillows,CUST-006437,EVT-00043158,product_view,,PRD-PIL-001,40
+Beds,CUST-007672,EVT-00043291,product_view,,PRD-BED-001,40
+Beds,CUST-007672,EVT-00043292,add_to_cart,,PRD-BED-001,40
+Beds,CUST-007672,EVT-00043293,purchase_intent,,PRD-BED-001,40
+Pillows,CUST-009101,EVT-00043434,product_view,,PRD-PIL-001,40
+Pillows,CUST-009101,EVT-00043435,add_to_cart,,PRD-PIL-001,40
+Pillows,CUST-009101,EVT-00043436,cart_abandonment,,PRD-PIL-001,40
+Bedding,CUST-009947,EVT-00043517,product_view,,PRD-BED-006,40
+Mattresses,CUST-001451,EVT-00043723,product_view,,PRD-MAT-003,41
+Recliners,CUST-001915,EVT-00043772,product_view,,PRD-REC-001,41
+Recliners,CUST-001915,EVT-00043773,add_to_cart,,PRD-REC-001,41
+Recliners,CUST-001915,EVT-00043774,cart_abandonment,,PRD-REC-001,41
+Mattresses,CUST-002291,EVT-00043834,product_view,,PRD-MAT-006,41
+Mattresses,CUST-002333,EVT-00043839,product_view,,PRD-MAT-004,41
+Sleep Accessories,CUST-002864,EVT-00043886,product_view,,PRD-ACC-002,41
+Sleep Accessories,CUST-002864,EVT-00043887,add_to_cart,,PRD-ACC-002,41
+Sleep Accessories,CUST-002864,EVT-00043888,cart_abandonment,,PRD-ACC-002,41
+Sofas,CUST-003200,EVT-00043927,product_view,,PRD-SOF-001,41
+Sofas,CUST-003200,EVT-00043928,add_to_cart,,PRD-SOF-001,41
+Sofas,CUST-003200,EVT-00043929,cart_abandonment,,PRD-SOF-001,41
+Pillows,CUST-003339,EVT-00043938,product_view,,PRD-PIL-001,41
+Pillows,CUST-003339,EVT-00043939,add_to_cart,,PRD-PIL-001,41
+Pillows,CUST-003339,EVT-00043940,purchase_intent,,PRD-PIL-001,41
+Beds,CUST-003700,EVT-00043988,product_view,,PRD-BED-002,41
+Pillows,CUST-004106,EVT-00044043,product_view,,PRD-PIL-003,41
+Pillows,CUST-004106,EVT-00044044,add_to_cart,,PRD-PIL-003,41
+Pillows,CUST-004106,EVT-00044045,purchase_intent,,PRD-PIL-003,41
+Sofas,CUST-005457,EVT-00044184,product_view,,PRD-SOF-001,41
+Sleep Accessories,CUST-005672,EVT-00044205,product_view,,PRD-ACC-004,41
+Beds,CUST-005860,EVT-00044219,product_view,,PRD-BED-001,41
+Pillows,CUST-006213,EVT-00044259,product_view,,PRD-PIL-001,41
+Pillows,CUST-006213,EVT-00044260,add_to_cart,,PRD-PIL-001,41
+Pillows,CUST-006213,EVT-00044261,purchase_intent,,PRD-PIL-001,41
+Mattresses,CUST-006250,EVT-00044267,product_view,,PRD-MAT-001,41
+Beds,CUST-006260,EVT-00044272,product_view,,PRD-BED-004,41
+Mattresses,CUST-006711,EVT-00044323,product_view,,PRD-MAT-004,41
+Mattresses,CUST-006711,EVT-00044324,add_to_cart,,PRD-MAT-004,41
+Mattresses,CUST-006711,EVT-00044325,purchase_intent,,PRD-MAT-004,41
+Mattresses,CUST-006711,EVT-00044326,purchase,ORD-00001251,PRD-MAT-006,41
+Sleep Accessories,CUST-008362,EVT-00044504,product_view,,PRD-ACC-001,41
+Sleep Accessories,CUST-008362,EVT-00044505,add_to_cart,,PRD-ACC-001,41
+Sleep Accessories,CUST-008362,EVT-00044506,cart_abandonment,,PRD-ACC-001,41
+Mattresses,CUST-008638,EVT-00044532,product_view,,PRD-MAT-005,41
+Pillows,CUST-009175,EVT-00044592,product_view,,PRD-PIL-003,41
+Pillows,CUST-009175,EVT-00044593,add_to_cart,,PRD-PIL-003,41
+Pillows,CUST-009175,EVT-00044594,purchase_intent,,PRD-PIL-003,41
+Mattresses,CUST-002291,EVT-00044965,product_view,,PRD-MAT-006,42
+Sofas,CUST-003200,EVT-00045077,product_view,,PRD-SOF-001,42
+Beds,CUST-003700,EVT-00045164,product_view,,PRD-BED-003,42
+Beds,CUST-003700,EVT-00045165,add_to_cart,,PRD-BED-003,42
+Beds,CUST-003700,EVT-00045166,cart_abandonment,,PRD-BED-003,42
+Sleep Accessories,CUST-003960,EVT-00045205,product_view,,PRD-ACC-004,42
+Recliners,CUST-004106,EVT-00045221,product_view,,PRD-REC-001,42
+Recliners,CUST-004106,EVT-00045222,add_to_cart,,PRD-REC-001,42
+Recliners,CUST-004106,EVT-00045223,cart_abandonment,,PRD-REC-001,42
+Pillows,CUST-005151,EVT-00045341,product_view,,PRD-PIL-001,42
+Sleep Accessories,CUST-005457,EVT-00045374,product_view,,PRD-ACC-001,42
+Sleep Accessories,CUST-005457,EVT-00045375,add_to_cart,,PRD-ACC-001,42
+Sleep Accessories,CUST-005457,EVT-00045376,cart_abandonment,,PRD-ACC-001,42
+Beds,CUST-005672,EVT-00045405,product_view,,PRD-BED-003,42
+Sofas,CUST-006437,EVT-00045488,product_view,,PRD-SOF-003,42
+Sofas,CUST-006437,EVT-00045489,add_to_cart,,PRD-SOF-003,42
+Sofas,CUST-006437,EVT-00045490,purchase_intent,,PRD-SOF-003,42
+Pillows,CUST-007290,EVT-00045595,product_view,,PRD-PIL-001,42
+Pillows,CUST-007290,EVT-00045596,add_to_cart,,PRD-PIL-001,42
+Pillows,CUST-007290,EVT-00045597,cart_abandonment,,PRD-PIL-001,42
+Mattresses,CUST-008449,EVT-00045724,product_view,,PRD-MAT-003,42
+Mattresses,CUST-008449,EVT-00045725,add_to_cart,,PRD-MAT-003,42
+Mattresses,CUST-008449,EVT-00045726,cart_abandonment,,PRD-MAT-003,42
+Mattresses,CUST-008638,EVT-00045745,product_view,,PRD-MAT-001,42
+Sofas,CUST-009488,EVT-00045843,product_view,,PRD-SOF-001,42
+Sofas,CUST-009749,EVT-00045877,product_view,,PRD-SOF-004,42
+Pillows,CUST-009822,EVT-00045885,product_view,,PRD-PIL-001,42
+Pillows,CUST-009822,EVT-00045886,add_to_cart,,PRD-PIL-001,42
+Pillows,CUST-009822,EVT-00045887,purchase_intent,,PRD-PIL-001,42
+Mattresses,CUST-000014,EVT-00045910,product_view,,PRD-MAT-002,43
+Mattresses,CUST-000014,EVT-00045911,add_to_cart,,PRD-MAT-002,43
+Mattresses,CUST-000014,EVT-00045912,cart_abandonment,,PRD-MAT-002,43
+Mattresses,CUST-001588,EVT-00046063,product_view,,PRD-MAT-001,43
+Beds,CUST-001848,EVT-00046080,product_view,,PRD-BED-003,43
+Sleep Accessories,CUST-001915,EVT-00046091,product_view,,PRD-ACC-002,43
+Mattresses,CUST-002291,EVT-00046134,product_view,,PRD-MAT-003,43
+Beds,CUST-002864,EVT-00046195,product_view,,PRD-BED-001,43
+Beds,CUST-002864,EVT-00046196,add_to_cart,,PRD-BED-001,43
+Beds,CUST-002864,EVT-00046197,purchase_intent,,PRD-BED-001,43
+Recliners,CUST-002864,EVT-00046198,purchase,ORD-00001310,PRD-REC-002,43
+Sleep Accessories,CUST-003200,EVT-00046219,product_view,,PRD-ACC-003,43
+Pillows,CUST-003700,EVT-00046259,product_view,,PRD-PIL-003,43
+Bedding,CUST-003960,EVT-00046297,product_view,,PRD-BED-006,43
+Recliners,CUST-004106,EVT-00046300,product_view,,PRD-REC-001,43
+Pillows,CUST-005151,EVT-00046410,product_view,,PRD-PIL-001,43
+Sofas,CUST-005457,EVT-00046440,product_view,,PRD-SOF-002,43
+Beds,CUST-005860,EVT-00046470,product_view,,PRD-BED-001,43
+Beds,CUST-006250,EVT-00046517,product_view,,PRD-BED-001,43
+Beds,CUST-006250,EVT-00046518,add_to_cart,,PRD-BED-001,43
+Beds,CUST-006250,EVT-00046519,cart_abandonment,,PRD-BED-001,43
+Beds,CUST-007672,EVT-00046658,product_view,,PRD-BED-001,43
+Mattresses,CUST-008638,EVT-00046755,product_view,,PRD-MAT-001,43
+Mattresses,CUST-008638,EVT-00046756,add_to_cart,,PRD-MAT-001,43
+Mattresses,CUST-008638,EVT-00046757,cart_abandonment,,PRD-MAT-001,43
+Pillows,CUST-009101,EVT-00046811,product_view,,PRD-PIL-001,43
+Pillows,CUST-009101,EVT-00046812,add_to_cart,,PRD-PIL-001,43
+Pillows,CUST-009101,EVT-00046813,cart_abandonment,,PRD-PIL-001,43
+Pillows,CUST-009836,EVT-00046886,product_view,,PRD-PIL-001,43
+Pillows,CUST-009836,EVT-00046887,add_to_cart,,PRD-PIL-001,43
+Pillows,CUST-009836,EVT-00046888,cart_abandonment,,PRD-PIL-001,43
+Sofas,CUST-000050,EVT-00046895,product_view,,PRD-SOF-003,44
+Mattresses,CUST-001451,EVT-00047006,product_view,,PRD-MAT-001,44
+Mattresses,CUST-001451,EVT-00047007,add_to_cart,,PRD-MAT-001,44
+Mattresses,CUST-001451,EVT-00047008,purchase_intent,,PRD-MAT-001,44
+Bedding,CUST-002333,EVT-00047066,product_view,,PRD-BED-008,44
+Bedding,CUST-002333,EVT-00047067,add_to_cart,,PRD-BED-008,44
+Bedding,CUST-002333,EVT-00047068,purchase_intent,,PRD-BED-008,44
+Recliners,CUST-002864,EVT-00047115,product_view,,PRD-REC-001,44
+Recliners,CUST-002864,EVT-00047116,add_to_cart,,PRD-REC-001,44
+Recliners,CUST-002864,EVT-00047117,cart_abandonment,,PRD-REC-001,44
+Pillows,CUST-003339,EVT-00047155,product_view,,PRD-PIL-001,44
+Bedding,CUST-003960,EVT-00047230,product_view,,PRD-BED-006,44
+Sofas,CUST-005457,EVT-00047362,product_view,,PRD-SOF-001,44
+Sofas,CUST-005457,EVT-00047363,add_to_cart,,PRD-SOF-001,44
+Sofas,CUST-005457,EVT-00047364,cart_abandonment,,PRD-SOF-001,44
+Sleep Accessories,CUST-005672,EVT-00047373,product_view,,PRD-ACC-001,44
+Mattresses,CUST-006260,EVT-00047423,product_view,,PRD-MAT-003,44
+Pillows,CUST-007290,EVT-00047523,product_view,,PRD-PIL-001,44
+Bedding,CUST-008362,EVT-00047625,product_view,,PRD-BED-007,44
+Sofas,CUST-009175,EVT-00047696,product_view,,PRD-SOF-001,44
+Sofas,CUST-009175,EVT-00047697,add_to_cart,,PRD-SOF-001,44
+Sofas,CUST-009175,EVT-00047698,cart_abandonment,,PRD-SOF-001,44
+Beds,CUST-009488,EVT-00047722,product_view,,PRD-BED-003,44
+Bedding,CUST-009822,EVT-00047751,product_view,,PRD-BED-006,44
+Sleep Accessories,CUST-000108,EVT-00047768,product_view,,PRD-ACC-001,45
+Mattresses,CUST-001588,EVT-00047909,product_view,,PRD-MAT-007,45
+Mattresses,CUST-001588,EVT-00047910,add_to_cart,,PRD-MAT-007,45
+Mattresses,CUST-001588,EVT-00047911,purchase_intent,,PRD-MAT-007,45
+Beds,CUST-001848,EVT-00047933,product_view,,PRD-BED-001,45
+Beds,CUST-001848,EVT-00047934,add_to_cart,,PRD-BED-001,45
+Beds,CUST-001848,EVT-00047935,cart_abandonment,,PRD-BED-001,45
+Mattresses,CUST-002291,EVT-00047978,product_view,,PRD-MAT-001,45
+Mattresses,CUST-002291,EVT-00047979,add_to_cart,,PRD-MAT-001,45
+Mattresses,CUST-002291,EVT-00047980,purchase_intent,,PRD-MAT-001,45
+Pillows,CUST-003007,EVT-00048050,product_view,,PRD-PIL-001,45
+Pillows,CUST-003007,EVT-00048051,add_to_cart,,PRD-PIL-001,45
+Pillows,CUST-003007,EVT-00048052,purchase_intent,,PRD-PIL-001,45
+Pillows,CUST-003339,EVT-00048093,product_view,,PRD-PIL-002,45
+Beds,CUST-003700,EVT-00048126,product_view,,PRD-BED-001,45
+Pillows,CUST-005151,EVT-00048254,product_view,,PRD-PIL-004,45
+Pillows,CUST-005151,EVT-00048255,add_to_cart,,PRD-PIL-004,45
+Pillows,CUST-005151,EVT-00048256,cart_abandonment,,PRD-PIL-004,45
+Beds,CUST-005672,EVT-00048304,product_view,,PRD-BED-001,45
+Beds,CUST-005672,EVT-00048305,add_to_cart,,PRD-BED-001,45
+Beds,CUST-005672,EVT-00048306,purchase_intent,,PRD-BED-001,45
+Mattresses,CUST-006250,EVT-00048383,product_view,,PRD-MAT-006,45
+Mattresses,CUST-006250,EVT-00048384,add_to_cart,,PRD-MAT-006,45
+Mattresses,CUST-006250,EVT-00048385,purchase_intent,,PRD-MAT-006,45
+Mattresses,CUST-006260,EVT-00048386,product_view,,PRD-MAT-005,45
+Mattresses,CUST-006260,EVT-00048387,add_to_cart,,PRD-MAT-005,45
+Mattresses,CUST-006260,EVT-00048388,purchase_intent,,PRD-MAT-005,45
+Mattresses,CUST-006260,EVT-00048389,purchase,ORD-00001369,PRD-MAT-002,45
+Recliners,CUST-006295,EVT-00048392,product_view,,PRD-REC-001,45
+Mattresses,CUST-008638,EVT-00048647,product_view,,PRD-MAT-003,45
+Sleep Accessories,CUST-009822,EVT-00048772,product_view,,PRD-ACC-001,45
+Sleep Accessories,CUST-009822,EVT-00048773,add_to_cart,,PRD-ACC-001,45
+Sleep Accessories,CUST-009822,EVT-00048774,cart_abandonment,,PRD-ACC-001,45
+Beds,CUST-001848,EVT-00048977,product_view,,PRD-BED-003,46
+Beds,CUST-001848,EVT-00048978,add_to_cart,,PRD-BED-003,46
+Beds,CUST-001848,EVT-00048979,purchase_intent,,PRD-BED-003,46
+Sleep Accessories,CUST-001915,EVT-00048995,product_view,,PRD-ACC-004,46
+Bedding,CUST-002353,EVT-00049031,product_view,,PRD-BED-005,46
+Beds,CUST-002864,EVT-00049077,product_view,,PRD-BED-001,46
+Recliners,CUST-004106,EVT-00049220,product_view,,PRD-REC-001,46
+Recliners,CUST-004106,EVT-00049221,add_to_cart,,PRD-REC-001,46
+Recliners,CUST-004106,EVT-00049222,cart_abandonment,,PRD-REC-001,46
+Mattresses,CUST-005121,EVT-00049334,product_view,,PRD-MAT-001,46
+Mattresses,CUST-005121,EVT-00049335,add_to_cart,,PRD-MAT-001,46
+Mattresses,CUST-005121,EVT-00049336,purchase_intent,,PRD-MAT-001,46
+Recliners,CUST-005151,EVT-00049342,product_view,,PRD-REC-002,46
+Recliners,CUST-005151,EVT-00049343,add_to_cart,,PRD-REC-002,46
+Recliners,CUST-005151,EVT-00049344,cart_abandonment,,PRD-REC-002,46
+Sleep Accessories,CUST-005672,EVT-00049389,product_view,,PRD-ACC-001,46
+Sleep Accessories,CUST-005672,EVT-00049390,add_to_cart,,PRD-ACC-001,46
+Sleep Accessories,CUST-005672,EVT-00049391,cart_abandonment,,PRD-ACC-001,46
+Pillows,CUST-006213,EVT-00049449,product_view,,PRD-PIL-001,46
+Mattresses,CUST-006711,EVT-00049504,product_view,,PRD-MAT-003,46
+Beds,CUST-007672,EVT-00049609,product_view,,PRD-BED-001,46
+Mattresses,CUST-009204,EVT-00049810,product_view,,PRD-MAT-001,46
+Mattresses,CUST-009204,EVT-00049811,add_to_cart,,PRD-MAT-001,46
+Mattresses,CUST-009204,EVT-00049812,purchase_intent,,PRD-MAT-001,46
+Recliners,CUST-009488,EVT-00049834,product_view,,PRD-REC-001,46
+Sofas,CUST-009749,EVT-00049859,product_view,,PRD-SOF-001,46
+Pillows,CUST-009822,EVT-00049877,product_view,,PRD-PIL-003,46
+Sofas,CUST-000014,EVT-00049894,product_view,,PRD-SOF-001,47
+Sofas,CUST-000014,EVT-00049895,add_to_cart,,PRD-SOF-001,47
+Sofas,CUST-000014,EVT-00049896,cart_abandonment,,PRD-SOF-001,47
+Sleep Accessories,CUST-000108,EVT-00049909,product_view,,PRD-ACC-004,47
+Recliners,CUST-001286,EVT-00050058,product_view,,PRD-REC-002,47
+Recliners,CUST-001286,EVT-00050059,add_to_cart,,PRD-REC-002,47
+Recliners,CUST-001286,EVT-00050060,cart_abandonment,,PRD-REC-002,47
+Pillows,CUST-001451,EVT-00050074,product_view,,PRD-PIL-003,47
+Mattresses,CUST-001708,EVT-00050109,product_view,,PRD-MAT-003,47
+Mattresses,CUST-001708,EVT-00050110,add_to_cart,,PRD-MAT-003,47
+Mattresses,CUST-001708,EVT-00050111,purchase_intent,,PRD-MAT-003,47
+Mattresses,CUST-001708,EVT-00050112,purchase,ORD-00001429,PRD-MAT-004,47
+Recliners,CUST-001915,EVT-00050130,product_view,,PRD-REC-001,47
+Recliners,CUST-001915,EVT-00050131,add_to_cart,,PRD-REC-001,47
+Recliners,CUST-001915,EVT-00050132,purchase_intent,,PRD-REC-001,47
+Mattresses,CUST-002291,EVT-00050183,product_view,,PRD-MAT-001,47
+Mattresses,CUST-002333,EVT-00050188,product_view,,PRD-MAT-003,47
+Mattresses,CUST-002333,EVT-00050189,add_to_cart,,PRD-MAT-003,47
+Mattresses,CUST-002333,EVT-00050190,purchase_intent,,PRD-MAT-003,47
+Sleep Accessories,CUST-003200,EVT-00050298,product_view,,PRD-ACC-001,47
+Sleep Accessories,CUST-003200,EVT-00050299,add_to_cart,,PRD-ACC-001,47
+Sleep Accessories,CUST-003200,EVT-00050300,purchase_intent,,PRD-ACC-001,47
+Beds,CUST-003700,EVT-00050353,product_view,,PRD-BED-001,47
+Beds,CUST-003700,EVT-00050354,add_to_cart,,PRD-BED-001,47
+Beds,CUST-003700,EVT-00050355,purchase_intent,,PRD-BED-001,47
+Recliners,CUST-004106,EVT-00050419,product_view,,PRD-REC-002,47
+Recliners,CUST-004106,EVT-00050420,add_to_cart,,PRD-REC-002,47
+Recliners,CUST-004106,EVT-00050421,purchase_intent,,PRD-REC-002,47
+Sleep Accessories,CUST-005457,EVT-00050570,product_view,,PRD-ACC-002,47
+Beds,CUST-005860,EVT-00050626,product_view,,PRD-BED-002,47
+Recliners,CUST-007672,EVT-00050832,product_view,,PRD-REC-001,47
+Sleep Accessories,CUST-008362,EVT-00050903,product_view,,PRD-ACC-001,47
+Sleep Accessories,CUST-008362,EVT-00050904,add_to_cart,,PRD-ACC-001,47
+Sleep Accessories,CUST-008362,EVT-00050905,purchase_intent,,PRD-ACC-001,47
+Mattresses,CUST-008638,EVT-00050935,product_view,,PRD-MAT-003,47
+Sofas,CUST-009488,EVT-00051030,product_view,,PRD-SOF-001,47
+Bedding,CUST-009590,EVT-00051039,product_view,,PRD-BED-008,47
+Pillows,CUST-009836,EVT-00051054,product_view,,PRD-PIL-002,47
+Sleep Accessories,CUST-000108,EVT-00051085,product_view,,PRD-ACC-003,48
+Sleep Accessories,CUST-000108,EVT-00051086,add_to_cart,,PRD-ACC-003,48
+Sleep Accessories,CUST-000108,EVT-00051087,purchase_intent,,PRD-ACC-003,48
+Mattresses,CUST-001451,EVT-00051236,product_view,,PRD-MAT-006,48
+Mattresses,CUST-001588,EVT-00051242,product_view,,PRD-MAT-001,48
+Mattresses,CUST-001588,EVT-00051243,add_to_cart,,PRD-MAT-001,48
+Mattresses,CUST-001588,EVT-00051244,cart_abandonment,,PRD-MAT-001,48
+Recliners,CUST-001848,EVT-00051277,product_view,,PRD-REC-001,48
+Sleep Accessories,CUST-001915,EVT-00051288,product_view,,PRD-ACC-001,48
+Sleep Accessories,CUST-003200,EVT-00051414,product_view,,PRD-ACC-003,48
+Sleep Accessories,CUST-003200,EVT-00051415,add_to_cart,,PRD-ACC-003,48
+Sleep Accessories,CUST-003200,EVT-00051416,cart_abandonment,,PRD-ACC-003,48
+Mattresses,CUST-005121,EVT-00051662,product_view,,PRD-MAT-003,48
+Sleep Accessories,CUST-005457,EVT-00051702,product_view,,PRD-ACC-004,48
+Sleep Accessories,CUST-005457,EVT-00051703,add_to_cart,,PRD-ACC-004,48
+Sleep Accessories,CUST-005457,EVT-00051704,purchase_intent,,PRD-ACC-004,48
+Beds,CUST-005672,EVT-00051726,product_view,,PRD-BED-004,48
+Mattresses,CUST-006250,EVT-00051804,product_view,,PRD-MAT-006,48
+Beds,CUST-006260,EVT-00051809,product_view,,PRD-BED-004,48
+Beds,CUST-006260,EVT-00051810,add_to_cart,,PRD-BED-004,48
+Beds,CUST-006260,EVT-00051811,cart_abandonment,,PRD-BED-004,48
+Pillows,CUST-006437,EVT-00051827,product_view,,PRD-PIL-002,48
+Mattresses,CUST-006711,EVT-00051869,product_view,,PRD-MAT-006,48
+Mattresses,CUST-006711,EVT-00051870,add_to_cart,,PRD-MAT-006,48
+Mattresses,CUST-006711,EVT-00051871,cart_abandonment,,PRD-MAT-006,48
+Pillows,CUST-007290,EVT-00051931,product_view,,PRD-PIL-001,48
+Pillows,CUST-007290,EVT-00051932,add_to_cart,,PRD-PIL-001,48
+Pillows,CUST-007290,EVT-00051933,cart_abandonment,,PRD-PIL-001,48
+Bedding,CUST-008362,EVT-00052055,product_view,,PRD-BED-006,48
+Bedding,CUST-008362,EVT-00052056,add_to_cart,,PRD-BED-006,48
+Bedding,CUST-008362,EVT-00052057,purchase_intent,,PRD-BED-006,48
+Sleep Accessories,CUST-008362,EVT-00052058,purchase,ORD-00001488,PRD-ACC-001,48
+Pillows,CUST-009175,EVT-00052165,product_view,,PRD-PIL-001,48
+Pillows,CUST-009175,EVT-00052166,add_to_cart,,PRD-PIL-001,48
+Pillows,CUST-009175,EVT-00052167,purchase_intent,,PRD-PIL-001,48
+Recliners,CUST-009488,EVT-00052206,product_view,,PRD-REC-001,48
+Bedding,CUST-009590,EVT-00052214,product_view,,PRD-BED-007,48
+Sleep Accessories,CUST-009822,EVT-00052230,product_view,,PRD-ACC-001,48
+Pillows,CUST-001451,EVT-00052441,product_view,,PRD-PIL-004,49
+Mattresses,CUST-002291,EVT-00052533,product_view,,PRD-MAT-004,49
+Mattresses,CUST-002291,EVT-00052534,add_to_cart,,PRD-MAT-004,49
+Mattresses,CUST-002291,EVT-00052535,purchase_intent,,PRD-MAT-004,49
+Beds,CUST-002864,EVT-00052598,product_view,,PRD-BED-003,49
+Beds,CUST-002864,EVT-00052599,add_to_cart,,PRD-BED-003,49
+Beds,CUST-002864,EVT-00052600,cart_abandonment,,PRD-BED-003,49
+Pillows,CUST-003700,EVT-00052703,product_view,,PRD-PIL-004,49
+Bedding,CUST-003960,EVT-00052743,product_view,,PRD-BED-007,49
+Mattresses,CUST-005121,EVT-00052874,product_view,,PRD-MAT-004,49
+Mattresses,CUST-005121,EVT-00052875,add_to_cart,,PRD-MAT-004,49
+Mattresses,CUST-005121,EVT-00052876,purchase_intent,,PRD-MAT-004,49
+Recliners,CUST-005151,EVT-00052879,product_view,,PRD-REC-001,49
+Sofas,CUST-005457,EVT-00052923,product_view,,PRD-SOF-003,49
+Sofas,CUST-005457,EVT-00052924,add_to_cart,,PRD-SOF-003,49
+Sofas,CUST-005457,EVT-00052925,cart_abandonment,,PRD-SOF-003,49
+Beds,CUST-006250,EVT-00053013,product_view,,PRD-BED-003,49
+Pillows,CUST-006437,EVT-00053034,product_view,,PRD-PIL-001,49
+Mattresses,CUST-007290,EVT-00053136,product_view,,PRD-MAT-005,49
+Mattresses,CUST-007290,EVT-00053137,add_to_cart,,PRD-MAT-005,49
+Mattresses,CUST-007290,EVT-00053138,cart_abandonment,,PRD-MAT-005,49
+Bedding,CUST-008362,EVT-00053270,product_view,,PRD-BED-005,49
+Mattresses,CUST-008449,EVT-00053280,product_view,,PRD-MAT-003,49
+Mattresses,CUST-008449,EVT-00053281,add_to_cart,,PRD-MAT-003,49
+Mattresses,CUST-008449,EVT-00053282,purchase_intent,,PRD-MAT-003,49
+Pillows,CUST-009101,EVT-00053360,product_view,,PRD-PIL-002,49
+Sleep Accessories,CUST-009204,EVT-00053378,product_view,,PRD-ACC-001,49
+Sleep Accessories,CUST-009204,EVT-00053379,add_to_cart,,PRD-ACC-001,49
+Sleep Accessories,CUST-009204,EVT-00053380,cart_abandonment,,PRD-ACC-001,49
+Recliners,CUST-001286,EVT-00053639,product_view,,PRD-REC-001,50
+Recliners,CUST-001286,EVT-00053640,add_to_cart,,PRD-REC-001,50
+Recliners,CUST-001286,EVT-00053641,purchase_intent,,PRD-REC-001,50
+Mattresses,CUST-001588,EVT-00053682,product_view,,PRD-MAT-001,50
+Mattresses,CUST-001588,EVT-00053683,add_to_cart,,PRD-MAT-001,50
+Mattresses,CUST-001588,EVT-00053684,cart_abandonment,,PRD-MAT-001,50
+Mattresses,CUST-002333,EVT-00053767,product_view,,PRD-MAT-001,50
+Mattresses,CUST-002333,EVT-00053768,add_to_cart,,PRD-MAT-001,50
+Mattresses,CUST-002333,EVT-00053769,cart_abandonment,,PRD-MAT-001,50
+Beds,CUST-002864,EVT-00053814,product_view,,PRD-BED-001,50
+Pillows,CUST-003007,EVT-00053822,product_view,,PRD-PIL-001,50
+Sofas,CUST-003200,EVT-00053837,product_view,,PRD-SOF-001,50
+Beds,CUST-003700,EVT-00053878,product_view,,PRD-BED-001,50
+Recliners,CUST-004106,EVT-00053924,product_view,,PRD-REC-002,50
+Pillows,CUST-005151,EVT-00054000,product_view,,PRD-PIL-001,50
+Sofas,CUST-005457,EVT-00054042,product_view,,PRD-SOF-001,50
+Sofas,CUST-005457,EVT-00054043,add_to_cart,,PRD-SOF-001,50
+Sofas,CUST-005457,EVT-00054044,purchase_intent,,PRD-SOF-001,50
+Sofas,CUST-005457,EVT-00054045,purchase,ORD-00001548,PRD-SOF-004,50
+Beds,CUST-005672,EVT-00054067,product_view,,PRD-BED-001,50
+Beds,CUST-005672,EVT-00054068,add_to_cart,,PRD-BED-001,50
+Beds,CUST-005672,EVT-00054069,cart_abandonment,,PRD-BED-001,50
+Beds,CUST-006260,EVT-00054146,product_view,,PRD-BED-003,50
+Pillows,CUST-009175,EVT-00054415,product_view,,PRD-PIL-002,50
+Pillows,CUST-009175,EVT-00054416,add_to_cart,,PRD-PIL-002,50
+Pillows,CUST-009175,EVT-00054417,cart_abandonment,,PRD-PIL-002,50
+Bedding,CUST-009590,EVT-00054461,product_view,,PRD-BED-006,50
+Sleep Accessories,CUST-000108,EVT-00054507,product_view,,PRD-ACC-002,51
+Sleep Accessories,CUST-000108,EVT-00054508,add_to_cart,,PRD-ACC-002,51
+Sleep Accessories,CUST-000108,EVT-00054509,cart_abandonment,,PRD-ACC-002,51
+Recliners,CUST-001286,EVT-00054657,product_view,,PRD-REC-001,51
+Beds,CUST-001451,EVT-00054680,product_view,,PRD-BED-001,51
+Beds,CUST-001848,EVT-00054704,product_view,,PRD-BED-003,51
+Beds,CUST-002864,EVT-00054813,product_view,,PRD-BED-001,51
+Pillows,CUST-003339,EVT-00054851,product_view,,PRD-PIL-002,51
+Pillows,CUST-003700,EVT-00054893,product_view,,PRD-PIL-002,51
+Sleep Accessories,CUST-005121,EVT-00055022,product_view,,PRD-ACC-004,51
+Sleep Accessories,CUST-005672,EVT-00055070,product_view,,PRD-ACC-001,51
+Sleep Accessories,CUST-005672,EVT-00055071,add_to_cart,,PRD-ACC-001,51
+Sleep Accessories,CUST-005672,EVT-00055072,cart_abandonment,,PRD-ACC-001,51
+Beds,CUST-005860,EVT-00055094,product_view,,PRD-BED-002,51
+Beds,CUST-005860,EVT-00055095,add_to_cart,,PRD-BED-002,51
+Beds,CUST-005860,EVT-00055096,purchase_intent,,PRD-BED-002,51
+Beds,CUST-006250,EVT-00055141,product_view,,PRD-BED-001,51
+Pillows,CUST-007290,EVT-00055245,product_view,,PRD-PIL-001,51
+Pillows,CUST-007290,EVT-00055246,add_to_cart,,PRD-PIL-001,51
+Pillows,CUST-007290,EVT-00055247,cart_abandonment,,PRD-PIL-001,51
+Bedding,CUST-008362,EVT-00055358,product_view,,PRD-BED-007,51
+Bedding,CUST-008362,EVT-00055359,add_to_cart,,PRD-BED-007,51
+Bedding,CUST-008362,EVT-00055360,cart_abandonment,,PRD-BED-007,51
+Sleep Accessories,CUST-009101,EVT-00055428,product_view,,PRD-ACC-001,51
+Sleep Accessories,CUST-009101,EVT-00055429,add_to_cart,,PRD-ACC-001,51
+Sleep Accessories,CUST-009101,EVT-00055430,purchase_intent,,PRD-ACC-001,51
+Beds,CUST-009488,EVT-00055455,product_view,,PRD-BED-001,51
+Bedding,CUST-009590,EVT-00055462,product_view,,PRD-BED-006,51
+Bedding,CUST-009590,EVT-00055463,add_to_cart,,PRD-BED-006,51
+Bedding,CUST-009590,EVT-00055464,purchase_intent,,PRD-BED-006,51
+Mattresses,CUST-009947,EVT-00055505,product_view,,PRD-MAT-001,51
+Sleep Accessories,CUST-000108,EVT-00055520,product_view,,PRD-ACC-001,52
+Mattresses,CUST-001588,EVT-00055685,product_view,,PRD-MAT-003,52
+Recliners,CUST-001848,EVT-00055714,product_view,,PRD-REC-002,52
+Recliners,CUST-001848,EVT-00055715,add_to_cart,,PRD-REC-002,52
+Recliners,CUST-001848,EVT-00055716,cart_abandonment,,PRD-REC-002,52
+Mattresses,CUST-002291,EVT-00055762,product_view,,PRD-MAT-002,52
+Mattresses,CUST-002291,EVT-00055763,add_to_cart,,PRD-MAT-002,52
+Mattresses,CUST-002291,EVT-00055764,purchase_intent,,PRD-MAT-002,52
+Mattresses,CUST-002291,EVT-00055765,purchase,ORD-00001607,PRD-MAT-003,52
+Bedding,CUST-002333,EVT-00055766,product_view,,PRD-BED-008,52
+Bedding,CUST-002333,EVT-00055767,add_to_cart,,PRD-BED-008,52
+Bedding,CUST-002333,EVT-00055768,cart_abandonment,,PRD-BED-008,52
+Sofas,CUST-003200,EVT-00055864,product_view,,PRD-SOF-001,52
+Pillows,CUST-003339,EVT-00055881,product_view,,PRD-PIL-001,52
+Bedding,CUST-003960,EVT-00055953,product_view,,PRD-BED-008,52
+Bedding,CUST-003960,EVT-00055954,add_to_cart,,PRD-BED-008,52
+Bedding,CUST-003960,EVT-00055955,purchase_intent,,PRD-BED-008,52
+Pillows,CUST-004106,EVT-00055966,product_view,,PRD-PIL-001,52
+Pillows,CUST-005151,EVT-00056061,product_view,,PRD-PIL-001,52
+Pillows,CUST-005151,EVT-00056062,add_to_cart,,PRD-PIL-001,52
+Pillows,CUST-005151,EVT-00056063,purchase_intent,,PRD-PIL-001,52
+Beds,CUST-005860,EVT-00056123,product_view,,PRD-BED-004,52
+Recliners,CUST-006260,EVT-00056166,product_view,,PRD-REC-001,52
+Sleep Accessories,CUST-008362,EVT-00056346,product_view,,PRD-ACC-002,52
+Mattresses,CUST-008449,EVT-00056350,product_view,,PRD-MAT-007,52
+Mattresses,CUST-008449,EVT-00056351,add_to_cart,,PRD-MAT-007,52
+Mattresses,CUST-008449,EVT-00056352,cart_abandonment,,PRD-MAT-007,52
+Mattresses,CUST-008638,EVT-00056378,product_view,,PRD-MAT-001,52
+Sofas,CUST-009175,EVT-00056425,product_view,,PRD-SOF-003,52
+Sofas,CUST-009175,EVT-00056426,add_to_cart,,PRD-SOF-003,52
+Sofas,CUST-009175,EVT-00056427,cart_abandonment,,PRD-SOF-003,52
+Beds,CUST-009488,EVT-00056443,product_view,,PRD-BED-002,52
+Sleep Accessories,CUST-009822,EVT-00056469,product_view,,PRD-ACC-001,52
+Recliners,CUST-001286,EVT-00056617,product_view,,PRD-REC-001,53
+Pillows,CUST-001451,EVT-00056646,product_view,,PRD-PIL-001,53
+Mattresses,CUST-001588,EVT-00056654,product_view,,PRD-MAT-006,53
+Mattresses,CUST-001588,EVT-00056655,add_to_cart,,PRD-MAT-006,53
+Mattresses,CUST-001588,EVT-00056656,cart_abandonment,,PRD-MAT-006,53
+Recliners,CUST-001848,EVT-00056681,product_view,,PRD-REC-001,53
+Sleep Accessories,CUST-001915,EVT-00056683,product_view,,PRD-ACC-003,53
+Mattresses,CUST-002291,EVT-00056731,product_view,,PRD-MAT-005,53
+Mattresses,CUST-002291,EVT-00056732,add_to_cart,,PRD-MAT-005,53
+Mattresses,CUST-002291,EVT-00056733,cart_abandonment,,PRD-MAT-005,53
+Bedding,CUST-003200,EVT-00056816,product_view,,PRD-BED-006,53
+Recliners,CUST-005151,EVT-00057036,product_view,,PRD-REC-001,53
+Mattresses,CUST-005179,EVT-00057046,product_view,,PRD-MAT-001,53
+Mattresses,CUST-005179,EVT-00057047,add_to_cart,,PRD-MAT-001,53
+Mattresses,CUST-005179,EVT-00057048,purchase_intent,,PRD-MAT-001,53
+Beds,CUST-005860,EVT-00057135,product_view,,PRD-BED-001,53
+Sleep Accessories,CUST-006295,EVT-00057173,product_view,,PRD-ACC-001,53
+Sleep Accessories,CUST-006295,EVT-00057174,add_to_cart,,PRD-ACC-001,53
+Sleep Accessories,CUST-006295,EVT-00057175,cart_abandonment,,PRD-ACC-001,53
+Mattresses,CUST-008638,EVT-00057389,product_view,,PRD-MAT-001,53
+Sleep Accessories,CUST-009101,EVT-00057429,product_view,,PRD-ACC-001,53
+Pillows,CUST-009175,EVT-00057435,product_view,,PRD-PIL-004,53
+Pillows,CUST-009590,EVT-00057465,product_view,,PRD-PIL-004,53
+Sleep Accessories,CUST-009822,EVT-00057498,product_view,,PRD-ACC-002,53
+Sleep Accessories,CUST-009822,EVT-00057499,add_to_cart,,PRD-ACC-002,53
+Sleep Accessories,CUST-009822,EVT-00057500,cart_abandonment,,PRD-ACC-002,53
+Mattresses,CUST-000014,EVT-00057520,product_view,,PRD-MAT-005,54
+Mattresses,CUST-000524,EVT-00057588,product_view,,PRD-MAT-001,54
+Mattresses,CUST-000524,EVT-00057589,add_to_cart,,PRD-MAT-001,54
+Mattresses,CUST-000524,EVT-00057590,purchase_intent,,PRD-MAT-001,54
+Recliners,CUST-001286,EVT-00057690,product_view,,PRD-REC-001,54
+Recliners,CUST-001286,EVT-00057691,add_to_cart,,PRD-REC-001,54
+Recliners,CUST-001286,EVT-00057692,purchase_intent,,PRD-REC-001,54
+Recliners,CUST-001286,EVT-00057693,purchase,ORD-00001667,PRD-REC-001,54
+Mattresses,CUST-001588,EVT-00057726,product_view,,PRD-MAT-003,54
+Mattresses,CUST-002291,EVT-00057822,product_view,,PRD-MAT-003,54
+Bedding,CUST-002353,EVT-00057827,product_view,,PRD-BED-006,54
+Beds,CUST-002864,EVT-00057875,product_view,,PRD-BED-001,54
+Beds,CUST-002864,EVT-00057876,add_to_cart,,PRD-BED-001,54
+Beds,CUST-002864,EVT-00057877,cart_abandonment,,PRD-BED-001,54
+Pillows,CUST-003007,EVT-00057896,product_view,,PRD-PIL-001,54
+Bedding,CUST-003200,EVT-00057913,product_view,,PRD-BED-007,54
+Bedding,CUST-003200,EVT-00057914,add_to_cart,,PRD-BED-007,54
+Bedding,CUST-003200,EVT-00057915,cart_abandonment,,PRD-BED-007,54
+Pillows,CUST-003339,EVT-00057928,product_view,,PRD-PIL-001,54
+Mattresses,CUST-005179,EVT-00058131,product_view,,PRD-MAT-006,54
+Beds,CUST-006260,EVT-00058248,product_view,,PRD-BED-002,54
+Sleep Accessories,CUST-006295,EVT-00058253,product_view,,PRD-ACC-002,54
+Pillows,CUST-007290,EVT-00058354,product_view,,PRD-PIL-004,54
+Pillows,CUST-007290,EVT-00058355,add_to_cart,,PRD-PIL-004,54
+Pillows,CUST-007290,EVT-00058356,cart_abandonment,,PRD-PIL-004,54
+Sleep Accessories,CUST-008362,EVT-00058450,product_view,,PRD-ACC-001,54
+Mattresses,CUST-008449,EVT-00058465,product_view,,PRD-MAT-007,54
+Mattresses,CUST-008638,EVT-00058492,product_view,,PRD-MAT-004,54
+Mattresses,CUST-008638,EVT-00058493,add_to_cart,,PRD-MAT-004,54
+Mattresses,CUST-008638,EVT-00058494,cart_abandonment,,PRD-MAT-004,54
+Sofas,CUST-009175,EVT-00058543,product_view,,PRD-SOF-004,54
+Sleep Accessories,CUST-009204,EVT-00058549,product_view,,PRD-ACC-001,54
+Bedding,CUST-009590,EVT-00058575,product_view,,PRD-BED-006,54
+Bedding,CUST-009590,EVT-00058576,add_to_cart,,PRD-BED-006,54
+Bedding,CUST-009590,EVT-00058577,cart_abandonment,,PRD-BED-006,54
+Pillows,CUST-009836,EVT-00058612,product_view,,PRD-PIL-002,54
+Recliners,CUST-001286,EVT-00058805,product_view,,PRD-REC-001,55
+Pillows,CUST-001451,EVT-00058822,product_view,,PRD-PIL-004,55
+Pillows,CUST-001451,EVT-00058823,add_to_cart,,PRD-PIL-004,55
+Pillows,CUST-001451,EVT-00058824,cart_abandonment,,PRD-PIL-004,55
+Mattresses,CUST-001708,EVT-00058862,product_view,,PRD-MAT-007,55
+Recliners,CUST-001848,EVT-00058883,product_view,,PRD-REC-001,55
+Bedding,CUST-002333,EVT-00058923,product_view,,PRD-BED-007,55
+Pillows,CUST-003339,EVT-00059011,product_view,,PRD-PIL-004,55
+Mattresses,CUST-005121,EVT-00059217,product_view,,PRD-MAT-007,55
+Mattresses,CUST-005121,EVT-00059218,add_to_cart,,PRD-MAT-007,55
+Mattresses,CUST-005121,EVT-00059219,cart_abandonment,,PRD-MAT-007,55
+Recliners,CUST-005151,EVT-00059223,product_view,,PRD-REC-002,55
+Recliners,CUST-005151,EVT-00059224,add_to_cart,,PRD-REC-002,55
+Recliners,CUST-005151,EVT-00059225,cart_abandonment,,PRD-REC-002,55
+Mattresses,CUST-006250,EVT-00059346,product_view,,PRD-MAT-002,55
+Recliners,CUST-006260,EVT-00059350,product_view,,PRD-REC-001,55
+Recliners,CUST-006260,EVT-00059351,add_to_cart,,PRD-REC-001,55
+Recliners,CUST-006260,EVT-00059352,purchase_intent,,PRD-REC-001,55
+Sleep Accessories,CUST-006295,EVT-00059358,product_view,,PRD-ACC-003,55
+Sleep Accessories,CUST-006295,EVT-00059359,add_to_cart,,PRD-ACC-003,55
+Sleep Accessories,CUST-006295,EVT-00059360,purchase_intent,,PRD-ACC-003,55
+Pillows,CUST-006437,EVT-00059397,product_view,,PRD-PIL-003,55
+Pillows,CUST-006437,EVT-00059398,add_to_cart,,PRD-PIL-003,55
+Pillows,CUST-006437,EVT-00059399,cart_abandonment,,PRD-PIL-003,55
+Pillows,CUST-007290,EVT-00059529,product_view,,PRD-PIL-001,55
+Pillows,CUST-007290,EVT-00059530,add_to_cart,,PRD-PIL-001,55
+Pillows,CUST-007290,EVT-00059531,purchase_intent,,PRD-PIL-001,55
+Bedding,CUST-007672,EVT-00059570,product_view,,PRD-BED-007,55
+Mattresses,CUST-008638,EVT-00059701,product_view,,PRD-MAT-003,55
+Mattresses,CUST-008638,EVT-00059702,add_to_cart,,PRD-MAT-003,55
+Mattresses,CUST-008638,EVT-00059703,cart_abandonment,,PRD-MAT-003,55
+Pillows,CUST-009101,EVT-00059765,product_view,,PRD-PIL-002,55
+Pillows,CUST-009175,EVT-00059775,product_view,,PRD-PIL-004,55
+Sleep Accessories,CUST-009204,EVT-00059780,product_view,,PRD-ACC-003,55
+Beds,CUST-009488,EVT-00059811,product_view,,PRD-BED-004,55
+Bedding,CUST-009822,EVT-00059858,product_view,,PRD-BED-005,55
+Mattresses,CUST-000524,EVT-00059935,product_view,,PRD-MAT-001,56
+Beds,CUST-001451,EVT-00060058,product_view,,PRD-BED-002,56
+Mattresses,CUST-001588,EVT-00060067,product_view,,PRD-MAT-006,56
+Beds,CUST-001848,EVT-00060091,product_view,,PRD-BED-001,56
+Bedding,CUST-002353,EVT-00060138,product_view,,PRD-BED-005,56
+Bedding,CUST-002353,EVT-00060139,add_to_cart,,PRD-BED-005,56
+Bedding,CUST-002353,EVT-00060140,purchase_intent,,PRD-BED-005,56
+Pillows,CUST-003007,EVT-00060249,product_view,,PRD-PIL-001,56
+Pillows,CUST-003007,EVT-00060250,add_to_cart,,PRD-PIL-001,56
+Pillows,CUST-003007,EVT-00060251,purchase_intent,,PRD-PIL-001,56
+Pillows,CUST-003007,EVT-00060252,purchase,ORD-00001726,PRD-PIL-001,56
+Mattresses,CUST-005121,EVT-00060496,product_view,,PRD-MAT-001,56
+Sleep Accessories,CUST-005672,EVT-00060550,product_view,,PRD-ACC-004,56
+Sleep Accessories,CUST-005672,EVT-00060551,add_to_cart,,PRD-ACC-004,56
+Sleep Accessories,CUST-005672,EVT-00060552,cart_abandonment,,PRD-ACC-004,56
+Beds,CUST-005860,EVT-00060567,product_view,,PRD-BED-004,56
+Beds,CUST-006250,EVT-00060610,product_view,,PRD-BED-001,56
+Beds,CUST-006260,EVT-00060612,product_view,,PRD-BED-001,56
+Mattresses,CUST-008449,EVT-00060869,product_view,,PRD-MAT-005,56
+Mattresses,CUST-008449,EVT-00060870,add_to_cart,,PRD-MAT-005,56
+Mattresses,CUST-008449,EVT-00060871,purchase_intent,,PRD-MAT-005,56
+Mattresses,CUST-008638,EVT-00060891,product_view,,PRD-MAT-001,56
+Mattresses,CUST-008638,EVT-00060892,add_to_cart,,PRD-MAT-001,56
+Mattresses,CUST-008638,EVT-00060893,cart_abandonment,,PRD-MAT-001,56
+Pillows,CUST-009101,EVT-00060931,product_view,,PRD-PIL-002,56
+Pillows,CUST-009101,EVT-00060932,add_to_cart,,PRD-PIL-002,56
+Pillows,CUST-009101,EVT-00060933,cart_abandonment,,PRD-PIL-002,56
+Sofas,CUST-009175,EVT-00060942,product_view,,PRD-SOF-001,56
+Sofas,CUST-009175,EVT-00060943,add_to_cart,,PRD-SOF-001,56
+Sofas,CUST-009175,EVT-00060944,purchase_intent,,PRD-SOF-001,56
+Beds,CUST-009488,EVT-00060985,product_view,,PRD-BED-001,56
+Pillows,CUST-009590,EVT-00060992,product_view,,PRD-PIL-001,56
+Mattresses,CUST-009749,EVT-00061017,product_view,,PRD-MAT-003,56
+Bedding,CUST-009947,EVT-00061042,product_view,,PRD-BED-006,56
+Mattresses,CUST-000524,EVT-00061104,product_view,,PRD-MAT-003,57
+Mattresses,CUST-000524,EVT-00061105,add_to_cart,,PRD-MAT-003,57
+Mattresses,CUST-000524,EVT-00061106,cart_abandonment,,PRD-MAT-003,57
+Recliners,CUST-001286,EVT-00061179,product_view,,PRD-REC-001,57
+Mattresses,CUST-001588,EVT-00061204,product_view,,PRD-MAT-001,57
+Recliners,CUST-001848,EVT-00061237,product_view,,PRD-REC-001,57
+Recliners,CUST-001848,EVT-00061238,add_to_cart,,PRD-REC-001,57
+Recliners,CUST-001848,EVT-00061239,cart_abandonment,,PRD-REC-001,57
+Mattresses,CUST-002333,EVT-00061277,product_view,,PRD-MAT-001,57
+Recliners,CUST-002864,EVT-00061335,product_view,,PRD-REC-001,57
+Pillows,CUST-003007,EVT-00061348,product_view,,PRD-PIL-002,57
+Pillows,CUST-003007,EVT-00061349,add_to_cart,,PRD-PIL-002,57
+Pillows,CUST-003007,EVT-00061350,purchase_intent,,PRD-PIL-002,57
+Bedding,CUST-003200,EVT-00061365,product_view,,PRD-BED-007,57
+Bedding,CUST-003200,EVT-00061366,add_to_cart,,PRD-BED-007,57
+Bedding,CUST-003200,EVT-00061367,cart_abandonment,,PRD-BED-007,57
+Beds,CUST-003700,EVT-00061412,product_view,,PRD-BED-004,57
+Pillows,CUST-004106,EVT-00061454,product_view,,PRD-PIL-001,57
+Pillows,CUST-004106,EVT-00061455,add_to_cart,,PRD-PIL-001,57
+Pillows,CUST-004106,EVT-00061456,cart_abandonment,,PRD-PIL-001,57
+Sleep Accessories,CUST-005457,EVT-00061569,product_view,,PRD-ACC-002,57
+Sleep Accessories,CUST-005457,EVT-00061570,add_to_cart,,PRD-ACC-002,57
+Sleep Accessories,CUST-005457,EVT-00061571,purchase_intent,,PRD-ACC-002,57
+Recliners,CUST-006260,EVT-00061642,product_view,,PRD-REC-001,57
+Recliners,CUST-006260,EVT-00061643,add_to_cart,,PRD-REC-001,57
+Recliners,CUST-006260,EVT-00061644,cart_abandonment,,PRD-REC-001,57
+Sleep Accessories,CUST-006295,EVT-00061650,product_view,,PRD-ACC-003,57
+Sleep Accessories,CUST-006295,EVT-00061651,add_to_cart,,PRD-ACC-003,57
+Sleep Accessories,CUST-006295,EVT-00061652,cart_abandonment,,PRD-ACC-003,57
+Mattresses,CUST-007290,EVT-00061758,product_view,,PRD-MAT-001,57
+Bedding,CUST-008362,EVT-00061856,product_view,,PRD-BED-007,57
+Bedding,CUST-008362,EVT-00061857,add_to_cart,,PRD-BED-007,57
+Bedding,CUST-008362,EVT-00061858,purchase_intent,,PRD-BED-007,57
+Pillows,CUST-009101,EVT-00061959,product_view,,PRD-PIL-001,57
+Mattresses,CUST-009204,EVT-00061974,product_view,,PRD-MAT-006,57
+Mattresses,CUST-009204,EVT-00061975,add_to_cart,,PRD-MAT-006,57
+Mattresses,CUST-009204,EVT-00061976,cart_abandonment,,PRD-MAT-006,57
+Pillows,CUST-009590,EVT-00062024,product_view,,PRD-PIL-004,57
+Mattresses,CUST-000524,EVT-00062128,product_view,,PRD-MAT-002,58
+Recliners,CUST-001286,EVT-00062198,product_view,,PRD-REC-002,58
+Pillows,CUST-001451,EVT-00062211,product_view,,PRD-PIL-001,58
+Mattresses,CUST-001588,EVT-00062216,product_view,,PRD-MAT-003,58
+Mattresses,CUST-001588,EVT-00062217,add_to_cart,,PRD-MAT-003,58
+Mattresses,CUST-001588,EVT-00062218,purchase_intent,,PRD-MAT-003,58
+Mattresses,CUST-002291,EVT-00062293,product_view,,PRD-MAT-003,58
+Mattresses,CUST-002291,EVT-00062294,add_to_cart,,PRD-MAT-003,58
+Mattresses,CUST-002291,EVT-00062295,cart_abandonment,,PRD-MAT-003,58
+Sleep Accessories,CUST-002864,EVT-00062357,product_view,,PRD-ACC-001,58
+Sleep Accessories,CUST-002864,EVT-00062358,add_to_cart,,PRD-ACC-001,58
+Sleep Accessories,CUST-002864,EVT-00062359,purchase_intent,,PRD-ACC-001,58
+Pillows,CUST-003339,EVT-00062388,product_view,,PRD-PIL-001,58
+Pillows,CUST-003339,EVT-00062389,add_to_cart,,PRD-PIL-001,58
+Pillows,CUST-003339,EVT-00062390,purchase_intent,,PRD-PIL-001,58
+Pillows,CUST-003339,EVT-00062391,purchase,ORD-00001785,PRD-PIL-003,58
+Sleep Accessories,CUST-003960,EVT-00062465,product_view,,PRD-ACC-001,58
+Pillows,CUST-004106,EVT-00062481,product_view,,PRD-PIL-001,58
+Sofas,CUST-005457,EVT-00062623,product_view,,PRD-SOF-001,58
+Mattresses,CUST-006250,EVT-00062679,product_view,,PRD-MAT-006,58
+Pillows,CUST-007290,EVT-00062804,product_view,,PRD-PIL-004,58
+Pillows,CUST-007290,EVT-00062805,add_to_cart,,PRD-PIL-004,58
+Pillows,CUST-007290,EVT-00062806,purchase_intent,,PRD-PIL-004,58
+Mattresses,CUST-008449,EVT-00062916,product_view,,PRD-MAT-002,58
+Sofas,CUST-009175,EVT-00062964,product_view,,PRD-SOF-001,58
+Sofas,CUST-009175,EVT-00062965,add_to_cart,,PRD-SOF-001,58
+Sofas,CUST-009175,EVT-00062966,cart_abandonment,,PRD-SOF-001,58
+Sleep Accessories,CUST-009204,EVT-00062969,product_view,,PRD-ACC-002,58
+Sleep Accessories,CUST-009204,EVT-00062970,add_to_cart,,PRD-ACC-002,58
+Sleep Accessories,CUST-009204,EVT-00062971,cart_abandonment,,PRD-ACC-002,58
+Beds,CUST-009488,EVT-00063005,product_view,,PRD-BED-001,58
+Bedding,CUST-009822,EVT-00063046,product_view,,PRD-BED-007,58
+Sofas,CUST-000050,EVT-00063072,product_view,,PRD-SOF-001,59
+Mattresses,CUST-000524,EVT-00063134,product_view,,PRD-MAT-003,59
+Mattresses,CUST-000524,EVT-00063135,add_to_cart,,PRD-MAT-003,59
+Mattresses,CUST-000524,EVT-00063136,cart_abandonment,,PRD-MAT-003,59
+Mattresses,CUST-001588,EVT-00063247,product_view,,PRD-MAT-001,59
+Mattresses,CUST-002291,EVT-00063305,product_view,,PRD-MAT-007,59
+Mattresses,CUST-002291,EVT-00063306,add_to_cart,,PRD-MAT-007,59
+Mattresses,CUST-002291,EVT-00063307,cart_abandonment,,PRD-MAT-007,59
+Bedding,CUST-002333,EVT-00063311,product_view,,PRD-BED-006,59
+Beds,CUST-002864,EVT-00063356,product_view,,PRD-BED-003,59
+Beds,CUST-002864,EVT-00063357,add_to_cart,,PRD-BED-003,59
+Beds,CUST-002864,EVT-00063358,cart_abandonment,,PRD-BED-003,59
+Pillows,CUST-003007,EVT-00063365,product_view,,PRD-PIL-001,59
+Pillows,CUST-003007,EVT-00063366,add_to_cart,,PRD-PIL-001,59
+Pillows,CUST-003007,EVT-00063367,cart_abandonment,,PRD-PIL-001,59
+Sofas,CUST-003200,EVT-00063379,product_view,,PRD-SOF-002,59
+Beds,CUST-003960,EVT-00063454,product_view,,PRD-BED-002,59
+Sleep Accessories,CUST-005121,EVT-00063577,product_view,,PRD-ACC-001,59
+Sleep Accessories,CUST-005121,EVT-00063578,add_to_cart,,PRD-ACC-001,59
+Sleep Accessories,CUST-005121,EVT-00063579,cart_abandonment,,PRD-ACC-001,59
+Mattresses,CUST-005179,EVT-00063587,product_view,,PRD-MAT-004,59
+Beds,CUST-005860,EVT-00063663,product_view,,PRD-BED-001,59
+Beds,CUST-005860,EVT-00063664,add_to_cart,,PRD-BED-001,59
+Beds,CUST-005860,EVT-00063665,cart_abandonment,,PRD-BED-001,59
+Beds,CUST-006213,EVT-00063714,product_view,,PRD-BED-001,59
+Beds,CUST-006250,EVT-00063717,product_view,,PRD-BED-001,59
+Recliners,CUST-006260,EVT-00063721,product_view,,PRD-REC-001,59
+Pillows,CUST-006437,EVT-00063740,product_view,,PRD-PIL-001,59
+Pillows,CUST-006437,EVT-00063741,add_to_cart,,PRD-PIL-001,59
+Pillows,CUST-006437,EVT-00063742,purchase_intent,,PRD-PIL-001,59
+Sleep Accessories,CUST-008362,EVT-00063945,product_view,,PRD-ACC-001,59
+Mattresses,CUST-008449,EVT-00063953,product_view,,PRD-MAT-007,59
+Mattresses,CUST-009204,EVT-00064026,product_view,,PRD-MAT-003,59
+Mattresses,CUST-009204,EVT-00064027,add_to_cart,,PRD-MAT-003,59
+Mattresses,CUST-009204,EVT-00064028,cart_abandonment,,PRD-MAT-003,59
+Mattresses,CUST-000014,EVT-00064110,product_view,,PRD-MAT-004,60
+Mattresses,CUST-000014,EVT-00064111,add_to_cart,,PRD-MAT-004,60
+Mattresses,CUST-000014,EVT-00064112,cart_abandonment,,PRD-MAT-004,60
+Recliners,CUST-001286,EVT-00064247,product_view,,PRD-REC-001,60
+Beds,CUST-001848,EVT-00064316,product_view,,PRD-BED-001,60
+Beds,CUST-001848,EVT-00064317,add_to_cart,,PRD-BED-001,60
+Beds,CUST-001848,EVT-00064318,purchase_intent,,PRD-BED-001,60
+Beds,CUST-001848,EVT-00064319,purchase,ORD-00001845,PRD-BED-001,60
+Pillows,CUST-003007,EVT-00064462,product_view,,PRD-PIL-001,60
+Pillows,CUST-003007,EVT-00064463,add_to_cart,,PRD-PIL-001,60
+Pillows,CUST-003007,EVT-00064464,cart_abandonment,,PRD-PIL-001,60
+Recliners,CUST-004106,EVT-00064547,product_view,,PRD-REC-001,60
+Recliners,CUST-004106,EVT-00064548,add_to_cart,,PRD-REC-001,60
+Recliners,CUST-004106,EVT-00064549,cart_abandonment,,PRD-REC-001,60
+Pillows,CUST-005151,EVT-00064632,product_view,,PRD-PIL-001,60
+Mattresses,CUST-006250,EVT-00064752,product_view,,PRD-MAT-001,60
+Recliners,CUST-007672,EVT-00064872,product_view,,PRD-REC-001,60
+Mattresses,CUST-008449,EVT-00064947,product_view,,PRD-MAT-001,60
+Mattresses,CUST-008449,EVT-00064948,add_to_cart,,PRD-MAT-001,60
+Mattresses,CUST-008449,EVT-00064949,purchase_intent,,PRD-MAT-001,60
+Pillows,CUST-009101,EVT-00065016,product_view,,PRD-PIL-001,60
+Sleep Accessories,CUST-009204,EVT-00065024,product_view,,PRD-ACC-004,60
+Sofas,CUST-009488,EVT-00065055,product_view,,PRD-SOF-003,60
+Mattresses,CUST-009749,EVT-00065073,product_view,,PRD-MAT-004,60
+Sleep Accessories,CUST-009822,EVT-00065080,product_view,,PRD-ACC-001,60
+Sleep Accessories,CUST-009822,EVT-00065081,add_to_cart,,PRD-ACC-001,60
+Sleep Accessories,CUST-009822,EVT-00065082,purchase_intent,,PRD-ACC-001,60
+Pillows,CUST-000050,EVT-00065099,product_view,,PRD-PIL-002,61
+Mattresses,CUST-000524,EVT-00065160,product_view,,PRD-MAT-006,61
+Mattresses,CUST-000524,EVT-00065161,add_to_cart,,PRD-MAT-006,61
+Mattresses,CUST-000524,EVT-00065162,purchase_intent,,PRD-MAT-006,61
+Mattresses,CUST-001588,EVT-00065251,product_view,,PRD-MAT-001,61
+Mattresses,CUST-001588,EVT-00065252,add_to_cart,,PRD-MAT-001,61
+Mattresses,CUST-001588,EVT-00065253,purchase_intent,,PRD-MAT-001,61
+Mattresses,CUST-001708,EVT-00065266,product_view,,PRD-MAT-001,61
+Beds,CUST-003960,EVT-00065475,product_view,,PRD-BED-004,61
+Beds,CUST-003960,EVT-00065476,add_to_cart,,PRD-BED-004,61
+Beds,CUST-003960,EVT-00065477,cart_abandonment,,PRD-BED-004,61
+Mattresses,CUST-005121,EVT-00065580,product_view,,PRD-MAT-004,61
+Mattresses,CUST-005121,EVT-00065581,add_to_cart,,PRD-MAT-004,61
+Mattresses,CUST-005121,EVT-00065582,cart_abandonment,,PRD-MAT-004,61
+Beds,CUST-005672,EVT-00065651,product_view,,PRD-BED-004,61
+Recliners,CUST-006295,EVT-00065738,product_view,,PRD-REC-001,61
+Recliners,CUST-006295,EVT-00065739,add_to_cart,,PRD-REC-001,61
+Recliners,CUST-006295,EVT-00065740,cart_abandonment,,PRD-REC-001,61
+Pillows,CUST-007290,EVT-00065843,product_view,,PRD-PIL-001,61
+Bedding,CUST-007672,EVT-00065887,product_view,,PRD-BED-007,61
+Sleep Accessories,CUST-008362,EVT-00065971,product_view,,PRD-ACC-001,61
+Mattresses,CUST-008638,EVT-00065996,product_view,,PRD-MAT-001,61
+Pillows,CUST-009101,EVT-00066056,product_view,,PRD-PIL-001,61
+Sofas,CUST-009175,EVT-00066064,product_view,,PRD-SOF-001,61
+Pillows,CUST-009590,EVT-00066097,product_view,,PRD-PIL-001,61
+Pillows,CUST-009590,EVT-00066098,add_to_cart,,PRD-PIL-001,61
+Pillows,CUST-009590,EVT-00066099,cart_abandonment,,PRD-PIL-001,61
+Mattresses,CUST-009749,EVT-00066123,product_view,,PRD-MAT-001,61
+Mattresses,CUST-009749,EVT-00066124,add_to_cart,,PRD-MAT-001,61
+Mattresses,CUST-009749,EVT-00066125,purchase_intent,,PRD-MAT-001,61
+Sofas,CUST-009749,EVT-00066126,purchase,ORD-00001904,PRD-SOF-002,61
+Sleep Accessories,CUST-000108,EVT-00066157,product_view,,PRD-ACC-001,62
+Recliners,CUST-001286,EVT-00066289,product_view,,PRD-REC-001,62
+Recliners,CUST-001286,EVT-00066290,add_to_cart,,PRD-REC-001,62
+Recliners,CUST-001286,EVT-00066291,cart_abandonment,,PRD-REC-001,62
+Pillows,CUST-001451,EVT-00066319,product_view,,PRD-PIL-001,62
+Pillows,CUST-001451,EVT-00066320,add_to_cart,,PRD-PIL-001,62
+Pillows,CUST-001451,EVT-00066321,purchase_intent,,PRD-PIL-001,62
+Mattresses,CUST-001588,EVT-00066342,product_view,,PRD-MAT-004,62
+Mattresses,CUST-001588,EVT-00066343,add_to_cart,,PRD-MAT-004,62
+Mattresses,CUST-001588,EVT-00066344,purchase_intent,,PRD-MAT-004,62
+Recliners,CUST-001848,EVT-00066378,product_view,,PRD-REC-002,62
+Recliners,CUST-001848,EVT-00066379,add_to_cart,,PRD-REC-002,62
+Recliners,CUST-001848,EVT-00066380,cart_abandonment,,PRD-REC-002,62
+Mattresses,CUST-002333,EVT-00066441,product_view,,PRD-MAT-005,62
+Bedding,CUST-002353,EVT-00066443,product_view,,PRD-BED-005,62
+Bedding,CUST-002353,EVT-00066444,add_to_cart,,PRD-BED-005,62
+Bedding,CUST-002353,EVT-00066445,cart_abandonment,,PRD-BED-005,62
+Sleep Accessories,CUST-002864,EVT-00066504,product_view,,PRD-ACC-001,62
+Sleep Accessories,CUST-002864,EVT-00066505,add_to_cart,,PRD-ACC-001,62
+Sleep Accessories,CUST-002864,EVT-00066506,cart_abandonment,,PRD-ACC-001,62
+Bedding,CUST-003200,EVT-00066550,product_view,,PRD-BED-006,62
+Sleep Accessories,CUST-003960,EVT-00066628,product_view,,PRD-ACC-001,62
+Sleep Accessories,CUST-005121,EVT-00066804,product_view,,PRD-ACC-003,62
+Pillows,CUST-005151,EVT-00066806,product_view,,PRD-PIL-001,62
+Pillows,CUST-005151,EVT-00066807,add_to_cart,,PRD-PIL-001,62
+Pillows,CUST-005151,EVT-00066808,purchase_intent,,PRD-PIL-001,62
+Sleep Accessories,CUST-005179,EVT-00066812,product_view,,PRD-ACC-003,62
+Sleep Accessories,CUST-005179,EVT-00066813,add_to_cart,,PRD-ACC-003,62
+Sleep Accessories,CUST-005179,EVT-00066814,cart_abandonment,,PRD-ACC-003,62
+Sofas,CUST-005457,EVT-00066839,product_view,,PRD-SOF-001,62
+Sofas,CUST-005457,EVT-00066840,add_to_cart,,PRD-SOF-001,62
+Sofas,CUST-005457,EVT-00066841,cart_abandonment,,PRD-SOF-001,62
+Beds,CUST-005860,EVT-00066894,product_view,,PRD-BED-001,62
+Beds,CUST-005860,EVT-00066895,add_to_cart,,PRD-BED-001,62
+Beds,CUST-005860,EVT-00066896,cart_abandonment,,PRD-BED-001,62
+Pillows,CUST-006213,EVT-00066947,product_view,,PRD-PIL-001,62
+Pillows,CUST-006213,EVT-00066948,add_to_cart,,PRD-PIL-001,62
+Pillows,CUST-006213,EVT-00066949,cart_abandonment,,PRD-PIL-001,62
+Beds,CUST-006250,EVT-00066956,product_view,,PRD-BED-001,62
+Recliners,CUST-006295,EVT-00066961,product_view,,PRD-REC-002,62
+Recliners,CUST-006295,EVT-00066962,add_to_cart,,PRD-REC-002,62
+Recliners,CUST-006295,EVT-00066963,cart_abandonment,,PRD-REC-002,62
+Sofas,CUST-006437,EVT-00066982,product_view,,PRD-SOF-001,62
+Sofas,CUST-006437,EVT-00066983,add_to_cart,,PRD-SOF-001,62
+Sofas,CUST-006437,EVT-00066984,purchase_intent,,PRD-SOF-001,62
+Recliners,CUST-007672,EVT-00067129,product_view,,PRD-REC-001,62
+Mattresses,CUST-008638,EVT-00067237,product_view,,PRD-MAT-001,62
+Bedding,CUST-009590,EVT-00067340,product_view,,PRD-BED-006,62
+Sleep Accessories,CUST-009822,EVT-00067377,product_view,,PRD-ACC-001,62
+Sleep Accessories,CUST-000108,EVT-00067412,product_view,,PRD-ACC-003,63
+Mattresses,CUST-000524,EVT-00067465,product_view,,PRD-MAT-005,63
+Recliners,CUST-001286,EVT-00067551,product_view,,PRD-REC-001,63
+Sleep Accessories,CUST-001915,EVT-00067629,product_view,,PRD-ACC-001,63
+Mattresses,CUST-002291,EVT-00067671,product_view,,PRD-MAT-001,63
+Mattresses,CUST-002291,EVT-00067672,add_to_cart,,PRD-MAT-001,63
+Mattresses,CUST-002291,EVT-00067673,purchase_intent,,PRD-MAT-001,63
+Sleep Accessories,CUST-003200,EVT-00067796,product_view,,PRD-ACC-004,63
+Sleep Accessories,CUST-003200,EVT-00067797,add_to_cart,,PRD-ACC-004,63
+Sleep Accessories,CUST-003200,EVT-00067798,cart_abandonment,,PRD-ACC-004,63
+Beds,CUST-003700,EVT-00067867,product_view,,PRD-BED-001,63
+Beds,CUST-003700,EVT-00067868,add_to_cart,,PRD-BED-001,63
+Beds,CUST-003700,EVT-00067869,cart_abandonment,,PRD-BED-001,63
+Recliners,CUST-004106,EVT-00067921,product_view,,PRD-REC-001,63
+Pillows,CUST-005151,EVT-00068055,product_view,,PRD-PIL-001,63
+Beds,CUST-005672,EVT-00068096,product_view,,PRD-BED-002,63
+Beds,CUST-005860,EVT-00068110,product_view,,PRD-BED-003,63
+Beds,CUST-005860,EVT-00068111,add_to_cart,,PRD-BED-003,63
+Beds,CUST-005860,EVT-00068112,purchase_intent,,PRD-BED-003,63
+Mattresses,CUST-006250,EVT-00068157,product_view,,PRD-MAT-003,63
+Mattresses,CUST-006250,EVT-00068158,add_to_cart,,PRD-MAT-003,63
+Mattresses,CUST-006250,EVT-00068159,purchase_intent,,PRD-MAT-003,63
+Mattresses,CUST-006250,EVT-00068160,purchase,ORD-00001964,PRD-MAT-005,63
+Sofas,CUST-006437,EVT-00068188,product_view,,PRD-SOF-003,63
+Recliners,CUST-007672,EVT-00068337,product_view,,PRD-REC-002,63
+Recliners,CUST-007672,EVT-00068338,add_to_cart,,PRD-REC-002,63
+Recliners,CUST-007672,EVT-00068339,purchase_intent,,PRD-REC-002,63
+Sleep Accessories,CUST-008362,EVT-00068433,product_view,,PRD-ACC-002,63
+Sleep Accessories,CUST-008362,EVT-00068434,add_to_cart,,PRD-ACC-002,63
+Sleep Accessories,CUST-008362,EVT-00068435,cart_abandonment,,PRD-ACC-002,63
+Pillows,CUST-009101,EVT-00068518,product_view,,PRD-PIL-004,63
+Pillows,CUST-009175,EVT-00068527,product_view,,PRD-PIL-002,63
+Mattresses,CUST-009204,EVT-00068532,product_view,,PRD-MAT-003,63
+Recliners,CUST-009488,EVT-00068565,product_view,,PRD-REC-001,63
+Mattresses,CUST-009749,EVT-00068594,product_view,,PRD-MAT-007,63
+Sleep Accessories,CUST-009822,EVT-00068609,product_view,,PRD-ACC-001,63
+Sleep Accessories,CUST-000108,EVT-00068634,product_view,,PRD-ACC-001,64
+Recliners,CUST-001286,EVT-00068758,product_view,,PRD-REC-002,64
+Recliners,CUST-001915,EVT-00068815,product_view,,PRD-REC-001,64
+Recliners,CUST-001915,EVT-00068816,add_to_cart,,PRD-REC-001,64
+Recliners,CUST-001915,EVT-00068817,purchase_intent,,PRD-REC-001,64
+Mattresses,CUST-002291,EVT-00068849,product_view,,PRD-MAT-001,64
+Mattresses,CUST-002291,EVT-00068850,add_to_cart,,PRD-MAT-001,64
+Mattresses,CUST-002291,EVT-00068851,purchase_intent,,PRD-MAT-001,64
+Bedding,CUST-002333,EVT-00068861,product_view,,PRD-BED-006,64
+Bedding,CUST-002333,EVT-00068862,add_to_cart,,PRD-BED-006,64
+Bedding,CUST-002333,EVT-00068863,cart_abandonment,,PRD-BED-006,64
+Pillows,CUST-003007,EVT-00068924,product_view,,PRD-PIL-001,64
+Sofas,CUST-003200,EVT-00068935,product_view,,PRD-SOF-002,64
+Mattresses,CUST-005121,EVT-00069136,product_view,,PRD-MAT-006,64
+Recliners,CUST-006295,EVT-00069227,product_view,,PRD-REC-001,64
+Sleep Accessories,CUST-009101,EVT-00069480,product_view,,PRD-ACC-002,64
+Sleep Accessories,CUST-009101,EVT-00069481,add_to_cart,,PRD-ACC-002,64
+Sleep Accessories,CUST-009101,EVT-00069482,cart_abandonment,,PRD-ACC-002,64
+Pillows,CUST-009175,EVT-00069500,product_view,,PRD-PIL-001,64
+Pillows,CUST-009175,EVT-00069501,add_to_cart,,PRD-PIL-001,64
+Pillows,CUST-009175,EVT-00069502,purchase_intent,,PRD-PIL-001,64
+Mattresses,CUST-001588,EVT-00069733,product_view,,PRD-MAT-003,65
+Mattresses,CUST-001708,EVT-00069743,product_view,,PRD-MAT-007,65
+Mattresses,CUST-002291,EVT-00069777,product_view,,PRD-MAT-001,65
+Mattresses,CUST-002291,EVT-00069778,add_to_cart,,PRD-MAT-001,65
+Mattresses,CUST-002291,EVT-00069779,purchase_intent,,PRD-MAT-001,65
+Mattresses,CUST-002291,EVT-00069780,purchase,ORD-00002023,PRD-MAT-004,65
+Pillows,CUST-003339,EVT-00069892,product_view,,PRD-PIL-002,65
+Beds,CUST-003700,EVT-00069922,product_view,,PRD-BED-001,65
+Beds,CUST-003960,EVT-00069955,product_view,,PRD-BED-001,65
+Mattresses,CUST-005121,EVT-00070029,product_view,,PRD-MAT-001,65
+Recliners,CUST-005151,EVT-00070032,product_view,,PRD-REC-001,65
+Recliners,CUST-005151,EVT-00070033,add_to_cart,,PRD-REC-001,65
+Recliners,CUST-005151,EVT-00070034,purchase_intent,,PRD-REC-001,65
+Sleep Accessories,CUST-006295,EVT-00070150,product_view,,PRD-ACC-001,65
+Pillows,CUST-006437,EVT-00070159,product_view,,PRD-PIL-001,65
+Pillows,CUST-006437,EVT-00070160,add_to_cart,,PRD-PIL-001,65
+Pillows,CUST-006437,EVT-00070161,cart_abandonment,,PRD-PIL-001,65
+Bedding,CUST-008362,EVT-00070356,product_view,,PRD-BED-007,65
+Bedding,CUST-008362,EVT-00070357,add_to_cart,,PRD-BED-007,65
+Bedding,CUST-008362,EVT-00070358,cart_abandonment,,PRD-BED-007,65
+Sleep Accessories,CUST-009204,EVT-00070479,product_view,,PRD-ACC-001,65
+Pillows,CUST-009590,EVT-00070500,product_view,,PRD-PIL-001,65
+Recliners,CUST-001286,EVT-00070630,product_view,,PRD-REC-001,66
+Beds,CUST-001848,EVT-00070674,product_view,,PRD-BED-001,66
+Beds,CUST-001848,EVT-00070675,add_to_cart,,PRD-BED-001,66
+Beds,CUST-001848,EVT-00070676,cart_abandonment,,PRD-BED-001,66
+Mattresses,CUST-002291,EVT-00070709,product_view,,PRD-MAT-006,66
+Mattresses,CUST-002291,EVT-00070710,add_to_cart,,PRD-MAT-006,66
+Mattresses,CUST-002291,EVT-00070711,cart_abandonment,,PRD-MAT-006,66
+Bedding,CUST-003200,EVT-00070825,product_view,,PRD-BED-007,66
+Pillows,CUST-004106,EVT-00070915,product_view,,PRD-PIL-001,66
+Pillows,CUST-004106,EVT-00070916,add_to_cart,,PRD-PIL-001,66
+Pillows,CUST-004106,EVT-00070917,purchase_intent,,PRD-PIL-001,66
+Mattresses,CUST-005121,EVT-00071019,product_view,,PRD-MAT-003,66
+Mattresses,CUST-005121,EVT-00071020,add_to_cart,,PRD-MAT-003,66
+Mattresses,CUST-005121,EVT-00071021,purchase_intent,,PRD-MAT-003,66
+Recliners,CUST-005151,EVT-00071023,product_view,,PRD-REC-001,66
+Recliners,CUST-005151,EVT-00071024,add_to_cart,,PRD-REC-001,66
+Recliners,CUST-005151,EVT-00071025,cart_abandonment,,PRD-REC-001,66
+Beds,CUST-005860,EVT-00071103,product_view,,PRD-BED-001,66
+Beds,CUST-006250,EVT-00071132,product_view,,PRD-BED-002,66
+Mattresses,CUST-007290,EVT-00071234,product_view,,PRD-MAT-003,66
+Mattresses,CUST-007290,EVT-00071235,add_to_cart,,PRD-MAT-003,66
+Mattresses,CUST-007290,EVT-00071236,cart_abandonment,,PRD-MAT-003,66
+Pillows,CUST-009101,EVT-00071404,product_view,,PRD-PIL-001,66
+Sleep Accessories,CUST-009822,EVT-00071467,product_view,,PRD-ACC-004,66
+Sleep Accessories,CUST-009822,EVT-00071468,add_to_cart,,PRD-ACC-004,66
+Sleep Accessories,CUST-009822,EVT-00071469,purchase_intent,,PRD-ACC-004,66
+Pillows,CUST-009822,EVT-00071470,purchase,ORD-00002083,PRD-PIL-002,66
+Sleep Accessories,CUST-000108,EVT-00071511,product_view,,PRD-ACC-001,67
+Recliners,CUST-001286,EVT-00071645,product_view,,PRD-REC-002,67
+Mattresses,CUST-001588,EVT-00071682,product_view,,PRD-MAT-001,67
+Recliners,CUST-001848,EVT-00071705,product_view,,PRD-REC-002,67
+Recliners,CUST-001848,EVT-00071706,add_to_cart,,PRD-REC-002,67
+Recliners,CUST-001848,EVT-00071707,cart_abandonment,,PRD-REC-002,67
+Mattresses,CUST-002291,EVT-00071750,product_view,,PRD-MAT-001,67
+Mattresses,CUST-002291,EVT-00071751,add_to_cart,,PRD-MAT-001,67
+Mattresses,CUST-002291,EVT-00071752,cart_abandonment,,PRD-MAT-001,67
+Beds,CUST-002864,EVT-00071823,product_view,,PRD-BED-002,67
+Sofas,CUST-003200,EVT-00071850,product_view,,PRD-SOF-003,67
+Pillows,CUST-003339,EVT-00071864,product_view,,PRD-PIL-001,67
+Beds,CUST-005860,EVT-00072056,product_view,,PRD-BED-001,67
+Recliners,CUST-006260,EVT-00072086,product_view,,PRD-REC-001,67
+Recliners,CUST-006260,EVT-00072087,add_to_cart,,PRD-REC-001,67
+Recliners,CUST-006260,EVT-00072088,cart_abandonment,,PRD-REC-001,67
+Bedding,CUST-007672,EVT-00072205,product_view,,PRD-BED-006,67
+Bedding,CUST-007672,EVT-00072206,add_to_cart,,PRD-BED-006,67
+Bedding,CUST-007672,EVT-00072207,cart_abandonment,,PRD-BED-006,67
+Sleep Accessories,CUST-008362,EVT-00072297,product_view,,PRD-ACC-002,67
+Sleep Accessories,CUST-008362,EVT-00072298,add_to_cart,,PRD-ACC-002,67
+Sleep Accessories,CUST-008362,EVT-00072299,purchase_intent,,PRD-ACC-002,67
+Mattresses,CUST-008449,EVT-00072307,product_view,,PRD-MAT-006,67
+Mattresses,CUST-008638,EVT-00072328,product_view,,PRD-MAT-002,67
+Sofas,CUST-009488,EVT-00072428,product_view,,PRD-SOF-001,67
+Sofas,CUST-009488,EVT-00072429,add_to_cart,,PRD-SOF-001,67
+Sofas,CUST-009488,EVT-00072430,cart_abandonment,,PRD-SOF-001,67
+Pillows,CUST-009590,EVT-00072438,product_view,,PRD-PIL-003,67
+Mattresses,CUST-000524,EVT-00072555,product_view,,PRD-MAT-003,68
+Mattresses,CUST-000524,EVT-00072556,add_to_cart,,PRD-MAT-003,68
+Mattresses,CUST-000524,EVT-00072557,cart_abandonment,,PRD-MAT-003,68
+Pillows,CUST-001451,EVT-00072674,product_view,,PRD-PIL-004,68
+Mattresses,CUST-001588,EVT-00072687,product_view,,PRD-MAT-001,68
+Mattresses,CUST-001588,EVT-00072688,add_to_cart,,PRD-MAT-001,68
+Mattresses,CUST-001588,EVT-00072689,purchase_intent,,PRD-MAT-001,68
+Beds,CUST-001848,EVT-00072715,product_view,,PRD-BED-001,68
+Beds,CUST-001848,EVT-00072716,add_to_cart,,PRD-BED-001,68
+Beds,CUST-001848,EVT-00072717,cart_abandonment,,PRD-BED-001,68
+Recliners,CUST-001915,EVT-00072723,product_view,,PRD-REC-001,68
+Mattresses,CUST-002291,EVT-00072760,product_view,,PRD-MAT-007,68
+Bedding,CUST-002333,EVT-00072765,product_view,,PRD-BED-007,68
+Pillows,CUST-003007,EVT-00072839,product_view,,PRD-PIL-001,68
+Pillows,CUST-003007,EVT-00072840,add_to_cart,,PRD-PIL-001,68
+Pillows,CUST-003007,EVT-00072841,purchase_intent,,PRD-PIL-001,68
+Sofas,CUST-003200,EVT-00072866,product_view,,PRD-SOF-001,68
+Mattresses,CUST-005121,EVT-00073040,product_view,,PRD-MAT-006,68
+Recliners,CUST-005151,EVT-00073045,product_view,,PRD-REC-002,68
+Beds,CUST-005860,EVT-00073102,product_view,,PRD-BED-001,68
+Beds,CUST-006260,EVT-00073170,product_view,,PRD-BED-004,68
+Recliners,CUST-006295,EVT-00073173,product_view,,PRD-REC-001,68
+Recliners,CUST-006295,EVT-00073174,add_to_cart,,PRD-REC-001,68
+Recliners,CUST-006295,EVT-00073175,cart_abandonment,,PRD-REC-001,68
+Sofas,CUST-006437,EVT-00073187,product_view,,PRD-SOF-004,68
+Mattresses,CUST-007290,EVT-00073279,product_view,,PRD-MAT-001,68
+Mattresses,CUST-007290,EVT-00073280,add_to_cart,,PRD-MAT-001,68
+Mattresses,CUST-007290,EVT-00073281,purchase_intent,,PRD-MAT-001,68
+Pillows,CUST-007290,EVT-00073282,purchase,ORD-00002142,PRD-PIL-001,68
+Bedding,CUST-007672,EVT-00073318,product_view,,PRD-BED-007,68
+Sleep Accessories,CUST-008362,EVT-00073405,product_view,,PRD-ACC-001,68
+Mattresses,CUST-008638,EVT-00073435,product_view,,PRD-MAT-005,68
+Mattresses,CUST-008638,EVT-00073436,add_to_cart,,PRD-MAT-005,68
+Mattresses,CUST-008638,EVT-00073437,cart_abandonment,,PRD-MAT-005,68
+Mattresses,CUST-009204,EVT-00073498,product_view,,PRD-MAT-003,68
+Mattresses,CUST-009749,EVT-00073550,product_view,,PRD-MAT-007,68
+Mattresses,CUST-000524,EVT-00073637,product_view,,PRD-MAT-003,69
+Mattresses,CUST-001708,EVT-00073794,product_view,,PRD-MAT-005,69
+Mattresses,CUST-001708,EVT-00073795,add_to_cart,,PRD-MAT-005,69
+Mattresses,CUST-001708,EVT-00073796,purchase_intent,,PRD-MAT-005,69
+Beds,CUST-001848,EVT-00073804,product_view,,PRD-BED-004,69
+Mattresses,CUST-002291,EVT-00073863,product_view,,PRD-MAT-001,69
+Mattresses,CUST-002291,EVT-00073864,add_to_cart,,PRD-MAT-001,69
+Mattresses,CUST-002291,EVT-00073865,purchase_intent,,PRD-MAT-001,69
+Bedding,CUST-002333,EVT-00073866,product_view,,PRD-BED-006,69
+Bedding,CUST-002333,EVT-00073867,add_to_cart,,PRD-BED-006,69
+Bedding,CUST-002333,EVT-00073868,purchase_intent,,PRD-BED-006,69
+Sleep Accessories,CUST-002864,EVT-00073933,product_view,,PRD-ACC-001,69
+Sleep Accessories,CUST-002864,EVT-00073934,add_to_cart,,PRD-ACC-001,69
+Sleep Accessories,CUST-002864,EVT-00073935,cart_abandonment,,PRD-ACC-001,69
+Pillows,CUST-003007,EVT-00073952,product_view,,PRD-PIL-002,69
+Sofas,CUST-003200,EVT-00073982,product_view,,PRD-SOF-003,69
+Pillows,CUST-003339,EVT-00073992,product_view,,PRD-PIL-002,69
+Bedding,CUST-003960,EVT-00074070,product_view,,PRD-BED-007,69
+Recliners,CUST-004106,EVT-00074086,product_view,,PRD-REC-001,69
+Recliners,CUST-004106,EVT-00074087,add_to_cart,,PRD-REC-001,69
+Recliners,CUST-004106,EVT-00074088,cart_abandonment,,PRD-REC-001,69
+Mattresses,CUST-005121,EVT-00074209,product_view,,PRD-MAT-006,69
+Mattresses,CUST-005121,EVT-00074210,add_to_cart,,PRD-MAT-006,69
+Mattresses,CUST-005121,EVT-00074211,cart_abandonment,,PRD-MAT-006,69
+Sleep Accessories,CUST-005457,EVT-00074264,product_view,,PRD-ACC-001,69
+Beds,CUST-005860,EVT-00074302,product_view,,PRD-BED-002,69
+Bedding,CUST-006213,EVT-00074356,product_view,,PRD-BED-006,69
+Bedding,CUST-006213,EVT-00074357,add_to_cart,,PRD-BED-006,69
+Bedding,CUST-006213,EVT-00074358,purchase_intent,,PRD-BED-006,69
+Sofas,CUST-006437,EVT-00074387,product_view,,PRD-SOF-001,69
+Sofas,CUST-006437,EVT-00074388,add_to_cart,,PRD-SOF-001,69
+Sofas,CUST-006437,EVT-00074389,cart_abandonment,,PRD-SOF-001,69
+Mattresses,CUST-008449,EVT-00074624,product_view,,PRD-MAT-004,69
+Sofas,CUST-009488,EVT-00074747,product_view,,PRD-SOF-003,69
+Pillows,CUST-009590,EVT-00074753,product_view,,PRD-PIL-001,69
+Pillows,CUST-009590,EVT-00074754,add_to_cart,,PRD-PIL-001,69
+Pillows,CUST-009590,EVT-00074755,purchase_intent,,PRD-PIL-001,69
+Mattresses,CUST-009749,EVT-00074783,product_view,,PRD-MAT-001,69
+Sleep Accessories,CUST-009822,EVT-00074792,product_view,,PRD-ACC-003,69
+Mattresses,CUST-009947,EVT-00074801,product_view,,PRD-MAT-004,69
+Mattresses,CUST-009947,EVT-00074802,add_to_cart,,PRD-MAT-004,69
+Mattresses,CUST-009947,EVT-00074803,cart_abandonment,,PRD-MAT-004,69
+Mattresses,CUST-000524,EVT-00074866,product_view,,PRD-MAT-005,70
+Mattresses,CUST-000524,EVT-00074867,add_to_cart,,PRD-MAT-005,70
+Mattresses,CUST-000524,EVT-00074868,purchase_intent,,PRD-MAT-005,70
+Mattresses,CUST-000524,EVT-00074869,purchase,ORD-00002201,PRD-MAT-003,70
+Mattresses,CUST-001588,EVT-00074981,product_view,,PRD-MAT-002,70
+Mattresses,CUST-001588,EVT-00074982,add_to_cart,,PRD-MAT-002,70
+Mattresses,CUST-001588,EVT-00074983,cart_abandonment,,PRD-MAT-002,70
+Mattresses,CUST-002291,EVT-00075056,product_view,,PRD-MAT-001,70
+Bedding,CUST-002333,EVT-00075058,product_view,,PRD-BED-008,70
+Sleep Accessories,CUST-005121,EVT-00075381,product_view,,PRD-ACC-004,70
+Sleep Accessories,CUST-005121,EVT-00075382,add_to_cart,,PRD-ACC-004,70
+Sleep Accessories,CUST-005121,EVT-00075383,cart_abandonment,,PRD-ACC-004,70
+Pillows,CUST-005151,EVT-00075392,product_view,,PRD-PIL-002,70
+Mattresses,CUST-005179,EVT-00075402,product_view,,PRD-MAT-006,70
+Mattresses,CUST-005179,EVT-00075403,add_to_cart,,PRD-MAT-006,70
+Mattresses,CUST-005179,EVT-00075404,cart_abandonment,,PRD-MAT-006,70
+Sleep Accessories,CUST-005457,EVT-00075430,product_view,,PRD-ACC-001,70
+Sleep Accessories,CUST-005457,EVT-00075431,add_to_cart,,PRD-ACC-001,70
+Sleep Accessories,CUST-005457,EVT-00075432,cart_abandonment,,PRD-ACC-001,70
+Beds,CUST-005672,EVT-00075465,product_view,,PRD-BED-004,70
+Beds,CUST-005860,EVT-00075494,product_view,,PRD-BED-003,70
+Beds,CUST-005860,EVT-00075495,add_to_cart,,PRD-BED-003,70
+Beds,CUST-005860,EVT-00075496,cart_abandonment,,PRD-BED-003,70
+Mattresses,CUST-006250,EVT-00075553,product_view,,PRD-MAT-003,70
+Sleep Accessories,CUST-006295,EVT-00075559,product_view,,PRD-ACC-001,70
+Pillows,CUST-006437,EVT-00075584,product_view,,PRD-PIL-002,70
+Mattresses,CUST-006711,EVT-00075615,product_view,,PRD-MAT-007,70
+Mattresses,CUST-006711,EVT-00075616,add_to_cart,,PRD-MAT-007,70
+Mattresses,CUST-006711,EVT-00075617,cart_abandonment,,PRD-MAT-007,70
+Pillows,CUST-007290,EVT-00075716,product_view,,PRD-PIL-004,70
+Sofas,CUST-009175,EVT-00075937,product_view,,PRD-SOF-001,70
+Bedding,CUST-009590,EVT-00075976,product_view,,PRD-BED-005,70
+Pillows,CUST-009822,EVT-00076011,product_view,,PRD-PIL-001,70
+Beds,CUST-001848,EVT-00076218,product_view,,PRD-BED-001,71
+Beds,CUST-001848,EVT-00076219,add_to_cart,,PRD-BED-001,71
+Beds,CUST-001848,EVT-00076220,purchase_intent,,PRD-BED-001,71
+Sleep Accessories,CUST-001915,EVT-00076228,product_view,,PRD-ACC-004,71
+Pillows,CUST-003339,EVT-00076350,product_view,,PRD-PIL-002,71
+Pillows,CUST-003339,EVT-00076351,add_to_cart,,PRD-PIL-002,71
+Pillows,CUST-003339,EVT-00076352,cart_abandonment,,PRD-PIL-002,71
+Sleep Accessories,CUST-003960,EVT-00076422,product_view,,PRD-ACC-003,71
+Mattresses,CUST-005121,EVT-00076523,product_view,,PRD-MAT-003,71
+Pillows,CUST-005151,EVT-00076528,product_view,,PRD-PIL-001,71
+Pillows,CUST-005151,EVT-00076529,add_to_cart,,PRD-PIL-001,71
+Pillows,CUST-005151,EVT-00076530,cart_abandonment,,PRD-PIL-001,71
+Pillows,CUST-005179,EVT-00076535,product_view,,PRD-PIL-004,71
+Pillows,CUST-005179,EVT-00076536,add_to_cart,,PRD-PIL-004,71
+Pillows,CUST-005179,EVT-00076537,purchase_intent,,PRD-PIL-004,71
+Sleep Accessories,CUST-005179,EVT-00076538,purchase,ORD-00002261,PRD-ACC-004,71
+Beds,CUST-005860,EVT-00076600,product_view,,PRD-BED-004,71
+Beds,CUST-006260,EVT-00076634,product_view,,PRD-BED-002,71
+Mattresses,CUST-006711,EVT-00076670,product_view,,PRD-MAT-003,71
+Beds,CUST-007672,EVT-00076739,product_view,,PRD-BED-001,71
+Beds,CUST-007672,EVT-00076740,add_to_cart,,PRD-BED-001,71
+Beds,CUST-007672,EVT-00076741,cart_abandonment,,PRD-BED-001,71
+Mattresses,CUST-008449,EVT-00076802,product_view,,PRD-MAT-001,71
+Mattresses,CUST-008638,EVT-00076823,product_view,,PRD-MAT-006,71
+Bedding,CUST-009590,EVT-00076922,product_view,,PRD-BED-006,71
+Bedding,CUST-009590,EVT-00076923,add_to_cart,,PRD-BED-006,71
+Bedding,CUST-009590,EVT-00076924,cart_abandonment,,PRD-BED-006,71
+Pillows,CUST-009822,EVT-00076953,product_view,,PRD-PIL-001,71
+Recliners,CUST-001286,EVT-00077087,product_view,,PRD-REC-001,72
+Mattresses,CUST-001588,EVT-00077113,product_view,,PRD-MAT-006,72
+Mattresses,CUST-001588,EVT-00077114,add_to_cart,,PRD-MAT-006,72
+Mattresses,CUST-001588,EVT-00077115,cart_abandonment,,PRD-MAT-006,72
+Bedding,CUST-002353,EVT-00077207,product_view,,PRD-BED-005,72
+Recliners,CUST-002864,EVT-00077289,product_view,,PRD-REC-001,72
+Pillows,CUST-003007,EVT-00077300,product_view,,PRD-PIL-001,72
+Bedding,CUST-003200,EVT-00077316,product_view,,PRD-BED-006,72
+Pillows,CUST-003700,EVT-00077359,product_view,,PRD-PIL-001,72
+Pillows,CUST-004106,EVT-00077402,product_view,,PRD-PIL-004,72
+Pillows,CUST-004106,EVT-00077403,add_to_cart,,PRD-PIL-004,72
+Pillows,CUST-004106,EVT-00077404,cart_abandonment,,PRD-PIL-004,72
+Sleep Accessories,CUST-005121,EVT-00077479,product_view,,PRD-ACC-001,72
+Recliners,CUST-005151,EVT-00077489,product_view,,PRD-REC-001,72
+Sleep Accessories,CUST-005457,EVT-00077519,product_view,,PRD-ACC-004,72
+Mattresses,CUST-006260,EVT-00077585,product_view,,PRD-MAT-006,72
+Sofas,CUST-006437,EVT-00077602,product_view,,PRD-SOF-003,72
+Bedding,CUST-007672,EVT-00077702,product_view,,PRD-BED-006,72
+Mattresses,CUST-008449,EVT-00077774,product_view,,PRD-MAT-004,72
+Mattresses,CUST-009204,EVT-00077846,product_view,,PRD-MAT-004,72
+Pillows,CUST-009822,EVT-00077901,product_view,,PRD-PIL-001,72
+Pillows,CUST-009822,EVT-00077902,add_to_cart,,PRD-PIL-001,72
+Pillows,CUST-009822,EVT-00077903,purchase_intent,,PRD-PIL-001,72
+Pillows,CUST-001451,EVT-00078072,product_view,,PRD-PIL-001,73
+Mattresses,CUST-001588,EVT-00078086,product_view,,PRD-MAT-001,73
+Recliners,CUST-002864,EVT-00078209,product_view,,PRD-REC-001,73
+Pillows,CUST-003007,EVT-00078213,product_view,,PRD-PIL-002,73
+Sofas,CUST-003200,EVT-00078229,product_view,,PRD-SOF-001,73
+Pillows,CUST-004226,EVT-00078313,product_view,,PRD-PIL-004,73
+Pillows,CUST-004226,EVT-00078314,add_to_cart,,PRD-PIL-004,73
+Pillows,CUST-004226,EVT-00078315,purchase_intent,,PRD-PIL-004,73
+Pillows,CUST-004226,EVT-00078316,purchase,ORD-00002320,PRD-PIL-001,73
+Mattresses,CUST-005179,EVT-00078413,product_view,,PRD-MAT-006,73
+Mattresses,CUST-005179,EVT-00078414,add_to_cart,,PRD-MAT-006,73
+Mattresses,CUST-005179,EVT-00078415,cart_abandonment,,PRD-MAT-006,73
+Sofas,CUST-005457,EVT-00078445,product_view,,PRD-SOF-003,73
+Sofas,CUST-005457,EVT-00078446,add_to_cart,,PRD-SOF-003,73
+Sofas,CUST-005457,EVT-00078447,purchase_intent,,PRD-SOF-003,73
+Beds,CUST-005860,EVT-00078475,product_view,,PRD-BED-001,73
+Recliners,CUST-006260,EVT-00078505,product_view,,PRD-REC-001,73
+Recliners,CUST-006260,EVT-00078506,add_to_cart,,PRD-REC-001,73
+Recliners,CUST-006260,EVT-00078507,cart_abandonment,,PRD-REC-001,73
+Pillows,CUST-006437,EVT-00078522,product_view,,PRD-PIL-001,73
+Mattresses,CUST-006711,EVT-00078565,product_view,,PRD-MAT-007,73
+Mattresses,CUST-006711,EVT-00078566,add_to_cart,,PRD-MAT-007,73
+Mattresses,CUST-006711,EVT-00078567,cart_abandonment,,PRD-MAT-007,73
+Mattresses,CUST-008449,EVT-00078765,product_view,,PRD-MAT-001,73
+Mattresses,CUST-008638,EVT-00078780,product_view,,PRD-MAT-001,73
+Sleep Accessories,CUST-009101,EVT-00078832,product_view,,PRD-ACC-002,73
+Mattresses,CUST-009204,EVT-00078840,product_view,,PRD-MAT-005,73
+Pillows,CUST-009590,EVT-00078872,product_view,,PRD-PIL-003,73
+Pillows,CUST-009836,EVT-00078906,product_view,,PRD-PIL-001,73
+Recliners,CUST-001286,EVT-00079061,product_view,,PRD-REC-002,74
+Mattresses,CUST-002291,EVT-00079191,product_view,,PRD-MAT-001,74
+Bedding,CUST-002333,EVT-00079193,product_view,,PRD-BED-006,74
+Bedding,CUST-002333,EVT-00079194,add_to_cart,,PRD-BED-006,74
+Bedding,CUST-002333,EVT-00079195,purchase_intent,,PRD-BED-006,74
+Pillows,CUST-003339,EVT-00079300,product_view,,PRD-PIL-001,74
+Pillows,CUST-003339,EVT-00079301,add_to_cart,,PRD-PIL-001,74
+Pillows,CUST-003339,EVT-00079302,cart_abandonment,,PRD-PIL-001,74
+Beds,CUST-003960,EVT-00079363,product_view,,PRD-BED-002,74
+Beds,CUST-003960,EVT-00079364,add_to_cart,,PRD-BED-002,74
+Beds,CUST-003960,EVT-00079365,cart_abandonment,,PRD-BED-002,74
+Recliners,CUST-004106,EVT-00079385,product_view,,PRD-REC-001,74
+Recliners,CUST-004106,EVT-00079386,add_to_cart,,PRD-REC-001,74
+Recliners,CUST-004106,EVT-00079387,purchase_intent,,PRD-REC-001,74
+Pillows,CUST-004226,EVT-00079401,product_view,,PRD-PIL-001,74
+Mattresses,CUST-005121,EVT-00079507,product_view,,PRD-MAT-007,74
+Pillows,CUST-005151,EVT-00079509,product_view,,PRD-PIL-001,74
+Beds,CUST-005860,EVT-00079567,product_view,,PRD-BED-002,74
+Beds,CUST-005860,EVT-00079568,add_to_cart,,PRD-BED-002,74
+Beds,CUST-005860,EVT-00079569,cart_abandonment,,PRD-BED-002,74
+Mattresses,CUST-006711,EVT-00079651,product_view,,PRD-MAT-004,74
+Sleep Accessories,CUST-008362,EVT-00079807,product_view,,PRD-ACC-001,74
+Mattresses,CUST-008449,EVT-00079809,product_view,,PRD-MAT-001,74
+Mattresses,CUST-008449,EVT-00079810,add_to_cart,,PRD-MAT-001,74
+Mattresses,CUST-008449,EVT-00079811,cart_abandonment,,PRD-MAT-001,74
+Recliners,CUST-009488,EVT-00079881,product_view,,PRD-REC-001,74
+Recliners,CUST-009488,EVT-00079882,add_to_cart,,PRD-REC-001,74
+Recliners,CUST-009488,EVT-00079883,purchase_intent,,PRD-REC-001,74
+Sofas,CUST-009488,EVT-00079884,purchase,ORD-00002380,PRD-SOF-001,74
+Bedding,CUST-009947,EVT-00079925,product_view,,PRD-BED-008,74
+Bedding,CUST-009947,EVT-00079926,add_to_cart,,PRD-BED-008,74
+Bedding,CUST-009947,EVT-00079927,cart_abandonment,,PRD-BED-008,74
+Mattresses,CUST-001588,EVT-00080132,product_view,,PRD-MAT-001,75
+Recliners,CUST-001848,EVT-00080158,product_view,,PRD-REC-002,75
+Sleep Accessories,CUST-001915,EVT-00080168,product_view,,PRD-ACC-001,75
+Recliners,CUST-002864,EVT-00080267,product_view,,PRD-REC-001,75
+Bedding,CUST-003200,EVT-00080294,product_view,,PRD-BED-005,75
+Bedding,CUST-003200,EVT-00080295,add_to_cart,,PRD-BED-005,75
+Bedding,CUST-003200,EVT-00080296,purchase_intent,,PRD-BED-005,75
+Mattresses,CUST-005121,EVT-00080497,product_view,,PRD-MAT-006,75
+Recliners,CUST-005151,EVT-00080500,product_view,,PRD-REC-001,75
+Recliners,CUST-005151,EVT-00080501,add_to_cart,,PRD-REC-001,75
+Recliners,CUST-005151,EVT-00080502,cart_abandonment,,PRD-REC-001,75
+Sofas,CUST-005457,EVT-00080522,product_view,,PRD-SOF-003,75
+Mattresses,CUST-006260,EVT-00080600,product_view,,PRD-MAT-002,75
+Mattresses,CUST-006260,EVT-00080601,add_to_cart,,PRD-MAT-002,75
+Mattresses,CUST-006260,EVT-00080602,purchase_intent,,PRD-MAT-002,75
+Recliners,CUST-006295,EVT-00080611,product_view,,PRD-REC-001,75
+Pillows,CUST-007290,EVT-00080697,product_view,,PRD-PIL-002,75
+Sleep Accessories,CUST-008362,EVT-00080844,product_view,,PRD-ACC-003,75
+Sleep Accessories,CUST-008362,EVT-00080845,add_to_cart,,PRD-ACC-003,75
+Sleep Accessories,CUST-008362,EVT-00080846,cart_abandonment,,PRD-ACC-003,75
+Mattresses,CUST-008638,EVT-00080878,product_view,,PRD-MAT-003,75
+Mattresses,CUST-008638,EVT-00080879,add_to_cart,,PRD-MAT-003,75
+Mattresses,CUST-008638,EVT-00080880,cart_abandonment,,PRD-MAT-003,75
+Sleep Accessories,CUST-009101,EVT-00080925,product_view,,PRD-ACC-001,75
+Sofas,CUST-009749,EVT-00080981,product_view,,PRD-SOF-004,75
+Sofas,CUST-009749,EVT-00080982,add_to_cart,,PRD-SOF-004,75
+Sofas,CUST-009749,EVT-00080983,cart_abandonment,,PRD-SOF-004,75
+Bedding,CUST-009947,EVT-00081013,product_view,,PRD-BED-007,75
+Bedding,CUST-009947,EVT-00081014,add_to_cart,,PRD-BED-007,75
+Bedding,CUST-009947,EVT-00081015,cart_abandonment,,PRD-BED-007,75
+Beds,CUST-001451,EVT-00081182,product_view,,PRD-BED-001,76
+Beds,CUST-001451,EVT-00081183,add_to_cart,,PRD-BED-001,76
+Beds,CUST-001451,EVT-00081184,purchase_intent,,PRD-BED-001,76
+Beds,CUST-001848,EVT-00081229,product_view,,PRD-BED-001,76
+Beds,CUST-001848,EVT-00081230,add_to_cart,,PRD-BED-001,76
+Beds,CUST-001848,EVT-00081231,cart_abandonment,,PRD-BED-001,76
+Sleep Accessories,CUST-001915,EVT-00081236,product_view,,PRD-ACC-003,76
+Bedding,CUST-002333,EVT-00081279,product_view,,PRD-BED-006,76
+Bedding,CUST-002333,EVT-00081280,add_to_cart,,PRD-BED-006,76
+Bedding,CUST-002333,EVT-00081281,cart_abandonment,,PRD-BED-006,76
+Sleep Accessories,CUST-003200,EVT-00081384,product_view,,PRD-ACC-001,76
+Sleep Accessories,CUST-003200,EVT-00081385,add_to_cart,,PRD-ACC-001,76
+Sleep Accessories,CUST-003200,EVT-00081386,cart_abandonment,,PRD-ACC-001,76
+Pillows,CUST-003339,EVT-00081400,product_view,,PRD-PIL-003,76
+Pillows,CUST-003339,EVT-00081401,add_to_cart,,PRD-PIL-003,76
+Pillows,CUST-003339,EVT-00081402,cart_abandonment,,PRD-PIL-003,76
+Sleep Accessories,CUST-003960,EVT-00081485,product_view,,PRD-ACC-001,76
+Mattresses,CUST-005121,EVT-00081605,product_view,,PRD-MAT-001,76
+Mattresses,CUST-005121,EVT-00081606,add_to_cart,,PRD-MAT-001,76
+Mattresses,CUST-005121,EVT-00081607,purchase_intent,,PRD-MAT-001,76
+Mattresses,CUST-005121,EVT-00081608,purchase,ORD-00002439,PRD-MAT-002,76
+Pillows,CUST-005151,EVT-00081609,product_view,,PRD-PIL-001,76
+Pillows,CUST-005151,EVT-00081610,add_to_cart,,PRD-PIL-001,76
+Pillows,CUST-005151,EVT-00081611,cart_abandonment,,PRD-PIL-001,76
+Beds,CUST-005672,EVT-00081662,product_view,,PRD-BED-001,76
+Beds,CUST-005860,EVT-00081682,product_view,,PRD-BED-001,76
+Mattresses,CUST-006711,EVT-00081762,product_view,,PRD-MAT-006,76
+Sleep Accessories,CUST-008362,EVT-00081958,product_view,,PRD-ACC-001,76
+Mattresses,CUST-008449,EVT-00081964,product_view,,PRD-MAT-003,76
+Mattresses,CUST-008638,EVT-00081979,product_view,,PRD-MAT-001,76
+Pillows,CUST-009175,EVT-00082044,product_view,,PRD-PIL-001,76
+Pillows,CUST-009175,EVT-00082045,add_to_cart,,PRD-PIL-001,76
+Pillows,CUST-009175,EVT-00082046,cart_abandonment,,PRD-PIL-001,76
+Sleep Accessories,CUST-009204,EVT-00082047,product_view,,PRD-ACC-002,76
+Sofas,CUST-009749,EVT-00082113,product_view,,PRD-SOF-004,76
+Mattresses,CUST-000524,EVT-00082195,product_view,,PRD-MAT-003,77
+Mattresses,CUST-001588,EVT-00082336,product_view,,PRD-MAT-004,77
+Mattresses,CUST-001588,EVT-00082337,add_to_cart,,PRD-MAT-004,77
+Mattresses,CUST-001588,EVT-00082338,purchase_intent,,PRD-MAT-004,77
+Mattresses,CUST-001708,EVT-00082346,product_view,,PRD-MAT-005,77
+Beds,CUST-001848,EVT-00082369,product_view,,PRD-BED-001,77
+Beds,CUST-001848,EVT-00082370,add_to_cart,,PRD-BED-001,77
+Beds,CUST-001848,EVT-00082371,cart_abandonment,,PRD-BED-001,77
+Mattresses,CUST-002291,EVT-00082418,product_view,,PRD-MAT-001,77
+Pillows,CUST-003007,EVT-00082478,product_view,,PRD-PIL-001,77
+Pillows,CUST-003007,EVT-00082479,add_to_cart,,PRD-PIL-001,77
+Pillows,CUST-003007,EVT-00082480,cart_abandonment,,PRD-PIL-001,77
+Recliners,CUST-004106,EVT-00082604,product_view,,PRD-REC-001,77
+Recliners,CUST-005151,EVT-00082716,product_view,,PRD-REC-001,77
+Beds,CUST-006250,EVT-00082842,product_view,,PRD-BED-001,77
+Beds,CUST-006250,EVT-00082843,add_to_cart,,PRD-BED-001,77
+Beds,CUST-006250,EVT-00082844,cart_abandonment,,PRD-BED-001,77
+Beds,CUST-006260,EVT-00082845,product_view,,PRD-BED-001,77
+Bedding,CUST-008362,EVT-00083094,product_view,,PRD-BED-006,77
+Bedding,CUST-008362,EVT-00083095,add_to_cart,,PRD-BED-006,77
+Bedding,CUST-008362,EVT-00083096,purchase_intent,,PRD-BED-006,77
+Mattresses,CUST-008449,EVT-00083111,product_view,,PRD-MAT-003,77
+Pillows,CUST-009175,EVT-00083193,product_view,,PRD-PIL-003,77
+Sleep Accessories,CUST-009204,EVT-00083196,product_view,,PRD-ACC-003,77
+Sleep Accessories,CUST-009204,EVT-00083197,add_to_cart,,PRD-ACC-003,77
+Sleep Accessories,CUST-009204,EVT-00083198,purchase_intent,,PRD-ACC-003,77
+Pillows,CUST-009836,EVT-00083269,product_view,,PRD-PIL-002,77
+Pillows,CUST-009836,EVT-00083270,add_to_cart,,PRD-PIL-002,77
+Pillows,CUST-009836,EVT-00083271,cart_abandonment,,PRD-PIL-002,77
+Bedding,CUST-009947,EVT-00083285,product_view,,PRD-BED-007,77
+Recliners,CUST-001286,EVT-00083431,product_view,,PRD-REC-001,78
+Recliners,CUST-001286,EVT-00083432,add_to_cart,,PRD-REC-001,78
+Recliners,CUST-001286,EVT-00083433,purchase_intent,,PRD-REC-001,78
+Sleep Accessories,CUST-001915,EVT-00083499,product_view,,PRD-ACC-001,78
+Mattresses,CUST-002291,EVT-00083532,product_view,,PRD-MAT-001,78
+Bedding,CUST-002333,EVT-00083533,product_view,,PRD-BED-007,78
+Bedding,CUST-002333,EVT-00083534,add_to_cart,,PRD-BED-007,78
+Bedding,CUST-002333,EVT-00083535,purchase_intent,,PRD-BED-007,78
+Mattresses,CUST-002333,EVT-00083536,purchase,ORD-00002499,PRD-MAT-001,78
+Beds,CUST-002864,EVT-00083595,product_view,,PRD-BED-001,78
+Pillows,CUST-003007,EVT-00083608,product_view,,PRD-PIL-004,78
+Sleep Accessories,CUST-003200,EVT-00083648,product_view,,PRD-ACC-001,78
+Sleep Accessories,CUST-003200,EVT-00083649,add_to_cart,,PRD-ACC-001,78
+Sleep Accessories,CUST-003200,EVT-00083650,cart_abandonment,,PRD-ACC-001,78
+Pillows,CUST-003700,EVT-00083695,product_view,,PRD-PIL-002,78
+Bedding,CUST-003960,EVT-00083717,product_view,,PRD-BED-006,78
+Mattresses,CUST-005121,EVT-00083829,product_view,,PRD-MAT-005,78
+Sleep Accessories,CUST-005179,EVT-00083840,product_view,,PRD-ACC-004,78
+Sleep Accessories,CUST-005179,EVT-00083841,add_to_cart,,PRD-ACC-004,78
+Sleep Accessories,CUST-005179,EVT-00083842,cart_abandonment,,PRD-ACC-004,78
+Sleep Accessories,CUST-005672,EVT-00083885,product_view,,PRD-ACC-002,78
+Beds,CUST-006213,EVT-00083942,product_view,,PRD-BED-001,78
+Beds,CUST-006213,EVT-00083943,add_to_cart,,PRD-BED-001,78
+Beds,CUST-006213,EVT-00083944,purchase_intent,,PRD-BED-001,78
+Beds,CUST-006250,EVT-00083948,product_view,,PRD-BED-001,78
+Beds,CUST-006250,EVT-00083949,add_to_cart,,PRD-BED-001,78
+Beds,CUST-006250,EVT-00083950,cart_abandonment,,PRD-BED-001,78
+Sofas,CUST-006437,EVT-00083975,product_view,,PRD-SOF-003,78
+Mattresses,CUST-008449,EVT-00084181,product_view,,PRD-MAT-007,78
+Mattresses,CUST-008449,EVT-00084182,add_to_cart,,PRD-MAT-007,78
+Mattresses,CUST-008449,EVT-00084183,purchase_intent,,PRD-MAT-007,78
+Sofas,CUST-009175,EVT-00084247,product_view,,PRD-SOF-004,78
+Sofas,CUST-009175,EVT-00084248,add_to_cart,,PRD-SOF-004,78
+Sofas,CUST-009175,EVT-00084249,cart_abandonment,,PRD-SOF-004,78
+Mattresses,CUST-009204,EVT-00084254,product_view,,PRD-MAT-006,78
+Bedding,CUST-009590,EVT-00084284,product_view,,PRD-BED-006,78
+Bedding,CUST-009590,EVT-00084285,add_to_cart,,PRD-BED-006,78
+Bedding,CUST-009590,EVT-00084286,cart_abandonment,,PRD-BED-006,78
+Bedding,CUST-009822,EVT-00084309,product_view,,PRD-BED-006,78
+Sofas,CUST-000014,EVT-00084327,product_view,,PRD-SOF-002,79
+Recliners,CUST-001286,EVT-00084454,product_view,,PRD-REC-001,79
+Mattresses,CUST-001588,EVT-00084468,product_view,,PRD-MAT-006,79
+Mattresses,CUST-001708,EVT-00084480,product_view,,PRD-MAT-004,79
+Recliners,CUST-001915,EVT-00084491,product_view,,PRD-REC-001,79
+Recliners,CUST-001915,EVT-00084492,add_to_cart,,PRD-REC-001,79
+Recliners,CUST-001915,EVT-00084493,purchase_intent,,PRD-REC-001,79
+Mattresses,CUST-002291,EVT-00084534,product_view,,PRD-MAT-002,79
+Mattresses,CUST-002291,EVT-00084535,add_to_cart,,PRD-MAT-002,79
+Mattresses,CUST-002291,EVT-00084536,purchase_intent,,PRD-MAT-002,79
+Pillows,CUST-004106,EVT-00084723,product_view,,PRD-PIL-001,79
+Recliners,CUST-005151,EVT-00084836,product_view,,PRD-REC-001,79
+Recliners,CUST-005151,EVT-00084837,add_to_cart,,PRD-REC-001,79
+Recliners,CUST-005151,EVT-00084838,purchase_intent,,PRD-REC-001,79
+Sleep Accessories,CUST-005457,EVT-00084878,product_view,,PRD-ACC-001,79
+Beds,CUST-006250,EVT-00084969,product_view,,PRD-BED-002,79
+Beds,CUST-006250,EVT-00084970,add_to_cart,,PRD-BED-002,79
+Beds,CUST-006250,EVT-00084971,purchase_intent,,PRD-BED-002,79
+Sleep Accessories,CUST-006295,EVT-00084978,product_view,,PRD-ACC-001,79
+Sleep Accessories,CUST-006295,EVT-00084979,add_to_cart,,PRD-ACC-001,79
+Sleep Accessories,CUST-006295,EVT-00084980,purchase_intent,,PRD-ACC-001,79
+Sofas,CUST-006437,EVT-00084989,product_view,,PRD-SOF-003,79
+Sofas,CUST-006437,EVT-00084990,add_to_cart,,PRD-SOF-003,79
+Sofas,CUST-006437,EVT-00084991,cart_abandonment,,PRD-SOF-003,79
+Mattresses,CUST-008449,EVT-00085177,product_view,,PRD-MAT-003,79
+Pillows,CUST-009175,EVT-00085263,product_view,,PRD-PIL-002,79
+Sleep Accessories,CUST-000050,EVT-00085330,product_view,,PRD-ACC-002,80
+Mattresses,CUST-001588,EVT-00085497,product_view,,PRD-MAT-003,80
+Mattresses,CUST-001588,EVT-00085498,add_to_cart,,PRD-MAT-003,80
+Mattresses,CUST-001588,EVT-00085499,purchase_intent,,PRD-MAT-003,80
+Mattresses,CUST-001588,EVT-00085500,purchase,ORD-00002558,PRD-MAT-003,80
+Sleep Accessories,CUST-001915,EVT-00085521,product_view,,PRD-ACC-002,80
+Pillows,CUST-003007,EVT-00085620,product_view,,PRD-PIL-002,80
+Beds,CUST-003700,EVT-00085703,product_view,,PRD-BED-001,80
+Beds,CUST-003700,EVT-00085704,add_to_cart,,PRD-BED-001,80
+Beds,CUST-003700,EVT-00085705,purchase_intent,,PRD-BED-001,80
+Bedding,CUST-003960,EVT-00085730,product_view,,PRD-BED-005,80
+Recliners,CUST-004106,EVT-00085737,product_view,,PRD-REC-001,80
+Pillows,CUST-006213,EVT-00085944,product_view,,PRD-PIL-001,80
+Sleep Accessories,CUST-006295,EVT-00085948,product_view,,PRD-ACC-001,80
+Mattresses,CUST-006711,EVT-00085984,product_view,,PRD-MAT-001,80
+Mattresses,CUST-008638,EVT-00086182,product_view,,PRD-MAT-005,80
+Sofas,CUST-009175,EVT-00086240,product_view,,PRD-SOF-001,80
+Sofas,CUST-009175,EVT-00086241,add_to_cart,,PRD-SOF-001,80
+Sofas,CUST-009175,EVT-00086242,cart_abandonment,,PRD-SOF-001,80
+Pillows,CUST-009590,EVT-00086281,product_view,,PRD-PIL-002,80
+Pillows,CUST-009590,EVT-00086282,add_to_cart,,PRD-PIL-002,80
+Pillows,CUST-009590,EVT-00086283,cart_abandonment,,PRD-PIL-002,80
+Mattresses,CUST-000524,EVT-00086381,product_view,,PRD-MAT-003,81
+Recliners,CUST-001286,EVT-00086447,product_view,,PRD-REC-001,81
+Recliners,CUST-001286,EVT-00086448,add_to_cart,,PRD-REC-001,81
+Recliners,CUST-001286,EVT-00086449,cart_abandonment,,PRD-REC-001,81
+Sleep Accessories,CUST-001915,EVT-00086517,product_view,,PRD-ACC-001,81
+Mattresses,CUST-002291,EVT-00086546,product_view,,PRD-MAT-004,81
+Bedding,CUST-002333,EVT-00086547,product_view,,PRD-BED-006,81
+Sleep Accessories,CUST-002864,EVT-00086604,product_view,,PRD-ACC-001,81
+Pillows,CUST-003007,EVT-00086615,product_view,,PRD-PIL-003,81
+Pillows,CUST-003007,EVT-00086616,add_to_cart,,PRD-PIL-003,81
+Pillows,CUST-003007,EVT-00086617,purchase_intent,,PRD-PIL-003,81
+Sofas,CUST-003200,EVT-00086646,product_view,,PRD-SOF-001,81
+Pillows,CUST-003339,EVT-00086659,product_view,,PRD-PIL-001,81
+Pillows,CUST-004106,EVT-00086731,product_view,,PRD-PIL-002,81
+Pillows,CUST-004106,EVT-00086732,add_to_cart,,PRD-PIL-002,81
+Pillows,CUST-004106,EVT-00086733,cart_abandonment,,PRD-PIL-002,81
+Recliners,CUST-005151,EVT-00086798,product_view,,PRD-REC-001,81
+Beds,CUST-005860,EVT-00086865,product_view,,PRD-BED-001,81
+Beds,CUST-005860,EVT-00086866,add_to_cart,,PRD-BED-001,81
+Beds,CUST-005860,EVT-00086867,purchase_intent,,PRD-BED-001,81
+Sleep Accessories,CUST-006295,EVT-00086902,product_view,,PRD-ACC-003,81
+Sofas,CUST-006437,EVT-00086910,product_view,,PRD-SOF-004,81
+Mattresses,CUST-006711,EVT-00086945,product_view,,PRD-MAT-001,81
+Mattresses,CUST-006711,EVT-00086946,add_to_cart,,PRD-MAT-001,81
+Mattresses,CUST-006711,EVT-00086947,purchase_intent,,PRD-MAT-001,81
+Sleep Accessories,CUST-008362,EVT-00087099,product_view,,PRD-ACC-001,81
+Sleep Accessories,CUST-008362,EVT-00087100,add_to_cart,,PRD-ACC-001,81
+Sleep Accessories,CUST-008362,EVT-00087101,purchase_intent,,PRD-ACC-001,81
+Beds,CUST-009488,EVT-00087195,product_view,,PRD-BED-002,81
+Beds,CUST-009488,EVT-00087196,add_to_cart,,PRD-BED-002,81
+Beds,CUST-009488,EVT-00087197,cart_abandonment,,PRD-BED-002,81
+Pillows,CUST-009836,EVT-00087220,product_view,,PRD-PIL-001,81
+Pillows,CUST-009836,EVT-00087221,add_to_cart,,PRD-PIL-001,81
+Pillows,CUST-009836,EVT-00087222,purchase_intent,,PRD-PIL-001,81
+Pillows,CUST-009836,EVT-00087223,purchase,ORD-00002617,PRD-PIL-002,81
+Sofas,CUST-000014,EVT-00087232,product_view,,PRD-SOF-002,82
+Sofas,CUST-000014,EVT-00087233,add_to_cart,,PRD-SOF-002,82
+Sofas,CUST-000014,EVT-00087234,purchase_intent,,PRD-SOF-002,82
+Sleep Accessories,CUST-000108,EVT-00087239,product_view,,PRD-ACC-001,82
+Sleep Accessories,CUST-000108,EVT-00087240,add_to_cart,,PRD-ACC-001,82
+Sleep Accessories,CUST-000108,EVT-00087241,purchase_intent,,PRD-ACC-001,82
+Mattresses,CUST-000524,EVT-00087297,product_view,,PRD-MAT-001,82
+Recliners,CUST-001286,EVT-00087371,product_view,,PRD-REC-001,82
+Recliners,CUST-001286,EVT-00087372,add_to_cart,,PRD-REC-001,82
+Recliners,CUST-001286,EVT-00087373,purchase_intent,,PRD-REC-001,82
+Mattresses,CUST-001588,EVT-00087409,product_view,,PRD-MAT-002,82
+Bedding,CUST-003200,EVT-00087552,product_view,,PRD-BED-006,82
+Pillows,CUST-003339,EVT-00087565,product_view,,PRD-PIL-002,82
+Pillows,CUST-003339,EVT-00087566,add_to_cart,,PRD-PIL-002,82
+Pillows,CUST-003339,EVT-00087567,purchase_intent,,PRD-PIL-002,82
+Beds,CUST-003700,EVT-00087595,product_view,,PRD-BED-001,82
+Beds,CUST-003700,EVT-00087596,add_to_cart,,PRD-BED-001,82
+Beds,CUST-003700,EVT-00087597,cart_abandonment,,PRD-BED-001,82
+Recliners,CUST-004106,EVT-00087637,product_view,,PRD-REC-001,82
+Recliners,CUST-004106,EVT-00087638,add_to_cart,,PRD-REC-001,82
+Recliners,CUST-004106,EVT-00087639,cart_abandonment,,PRD-REC-001,82
+Sofas,CUST-005457,EVT-00087768,product_view,,PRD-SOF-001,82
+Sofas,CUST-005457,EVT-00087769,add_to_cart,,PRD-SOF-001,82
+Sofas,CUST-005457,EVT-00087770,purchase_intent,,PRD-SOF-001,82
+Pillows,CUST-006213,EVT-00087861,product_view,,PRD-PIL-001,82
+Pillows,CUST-006213,EVT-00087862,add_to_cart,,PRD-PIL-001,82
+Pillows,CUST-006213,EVT-00087863,cart_abandonment,,PRD-PIL-001,82
+Recliners,CUST-006260,EVT-00087867,product_view,,PRD-REC-001,82
+Recliners,CUST-006260,EVT-00087868,add_to_cart,,PRD-REC-001,82
+Recliners,CUST-006260,EVT-00087869,cart_abandonment,,PRD-REC-001,82
+Pillows,CUST-006437,EVT-00087886,product_view,,PRD-PIL-002,82
+Mattresses,CUST-007290,EVT-00087944,product_view,,PRD-MAT-002,82
+Recliners,CUST-007672,EVT-00087990,product_view,,PRD-REC-002,82
+Sleep Accessories,CUST-008362,EVT-00088056,product_view,,PRD-ACC-002,82
+Sleep Accessories,CUST-008362,EVT-00088057,add_to_cart,,PRD-ACC-002,82
+Sleep Accessories,CUST-008362,EVT-00088058,cart_abandonment,,PRD-ACC-002,82
+Mattresses,CUST-008638,EVT-00088087,product_view,,PRD-MAT-006,82
+Mattresses,CUST-008638,EVT-00088088,add_to_cart,,PRD-MAT-006,82
+Mattresses,CUST-008638,EVT-00088089,cart_abandonment,,PRD-MAT-006,82
+Pillows,CUST-009175,EVT-00088154,product_view,,PRD-PIL-001,82
+Bedding,CUST-009590,EVT-00088187,product_view,,PRD-BED-007,82
+Sleep Accessories,CUST-009822,EVT-00088212,product_view,,PRD-ACC-001,82
+Pillows,CUST-009836,EVT-00088215,product_view,,PRD-PIL-004,82
+Pillows,CUST-009836,EVT-00088216,add_to_cart,,PRD-PIL-004,82
+Pillows,CUST-009836,EVT-00088217,cart_abandonment,,PRD-PIL-004,82
+Sleep Accessories,CUST-000108,EVT-00088238,product_view,,PRD-ACC-003,83
+Sleep Accessories,CUST-000108,EVT-00088239,add_to_cart,,PRD-ACC-003,83
+Sleep Accessories,CUST-000108,EVT-00088240,cart_abandonment,,PRD-ACC-003,83
+Mattresses,CUST-000524,EVT-00088291,product_view,,PRD-MAT-002,83
+Recliners,CUST-001286,EVT-00088408,product_view,,PRD-REC-001,83
+Mattresses,CUST-002291,EVT-00088498,product_view,,PRD-MAT-001,83
+Mattresses,CUST-002291,EVT-00088499,add_to_cart,,PRD-MAT-001,83
+Mattresses,CUST-002291,EVT-00088500,purchase_intent,,PRD-MAT-001,83
+Mattresses,CUST-002333,EVT-00088503,product_view,,PRD-MAT-003,83
+Mattresses,CUST-002333,EVT-00088504,add_to_cart,,PRD-MAT-003,83
+Mattresses,CUST-002333,EVT-00088505,cart_abandonment,,PRD-MAT-003,83
+Bedding,CUST-003200,EVT-00088593,product_view,,PRD-BED-007,83
+Bedding,CUST-003200,EVT-00088594,add_to_cart,,PRD-BED-007,83
+Bedding,CUST-003200,EVT-00088595,cart_abandonment,,PRD-BED-007,83
+Pillows,CUST-003339,EVT-00088604,product_view,,PRD-PIL-002,83
+Recliners,CUST-004106,EVT-00088714,product_view,,PRD-REC-001,83
+Beds,CUST-005860,EVT-00088911,product_view,,PRD-BED-003,83
+Pillows,CUST-006213,EVT-00088947,product_view,,PRD-PIL-001,83
+Pillows,CUST-006213,EVT-00088948,add_to_cart,,PRD-PIL-001,83
+Pillows,CUST-006213,EVT-00088949,purchase_intent,,PRD-PIL-001,83
+Mattresses,CUST-008449,EVT-00089194,product_view,,PRD-MAT-001,83
+Sofas,CUST-009175,EVT-00089277,product_view,,PRD-SOF-001,83
+Sofas,CUST-009175,EVT-00089278,add_to_cart,,PRD-SOF-001,83
+Sofas,CUST-009175,EVT-00089279,purchase_intent,,PRD-SOF-001,83
+Pillows,CUST-009175,EVT-00089280,purchase,ORD-00002677,PRD-PIL-001,83
+Sleep Accessories,CUST-009204,EVT-00089281,product_view,,PRD-ACC-004,83
+Bedding,CUST-009590,EVT-00089308,product_view,,PRD-BED-008,83
+Sofas,CUST-009749,EVT-00089335,product_view,,PRD-SOF-001,83
+Sleep Accessories,CUST-009822,EVT-00089349,product_view,,PRD-ACC-003,83
+Pillows,CUST-009836,EVT-00089354,product_view,,PRD-PIL-001,83
+Sleep Accessories,CUST-000108,EVT-00089402,product_view,,PRD-ACC-001,84
+Mattresses,CUST-000524,EVT-00089458,product_view,,PRD-MAT-003,84
+Recliners,CUST-001286,EVT-00089537,product_view,,PRD-REC-001,84
+Recliners,CUST-001286,EVT-00089538,add_to_cart,,PRD-REC-001,84
+Recliners,CUST-001286,EVT-00089539,purchase_intent,,PRD-REC-001,84
+Recliners,CUST-001848,EVT-00089603,product_view,,PRD-REC-001,84
+Pillows,CUST-003339,EVT-00089774,product_view,,PRD-PIL-001,84
+Beds,CUST-003700,EVT-00089844,product_view,,PRD-BED-002,84
+Beds,CUST-003700,EVT-00089845,add_to_cart,,PRD-BED-002,84
+Beds,CUST-003700,EVT-00089846,cart_abandonment,,PRD-BED-002,84
+Recliners,CUST-004106,EVT-00089903,product_view,,PRD-REC-002,84
+Sleep Accessories,CUST-005121,EVT-00090014,product_view,,PRD-ACC-003,84
+Recliners,CUST-005151,EVT-00090018,product_view,,PRD-REC-002,84
+Recliners,CUST-005151,EVT-00090019,add_to_cart,,PRD-REC-002,84
+Recliners,CUST-005151,EVT-00090020,cart_abandonment,,PRD-REC-002,84
+Beds,CUST-005860,EVT-00090072,product_view,,PRD-BED-001,84
+Beds,CUST-007672,EVT-00090287,product_view,,PRD-BED-001,84
+Beds,CUST-007672,EVT-00090288,add_to_cart,,PRD-BED-001,84
+Beds,CUST-007672,EVT-00090289,cart_abandonment,,PRD-BED-001,84
+Sleep Accessories,CUST-009101,EVT-00090441,product_view,,PRD-ACC-001,84
+Sofas,CUST-009175,EVT-00090454,product_view,,PRD-SOF-003,84
+Sofas,CUST-009175,EVT-00090455,add_to_cart,,PRD-SOF-003,84
+Sofas,CUST-009175,EVT-00090456,purchase_intent,,PRD-SOF-003,84
+Mattresses,CUST-009204,EVT-00090459,product_view,,PRD-MAT-001,84
+Mattresses,CUST-009749,EVT-00090507,product_view,,PRD-MAT-006,84
+Mattresses,CUST-009749,EVT-00090508,add_to_cart,,PRD-MAT-006,84
+Mattresses,CUST-009749,EVT-00090509,purchase_intent,,PRD-MAT-006,84
+Sleep Accessories,CUST-009822,EVT-00090515,product_view,,PRD-ACC-004,84
+Sleep Accessories,CUST-009822,EVT-00090516,add_to_cart,,PRD-ACC-004,84
+Sleep Accessories,CUST-009822,EVT-00090517,purchase_intent,,PRD-ACC-004,84
+Sleep Accessories,CUST-000108,EVT-00090562,product_view,,PRD-ACC-004,85
+Sleep Accessories,CUST-001915,EVT-00090760,product_view,,PRD-ACC-001,85
+Beds,CUST-003700,EVT-00090874,product_view,,PRD-BED-001,85
+Beds,CUST-003700,EVT-00090875,add_to_cart,,PRD-BED-001,85
+Beds,CUST-003700,EVT-00090876,cart_abandonment,,PRD-BED-001,85
+Recliners,CUST-004106,EVT-00090905,product_view,,PRD-REC-001,85
+Recliners,CUST-004106,EVT-00090906,add_to_cart,,PRD-REC-001,85
+Recliners,CUST-004106,EVT-00090907,cart_abandonment,,PRD-REC-001,85
+Pillows,CUST-005151,EVT-00091006,product_view,,PRD-PIL-003,85
+Bedding,CUST-006213,EVT-00091102,product_view,,PRD-BED-005,85
+Beds,CUST-006250,EVT-00091108,product_view,,PRD-BED-001,85
+Sleep Accessories,CUST-006295,EVT-00091118,product_view,,PRD-ACC-001,85
+Sofas,CUST-006437,EVT-00091131,product_view,,PRD-SOF-004,85
+Sofas,CUST-006437,EVT-00091132,add_to_cart,,PRD-SOF-004,85
+Sofas,CUST-006437,EVT-00091133,purchase_intent,,PRD-SOF-004,85
+Pillows,CUST-006437,EVT-00091134,purchase,ORD-00002736,PRD-PIL-003,85
+Mattresses,CUST-006711,EVT-00091170,product_view,,PRD-MAT-001,85
+Mattresses,CUST-006711,EVT-00091171,add_to_cart,,PRD-MAT-001,85
+Mattresses,CUST-006711,EVT-00091172,cart_abandonment,,PRD-MAT-001,85
+Mattresses,CUST-007290,EVT-00091235,product_view,,PRD-MAT-006,85
+Beds,CUST-007672,EVT-00091271,product_view,,PRD-BED-001,85
+Beds,CUST-007672,EVT-00091272,add_to_cart,,PRD-BED-001,85
+Beds,CUST-007672,EVT-00091273,cart_abandonment,,PRD-BED-001,85
+Pillows,CUST-009175,EVT-00091401,product_view,,PRD-PIL-003,85
+Recliners,CUST-009488,EVT-00091430,product_view,,PRD-REC-001,85
+Recliners,CUST-009488,EVT-00091431,add_to_cart,,PRD-REC-001,85
+Recliners,CUST-009488,EVT-00091432,purchase_intent,,PRD-REC-001,85
+Pillows,CUST-009590,EVT-00091437,product_view,,PRD-PIL-001,85
+Sofas,CUST-009749,EVT-00091452,product_view,,PRD-SOF-004,85
+Sofas,CUST-009749,EVT-00091453,add_to_cart,,PRD-SOF-004,85
+Sofas,CUST-009749,EVT-00091454,purchase_intent,,PRD-SOF-004,85
+Pillows,CUST-009836,EVT-00091467,product_view,,PRD-PIL-003,85
+Pillows,CUST-001451,EVT-00091602,product_view,,PRD-PIL-003,86
+Mattresses,CUST-001588,EVT-00091619,product_view,,PRD-MAT-004,86
+Mattresses,CUST-001588,EVT-00091620,add_to_cart,,PRD-MAT-004,86
+Mattresses,CUST-001588,EVT-00091621,cart_abandonment,,PRD-MAT-004,86
+Sleep Accessories,CUST-001915,EVT-00091647,product_view,,PRD-ACC-004,86
+Sleep Accessories,CUST-001915,EVT-00091648,add_to_cart,,PRD-ACC-004,86
+Sleep Accessories,CUST-001915,EVT-00091649,purchase_intent,,PRD-ACC-004,86
+Mattresses,CUST-002291,EVT-00091690,product_view,,PRD-MAT-001,86
+Recliners,CUST-002864,EVT-00091744,product_view,,PRD-REC-002,86
+Pillows,CUST-003007,EVT-00091752,product_view,,PRD-PIL-003,86
+Bedding,CUST-003200,EVT-00091761,product_view,,PRD-BED-006,86
+Bedding,CUST-003200,EVT-00091762,add_to_cart,,PRD-BED-006,86
+Bedding,CUST-003200,EVT-00091763,cart_abandonment,,PRD-BED-006,86
+Pillows,CUST-003339,EVT-00091779,product_view,,PRD-PIL-001,86
+Pillows,CUST-003339,EVT-00091780,add_to_cart,,PRD-PIL-001,86
+Pillows,CUST-003339,EVT-00091781,cart_abandonment,,PRD-PIL-001,86
+Mattresses,CUST-005121,EVT-00091962,product_view,,PRD-MAT-001,86
+Sleep Accessories,CUST-005672,EVT-00092003,product_view,,PRD-ACC-001,86
+Recliners,CUST-006260,EVT-00092074,product_view,,PRD-REC-001,86
+Recliners,CUST-006260,EVT-00092075,add_to_cart,,PRD-REC-001,86
+Recliners,CUST-006260,EVT-00092076,purchase_intent,,PRD-REC-001,86
+Beds,CUST-007672,EVT-00092217,product_view,,PRD-BED-001,86
+Mattresses,CUST-009204,EVT-00092357,product_view,,PRD-MAT-002,86
+Mattresses,CUST-009204,EVT-00092358,add_to_cart,,PRD-MAT-002,86
+Mattresses,CUST-009204,EVT-00092359,purchase_intent,,PRD-MAT-002,86
+Sofas,CUST-009749,EVT-00092410,product_view,,PRD-SOF-004,86
+Sleep Accessories,CUST-009822,EVT-00092417,product_view,,PRD-ACC-001,86
+Sleep Accessories,CUST-009822,EVT-00092418,add_to_cart,,PRD-ACC-001,86
+Sleep Accessories,CUST-009822,EVT-00092419,cart_abandonment,,PRD-ACC-001,86
+Mattresses,CUST-000524,EVT-00092496,product_view,,PRD-MAT-002,87
+Recliners,CUST-001848,EVT-00092640,product_view,,PRD-REC-002,87
+Bedding,CUST-002333,EVT-00092689,product_view,,PRD-BED-006,87
+Beds,CUST-002864,EVT-00092739,product_view,,PRD-BED-001,87
+Pillows,CUST-003007,EVT-00092750,product_view,,PRD-PIL-001,87
+Pillows,CUST-003007,EVT-00092751,add_to_cart,,PRD-PIL-001,87
+Pillows,CUST-003007,EVT-00092752,cart_abandonment,,PRD-PIL-001,87
+Recliners,CUST-004106,EVT-00092858,product_view,,PRD-REC-001,87
+Pillows,CUST-004226,EVT-00092872,product_view,,PRD-PIL-001,87
+Pillows,CUST-004226,EVT-00092873,add_to_cart,,PRD-PIL-001,87
+Pillows,CUST-004226,EVT-00092874,cart_abandonment,,PRD-PIL-001,87
+Mattresses,CUST-005121,EVT-00092959,product_view,,PRD-MAT-001,87
+Mattresses,CUST-005121,EVT-00092960,add_to_cart,,PRD-MAT-001,87
+Mattresses,CUST-005121,EVT-00092961,cart_abandonment,,PRD-MAT-001,87
+Beds,CUST-005860,EVT-00093019,product_view,,PRD-BED-001,87
+Mattresses,CUST-006250,EVT-00093064,product_view,,PRD-MAT-003,87
+Mattresses,CUST-006250,EVT-00093065,add_to_cart,,PRD-MAT-003,87
+Mattresses,CUST-006250,EVT-00093066,cart_abandonment,,PRD-MAT-003,87
+Mattresses,CUST-006260,EVT-00093068,product_view,,PRD-MAT-002,87
+Mattresses,CUST-006260,EVT-00093069,add_to_cart,,PRD-MAT-002,87
+Mattresses,CUST-006260,EVT-00093070,cart_abandonment,,PRD-MAT-002,87
+Mattresses,CUST-007290,EVT-00093154,product_view,,PRD-MAT-007,87
+Beds,CUST-007672,EVT-00093195,product_view,,PRD-BED-001,87
+Beds,CUST-007672,EVT-00093196,add_to_cart,,PRD-BED-001,87
+Beds,CUST-007672,EVT-00093197,purchase_intent,,PRD-BED-001,87
+Beds,CUST-007672,EVT-00093198,purchase,ORD-00002796,PRD-BED-001,87
+Sleep Accessories,CUST-008362,EVT-00093254,product_view,,PRD-ACC-002,87
+Sleep Accessories,CUST-008362,EVT-00093255,add_to_cart,,PRD-ACC-002,87
+Sleep Accessories,CUST-008362,EVT-00093256,cart_abandonment,,PRD-ACC-002,87
+Mattresses,CUST-008638,EVT-00093273,product_view,,PRD-MAT-006,87
+Mattresses,CUST-008638,EVT-00093274,add_to_cart,,PRD-MAT-006,87
+Mattresses,CUST-008638,EVT-00093275,cart_abandonment,,PRD-MAT-006,87
+Sofas,CUST-009175,EVT-00093314,product_view,,PRD-SOF-003,87
+Sleep Accessories,CUST-009204,EVT-00093318,product_view,,PRD-ACC-004,87
+Beds,CUST-009488,EVT-00093341,product_view,,PRD-BED-002,87
+Sofas,CUST-009749,EVT-00093383,product_view,,PRD-SOF-001,87
+Sleep Accessories,CUST-009822,EVT-00093394,product_view,,PRD-ACC-001,87
+Pillows,CUST-009836,EVT-00093399,product_view,,PRD-PIL-004,87
+Sleep Accessories,CUST-000108,EVT-00093421,product_view,,PRD-ACC-001,88
+Mattresses,CUST-001588,EVT-00093568,product_view,,PRD-MAT-001,88
+Beds,CUST-001848,EVT-00093603,product_view,,PRD-BED-004,88
+Mattresses,CUST-002291,EVT-00093646,product_view,,PRD-MAT-002,88
+Mattresses,CUST-002291,EVT-00093647,add_to_cart,,PRD-MAT-002,88
+Mattresses,CUST-002291,EVT-00093648,cart_abandonment,,PRD-MAT-002,88
+Pillows,CUST-003007,EVT-00093706,product_view,,PRD-PIL-004,88
+Pillows,CUST-003007,EVT-00093707,add_to_cart,,PRD-PIL-004,88
+Pillows,CUST-003007,EVT-00093708,cart_abandonment,,PRD-PIL-004,88
+Sleep Accessories,CUST-003200,EVT-00093717,product_view,,PRD-ACC-004,88
+Pillows,CUST-003339,EVT-00093724,product_view,,PRD-PIL-002,88
+Pillows,CUST-003700,EVT-00093758,product_view,,PRD-PIL-001,88
+Recliners,CUST-004106,EVT-00093779,product_view,,PRD-REC-001,88
+Recliners,CUST-005151,EVT-00093889,product_view,,PRD-REC-001,88
+Beds,CUST-005860,EVT-00093963,product_view,,PRD-BED-003,88
+Bedding,CUST-006213,EVT-00094007,product_view,,PRD-BED-005,88
+Bedding,CUST-006213,EVT-00094008,add_to_cart,,PRD-BED-005,88
+Bedding,CUST-006213,EVT-00094009,purchase_intent,,PRD-BED-005,88
+Mattresses,CUST-006250,EVT-00094015,product_view,,PRD-MAT-003,88
+Recliners,CUST-006260,EVT-00094016,product_view,,PRD-REC-001,88
+Recliners,CUST-006260,EVT-00094017,add_to_cart,,PRD-REC-001,88
+Recliners,CUST-006260,EVT-00094018,cart_abandonment,,PRD-REC-001,88
+Recliners,CUST-006295,EVT-00094023,product_view,,PRD-REC-001,88
+Mattresses,CUST-006711,EVT-00094060,product_view,,PRD-MAT-001,88
+Beds,CUST-007672,EVT-00094152,product_view,,PRD-BED-002,88
+Sofas,CUST-009175,EVT-00094309,product_view,,PRD-SOF-001,88
+Mattresses,CUST-009204,EVT-00094312,product_view,,PRD-MAT-005,88
+Mattresses,CUST-009204,EVT-00094313,add_to_cart,,PRD-MAT-005,88
+Mattresses,CUST-009204,EVT-00094314,cart_abandonment,,PRD-MAT-005,88
+Sofas,CUST-009488,EVT-00094335,product_view,,PRD-SOF-003,88
+Sofas,CUST-009488,EVT-00094336,add_to_cart,,PRD-SOF-003,88
+Sofas,CUST-009488,EVT-00094337,cart_abandonment,,PRD-SOF-003,88
+Pillows,CUST-009590,EVT-00094345,product_view,,PRD-PIL-001,88
+Sofas,CUST-009749,EVT-00094358,product_view,,PRD-SOF-004,88
+Pillows,CUST-009836,EVT-00094366,product_view,,PRD-PIL-001,88
+Sleep Accessories,CUST-000108,EVT-00094376,product_view,,PRD-ACC-001,89
+Mattresses,CUST-000524,EVT-00094411,product_view,,PRD-MAT-005,89
+Mattresses,CUST-002291,EVT-00094584,product_view,,PRD-MAT-005,89
+Mattresses,CUST-002291,EVT-00094585,add_to_cart,,PRD-MAT-005,89
+Mattresses,CUST-002291,EVT-00094586,purchase_intent,,PRD-MAT-005,89
+Bedding,CUST-002333,EVT-00094591,product_view,,PRD-BED-005,89
+Pillows,CUST-003007,EVT-00094661,product_view,,PRD-PIL-003,89
+Pillows,CUST-003007,EVT-00094662,add_to_cart,,PRD-PIL-003,89
+Pillows,CUST-003007,EVT-00094663,cart_abandonment,,PRD-PIL-003,89
+Pillows,CUST-004226,EVT-00094805,product_view,,PRD-PIL-003,89
+Pillows,CUST-005151,EVT-00094909,product_view,,PRD-PIL-001,89
+Pillows,CUST-005151,EVT-00094910,add_to_cart,,PRD-PIL-001,89
+Pillows,CUST-005151,EVT-00094911,cart_abandonment,,PRD-PIL-001,89
+Sofas,CUST-005457,EVT-00094946,product_view,,PRD-SOF-004,89
+Sofas,CUST-005457,EVT-00094947,add_to_cart,,PRD-SOF-004,89
+Sofas,CUST-005457,EVT-00094948,cart_abandonment,,PRD-SOF-004,89
+Beds,CUST-005672,EVT-00094967,product_view,,PRD-BED-004,89
+Pillows,CUST-006213,EVT-00095021,product_view,,PRD-PIL-002,89
+Pillows,CUST-006213,EVT-00095022,add_to_cart,,PRD-PIL-002,89
+Pillows,CUST-006213,EVT-00095023,purchase_intent,,PRD-PIL-002,89
+Beds,CUST-006213,EVT-00095024,purchase,ORD-00002855,PRD-BED-002,89
+Mattresses,CUST-006260,EVT-00095031,product_view,,PRD-MAT-006,89
+Mattresses,CUST-006260,EVT-00095032,add_to_cart,,PRD-MAT-006,89
+Mattresses,CUST-006260,EVT-00095033,cart_abandonment,,PRD-MAT-006,89
+Sofas,CUST-006437,EVT-00095064,product_view,,PRD-SOF-001,89
+Bedding,CUST-008362,EVT-00095271,product_view,,PRD-BED-006,89
+Pillows,CUST-009175,EVT-00095357,product_view,,PRD-PIL-001,89
+Sofas,CUST-009749,EVT-00095400,product_view,,PRD-SOF-001,89
+Pillows,CUST-009836,EVT-00095409,product_view,,PRD-PIL-004,89
+Mattresses,CUST-009947,EVT-00095414,product_view,,PRD-MAT-003,89
+Mattresses,CUST-009947,EVT-00095415,add_to_cart,,PRD-MAT-003,89
+Mattresses,CUST-009947,EVT-00095416,cart_abandonment,,PRD-MAT-003,89
+Sleep Accessories,CUST-000108,EVT-00095430,product_view,,PRD-ACC-003,90
+Sleep Accessories,CUST-000108,EVT-00095431,add_to_cart,,PRD-ACC-003,90
+Sleep Accessories,CUST-000108,EVT-00095432,cart_abandonment,,PRD-ACC-003,90
+Beds,CUST-001451,EVT-00095607,product_view,,PRD-BED-003,90
+Beds,CUST-001451,EVT-00095608,add_to_cart,,PRD-BED-003,90
+Beds,CUST-001451,EVT-00095609,cart_abandonment,,PRD-BED-003,90
+Mattresses,CUST-001588,EVT-00095621,product_view,,PRD-MAT-007,90
+Mattresses,CUST-002333,EVT-00095715,product_view,,PRD-MAT-003,90
+Recliners,CUST-004106,EVT-00095916,product_view,,PRD-REC-001,90
+Pillows,CUST-004226,EVT-00095935,product_view,,PRD-PIL-002,90
+Pillows,CUST-004226,EVT-00095936,add_to_cart,,PRD-PIL-002,90
+Pillows,CUST-004226,EVT-00095937,cart_abandonment,,PRD-PIL-002,90
+Beds,CUST-006213,EVT-00096186,product_view,,PRD-BED-001,90
+Beds,CUST-006213,EVT-00096187,add_to_cart,,PRD-BED-001,90
+Beds,CUST-006213,EVT-00096188,cart_abandonment,,PRD-BED-001,90
+Mattresses,CUST-006260,EVT-00096195,product_view,,PRD-MAT-001,90
+Sofas,CUST-006437,EVT-00096221,product_view,,PRD-SOF-003,90
+Sofas,CUST-006437,EVT-00096222,add_to_cart,,PRD-SOF-003,90
+Sofas,CUST-006437,EVT-00096223,cart_abandonment,,PRD-SOF-003,90
+Mattresses,CUST-007290,EVT-00096322,product_view,,PRD-MAT-007,90
+Sleep Accessories,CUST-009101,EVT-00096538,product_view,,PRD-ACC-001,90
+Sleep Accessories,CUST-009101,EVT-00096539,add_to_cart,,PRD-ACC-001,90
+Sleep Accessories,CUST-009101,EVT-00096540,cart_abandonment,,PRD-ACC-001,90
+Sofas,CUST-009175,EVT-00096548,product_view,,PRD-SOF-001,90
+Mattresses,CUST-009204,EVT-00096551,product_view,,PRD-MAT-003,90
+Pillows,CUST-009590,EVT-00096591,product_view,,PRD-PIL-002,90
+Pillows,CUST-009590,EVT-00096592,add_to_cart,,PRD-PIL-002,90
+Pillows,CUST-009590,EVT-00096593,purchase_intent,,PRD-PIL-002,90
+Bedding,CUST-009590,EVT-00096594,purchase,ORD-00002915,PRD-BED-006,90

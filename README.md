@@ -225,6 +225,8 @@ These are recorded validation outcomes, not a guarantee that every fresh environ
 
 ## Additional documentation
 
+- [Demo dataset](docs/demo/dataset/README.md)
+
 - [Architecture diagrams](docs/architecture_diagram.md)
 
 - [Platform architecture](docs/architecture.md)

@@ -1,0 +1,30 @@
+category,discontinue_day,launch_day,positioning,price_band,product_id,product_name,product_type,subcategory
+Sleep Accessories,,1,Protection,Mid,PRD-ACC-001,Waterproof Mattress Protector,Mattress Protector,Mattress Protectors
+Sleep Accessories,,1,Cooling,Premium,PRD-ACC-002,Cooling Mattress Protector,Mattress Protector,Mattress Protectors
+Sleep Accessories,,1,Sleep Aid,Entry,PRD-ACC-003,Sleep Mask,Sleep Mask,Sleep Accessories
+Sleep Accessories,,1,Comfort,Entry,PRD-ACC-004,Bedside Cushion,Cushion,Sleep Accessories
+Beds,,1,Minimal,Mid,PRD-BED-001,Urban Wood Bed,Bed,Wooden
+Beds,,1,Classic,Premium,PRD-BED-002,Heritage Wood Bed,Bed,Wooden
+Beds,,1,Soft Luxury,Premium,PRD-BED-003,Luna Upholstered Bed,Bed,Upholstered
+Beds,,1,Storage,Premium,PRD-BED-004,StoreMax Bed,Bed,Storage
+Bedding,,1,Everyday,Entry,PRD-BED-005,Everyday Cotton Bedsheet,Bedsheet,Bedsheets
+Bedding,,1,Premium Everyday,Mid,PRD-BED-006,Premium Cotton Bedsheet,Bedsheet,Bedsheets
+Bedding,,1,All Season,Mid,PRD-BED-007,All Season Comforter,Comforter,Comforters
+Bedding,,1,Warmth,Premium,PRD-BED-008,Winter Warm Comforter,Comforter,Comforters
+Mattresses,,1,Balanced Comfort,Mid,PRD-MAT-001,Cloud Comfort Mattress,Mattress,Memory Foam
+Mattresses,,1,Enhanced Comfort,Premium,PRD-MAT-002,Cloud Comfort Plus Mattress,Mattress,Memory Foam
+Mattresses,,1,Support,Mid,PRD-MAT-003,Ortho Support Mattress,Mattress,Memory Foam
+Mattresses,,1,Natural Comfort,Premium,PRD-MAT-004,Latex Balance Mattress,Mattress,Latex
+Mattresses,,1,Responsive Comfort,Premium,PRD-MAT-005,Hybrid Sleep Mattress,Mattress,Hybrid
+Mattresses,,6,Value,Entry,PRD-MAT-006,Essential Foam Mattress,Mattress,Memory Foam
+Mattresses,,1,Orthopaedic Support,Premium,PRD-MAT-007,Premium Ortho Mattress,Mattress,Memory Foam
+Pillows,,1,Everyday Comfort,Mid,PRD-PIL-001,Cloud Pillow,Pillow,Memory Foam
+Pillows,,1,Support,Mid,PRD-PIL-002,Contour Support Pillow,Pillow,Orthopaedic
+Pillows,,1,Natural Comfort,Premium,PRD-PIL-003,Latex Comfort Pillow,Pillow,Latex
+Pillows,,1,Value,Entry,PRD-PIL-004,SoftSleep Fibre Pillow,Pillow,Fibre
+Recliners,,1,Relaxation,Mid,PRD-REC-001,Relax Manual Recliner,Recliner,Manual
+Recliners,,1,Premium Relaxation,Premium,PRD-REC-002,Comfort Power Recliner,Recliner,Power
+Sofas,,1,Compact Living,Mid,PRD-SOF-001,Urban Two Seater Sofa,Sofa,2-Seater
+Sofas,,1,Lounge,Premium,PRD-SOF-002,Lounge Three Seater Sofa,Sofa,3-Seater
+Sofas,,1,Family,Mid,PRD-SOF-003,Family Comfort Sofa,Sofa,3-Seater
+Sofas,,1,Large Space,Premium,PRD-SOF-004,Grande Sectional Sofa,Sofa,Sectional
