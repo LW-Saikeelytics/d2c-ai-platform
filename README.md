@@ -17,7 +17,7 @@ The platform connects four engineering components—**simulation, data pipelines
 | Validated analytics | 2,913 clean orders; 96,508 clean events |
 | Reconciled revenue | **₹53,812,160** (synthetic warehouse revenue) |
 | ML baselines | Five experiments across classification, regression, clustering, and recommendation |
-| Business intelligence | Three Power BI dashboards developed; portfolio publication pending |
+| Business intelligence | Three Power BI dashboards; screenshots and documentation published |
 | Automation and quality | GitHub Actions CI, Docker health checks, structured logging, ETL audit, and local scheduling verification |
 
 *These are synthetic results for platform demonstration, not actual commercial performance.*
@@ -66,7 +66,7 @@ Local platform operations: Docker Compose, CI checks, structured logs,
 persistent volumes, backup/restore validation, and scheduled-job controls.
 ```
 
-This is a **logical data-flow diagram**, not a claim that every component runs continuously inside one production deployment. See [platform architecture](docs/architecture.md) for the existing layer-by-layer description. A finalized portfolio architecture diagram is part of the remaining project documentation work.
+This is a **logical data-flow diagram**, not a claim that every component runs continuously inside one production deployment. See [platform architecture](docs/architecture.md) for the existing layer-by-layer description. See the [published architecture diagrams](docs/architecture_diagram.md).
 
 ## Repository modules
 
@@ -127,7 +127,7 @@ These snapshots are preserved separately from mutable local experiment logs.
 
 ## Business intelligence
 
-Three Power BI dashboards have been built as part of the BI layer. The reporting work uses the cleaned analytics and warehouse metrics to explore business performance and customer behavior. The `.pbix` workspace file is currently retained locally and is **not yet published in this repository**; screenshots and a portfolio-facing demo are among the remaining deliverables.
+Three Power BI dashboards have been built as part of the BI layer. The reporting work uses the cleaned analytics and warehouse metrics to explore business performance and customer behavior. The `.pbix` workspace file is currently retained locally and is **not yet published in this repository**; screenshots and portfolio-facing documentation are published in the [Power BI dashboard showcase](docs/demo/dashboard/README.md).
 
 This distinction keeps the public README accurate without suggesting that a downloadable dashboard or public Power BI service is already available.
 
@@ -151,7 +151,7 @@ Observed response from the verified local API:
 }
 ```
 
-The Docker container health status was also verified as `healthy`. Additional sample API requests will be documented as a separate portfolio deliverable; endpoint contracts should be taken from the current source and tests rather than inferred from this overview.
+The Docker container health status was also verified as `healthy`. Five read-only API routes were tested against the running local service. See [sample API calls](docs/demo/api/README.md) for PowerShell and cURL examples, response contracts, and limitations.
 
 ## Local production-engineering evidence
 
@@ -219,7 +219,7 @@ These are recorded validation outcomes, not a guarantee that every fresh environ
 
 **Completed locally:** Dockerization, GitHub Actions continuous integration, local scheduled-job verification, Docker volume backup and isolated restore test, health/logging observability checks, repository hygiene review, and three Power BI dashboards built locally.
 
-**Portfolio work in progress:** Architecture visualization, demo dataset/dashboard presentation, example API calls, screenshots or demo video, technical case study, resume bullets, and interview explanation.
+**Portfolio evidence published:** Architecture diagrams, demo dataset, Power BI dashboard screenshots and documentation, and validated sample API calls. **Remaining portfolio preparation:** Resume-ready project bullets and interview explanation.
 
 **Deferred until the end:** Cloud deployment, cloud-dependent CD/scheduling/storage/monitoring, followed by the final end-to-end production test. The local scheduler is intentionally disabled to avoid unwanted recurring runs.
 
